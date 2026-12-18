@@ -8,7 +8,7 @@
     <meta name="robots" content="noindex, nofollow">
 
     <title>MEGVIT detailing — Детейлинг и премиальная автомойка в Москве</title>
-    <meta name="description" content="MEGVIT detailing на улице Удальцова в Москве. Трёхфазная мойка, нано-уход, полировка, керамика, химчистка и шиномонтаж. Скидка 20% на первое посещение.">
+    <meta name="description" content="MEGVIT detailing на улице Удальцова в Москве. Трёхфазная мойка, нано-уход, полировка, керамика, химчистка и шиномонтаж.">
     <meta property="og:title" content="MEGVIT detailing — Искусство ухода за автомобилем">
     <meta property="og:description" content="Детейлинг, премиальная автомойка и собственная кофейня на улице Удальцова в Москве.">
     <meta property="og:type" content="website">
@@ -746,7 +746,7 @@
 
         .metrics {
             display: grid;
-            grid-template-columns: repeat(5, 1fr);
+            grid-template-columns: repeat(4, 1fr);
             padding-block: clamp(50px, 5.5vw, 90px);
         }
 
@@ -772,10 +772,6 @@
             line-height: 1;
             letter-spacing: -.055em;
             white-space: nowrap;
-        }
-
-        .metric:last-child .metric-value {
-            color: var(--bronze);
         }
 
         .metric-label {
@@ -1274,16 +1270,21 @@
             margin-top: 10px;
         }
 
+        .request-fields {
+            display: grid;
+            gap: 16px;
+            margin-top: 24px;
+        }
+
         .model-field {
             display: block;
-            margin-top: 27px;
         }
 
         .model-field span {
             display: block;
             color: var(--muted);
             font-size: 12px;
-            margin-bottom: 5px;
+            margin-bottom: 4px;
         }
 
         .model-field input {
@@ -1292,7 +1293,7 @@
             border-bottom: 1px solid rgba(255,255,255,.22);
             border-radius: 0;
             background: transparent;
-            padding: 10px 0 13px;
+            padding: 8px 0 11px;
             font-size: 15px;
             outline: none;
             transition: border-color .3s;
@@ -1302,12 +1303,28 @@
             border-color: var(--bronze);
         }
 
+        .model-field input.is-invalid {
+            border-color: #d9826c;
+        }
+
         .model-field input::placeholder {
             color: #777e89;
         }
 
+        .fields-hint {
+            margin-top: 12px;
+            color: var(--muted);
+            font-size: 11px;
+            line-height: 1.5;
+            transition: color .25s;
+        }
+
+        .fields-hint.is-error {
+            color: #e69d89;
+        }
+
         .send-actions {
-            margin-top: 25px;
+            margin-top: 20px;
             display: grid;
             grid-template-columns: 1fr 1fr;
             gap: 8px;
@@ -1318,6 +1335,17 @@
             padding: 12px 10px;
             font-size: 12px;
             gap: 7px;
+        }
+
+        .send-actions .btn.is-disabled,
+        .copy-btn.is-disabled {
+            opacity: .38;
+            cursor: not-allowed;
+        }
+
+        .send-actions .btn.is-disabled:hover,
+        .copy-btn.is-disabled:hover {
+            transform: none;
         }
 
         .send-actions svg {
@@ -2272,7 +2300,7 @@
             }
 
             .metrics {
-                grid-template-columns: repeat(5, 1fr);
+                grid-template-columns: repeat(4, 1fr);
             }
 
             .metric {
@@ -2693,23 +2721,8 @@
                 padding-right: 0;
             }
 
-            .metric:last-child {
-                grid-column: 1 / -1;
-                display: grid;
-                grid-template-columns: 1fr 1fr;
-                align-items: center;
+            .metric:nth-last-child(-n+2) {
                 border-bottom: none;
-                padding-right: 0;
-            }
-
-            .metric:last-child .metric-value {
-                grid-row: 1 / 3;
-                margin-bottom: 0;
-            }
-
-            .metric:last-child .metric-label,
-            .metric:last-child .metric-caption {
-                padding-left: 22px;
             }
 
             .metric-value {
@@ -3495,9 +3508,9 @@
                     <span>Пн–Пт 08:00–21:00 &nbsp;·&nbsp; Сб–Вс 09:00–22:00</span>
                 </div>
 
-                <a class="hero-meta-item" href="#first-visit">
+                <a class="hero-meta-item" href="#reviews">
                     <svg aria-hidden="true"><use href="#i-diamond"/></svg>
-                    <span>Скидка 20% на&nbsp;первый визит</span>
+                    <span>5,0 · Хорошее место 2026</span>
                 </a>
             </div>
         </section>
@@ -3533,12 +3546,6 @@
                         <span class="metric-value">100%</span>
                         <span class="metric-label">Комфорт и&nbsp;ожидание</span>
                         <span class="metric-caption">Комфорт · 17 отзывов</span>
-                    </div>
-
-                    <div class="metric">
-                        <span class="metric-value">−20%</span>
-                        <span class="metric-label">Первое посещение</span>
-                        <span class="metric-caption">Для новых гостей</span>
                     </div>
                 </div>
 
@@ -3701,51 +3708,72 @@
                         <div id="filled-estimate" hidden>
                             <div id="estimate-items"></div>
 
-                            <label class="visit-toggle">
-                                <span>Первый визит (−20%)</span>
-                                <input type="checkbox" id="first-visit-toggle" checked>
-                                <span class="switch" aria-hidden="true"></span>
-                            </label>
-
                             <div class="estimate-total" aria-live="polite" aria-atomic="true">
                                 <div class="total-label">
                                     <span id="total-label">Ориентировочная стоимость</span>
-                                    <span class="total-old" id="total-old"></span>
+                                    <span class="total-old" id="total-old" hidden></span>
                                 </div>
 
                                 <div class="total-value" id="total-value"></div>
                                 <p class="total-caption" id="total-caption"></p>
                             </div>
 
-                            <label class="model-field">
-                                <span>Модель авто</span>
-                                <input type="text"
-                                       id="car-model"
-                                       placeholder="Марка и модель"
-                                       maxlength="100"
-                                       autocomplete="off">
-                            </label>
+                            <div class="request-fields">
+                                <label class="model-field">
+                                    <span>Марка и модель авто *</span>
+                                    <input type="text"
+                                           id="car-model"
+                                           placeholder="Например, BMW X5"
+                                           maxlength="100"
+                                           autocomplete="off"
+                                           required>
+                                </label>
+
+                                <label class="model-field">
+                                    <span>Ваше имя *</span>
+                                    <input type="text"
+                                           id="client-name"
+                                           placeholder="Как к вам обращаться"
+                                           maxlength="80"
+                                           autocomplete="name"
+                                           required>
+                                </label>
+
+                                <label class="model-field">
+                                    <span>Телефон *</span>
+                                    <input type="tel"
+                                           id="client-phone"
+                                           placeholder="+7 (___) ___-__-__"
+                                           maxlength="30"
+                                           autocomplete="tel"
+                                           required>
+                                </label>
+                            </div>
+
+                            <p class="fields-hint" id="fields-hint" role="status">
+                                Заполните марку авто, имя и&nbsp;телефон, чтобы отправить запрос.
+                            </p>
 
                             <div class="send-actions">
-                                <a class="btn btn-primary"
+                                <a class="btn btn-primary is-disabled"
                                    id="send-telegram"
-                                   href="https://t.me/+79169861164"
+                                   aria-disabled="true"
                                    target="_blank"
                                    rel="noopener noreferrer">
                                     <svg aria-hidden="true"><use href="#i-send"/></svg>
                                     Telegram
                                 </a>
 
-                                <a class="btn btn-outline"
+                                <a class="btn btn-outline is-disabled"
                                    id="send-whatsapp"
-                                   href="https://wa.me/79169861164"
+                                   aria-disabled="true"
                                    target="_blank"
                                    rel="noopener noreferrer">
                                     <svg aria-hidden="true"><use href="#i-chat"/></svg>
                                     WhatsApp
                                 </a>
 
-                                <button type="button" class="copy-btn" id="copy-estimate">
+                                <button type="button" class="copy-btn is-disabled" id="copy-estimate" aria-disabled="true">
                                     <svg aria-hidden="true"><use href="#i-copy"/></svg>
                                     <span>Скопировать запрос</span>
                                 </button>
@@ -3762,7 +3790,7 @@
 
                         <p class="estimate-disclaimer">
                             Расчёт предварительный. Итоговую стоимость, категорию
-                            автомобиля, условия скидки и&nbsp;время визита
+                            автомобиля и&nbsp;время визита
                             подтвердит администратор.
                         </p>
                     </aside>
@@ -3990,33 +4018,6 @@
         </section>
 
         <!-- =====================================================
-             FIRST VISIT
-        ====================================================== -->
-
-        <section class="offer" id="first-visit" aria-labelledby="offer-title">
-            <div class="container offer-inner reveal">
-                <div class="offer-value" aria-hidden="true">−20%</div>
-
-                <div class="offer-copy">
-                    <h2 id="offer-title">
-                        <span class="sr-only">Скидка 20% </span>
-                        На первое посещение
-                    </h2>
-                    <p>
-                        Познакомьтесь с&nbsp;MEGVIT. Выберите программу ухода
-                        и&nbsp;посмотрите ориентировочную стоимость
-                        с&nbsp;учётом скидки для новых гостей.
-                    </p>
-                </div>
-
-                <a href="#price" class="btn btn-outline" id="activate-offer">
-                    Рассчитать со скидкой
-                    <svg aria-hidden="true"><use href="#i-up-right"/></svg>
-                </a>
-            </div>
-        </section>
-
-        <!-- =====================================================
              GALLERY
         ====================================================== -->
 
@@ -4193,20 +4194,19 @@
 
                     <details class="faq-item">
                         <summary>
-                            <span>Как получить скидку 20% и&nbsp;записаться?</span>
+                            <span>Как записаться на&nbsp;услуги?</span>
                             <span class="faq-plus" aria-hidden="true"></span>
                         </summary>
                         <div class="faq-answer">
-                            Скидка предусмотрена для первого посещения.
-                            В&nbsp;калькуляторе включите переключатель
-                            «Первый визит», укажите модель автомобиля
-                            и&nbsp;отправьте запрос в&nbsp;Telegram или&nbsp;WhatsApp.
+                            Выберите нужные услуги в&nbsp;калькуляторе, укажите
+                            марку автомобиля, имя и&nbsp;номер телефона,
+                            затем отправьте запрос в&nbsp;Telegram или&nbsp;WhatsApp.
                             Также можно позвонить по&nbsp;номеру
                             <a data-contact="phone" href="tel:+79169861164">
                                 +7 (916) 986-11-64
                             </a>.
-                            Администратор подтвердит применимость скидки
-                            к&nbsp;выбранным услугам, итоговую стоимость и&nbsp;время записи.
+                            Администратор подтвердит итоговую стоимость
+                            и&nbsp;ближайшее время записи.
                         </div>
                     </details>
                 </div>
@@ -4476,8 +4476,6 @@
                     waitingRoom: { percent: 100, reviews: 14 }
                 }
             },
-
-            firstVisitDiscount: 20,
 
             coatings: [
                 "Полимерный воск",
@@ -5037,15 +5035,19 @@
                 category: 1,
                 program: null,
                 extras: new Set(),
-                directions: new Set(),
-                firstVisit: true
+                directions: new Set()
             };
 
             const priceRows = $("#price-rows");
             const extraRows = $("#extra-rows");
             const categoryTabs = $$(".category-tab");
             const modelInput = $("#car-model");
-            const visitToggle = $("#first-visit-toggle");
+            const nameInput = $("#client-name");
+            const phoneInput = $("#client-phone");
+            const fieldsHint = $("#fields-hint");
+            const sendTelegram = $("#send-telegram");
+            const sendWhatsapp = $("#send-whatsapp");
+            const copyEstimateBtn = $("#copy-estimate");
             const estimateItems = $("#estimate-items");
             const estimatePanel = $("#estimate");
             const copyFeedback = $("#copy-feedback");
@@ -5121,14 +5123,9 @@
                     0
                 );
 
-                const discount = state.firstVisit
-                    ? Math.round(base * STUDIO_DATA.firstVisitDiscount / 100)
-                    : 0;
-
                 return {
                     base,
-                    discount,
-                    total: base - discount,
+                    total: base,
                     hasKnownPrices: pricedItems.length > 0,
                     hasUnknown: items.some(item => item.price === null),
                     hasFrom: items.some(item => item.type === "from")
@@ -5364,12 +5361,8 @@
                     !calculated.hasKnownPrices
                 );
 
-                totalOld.hidden = !(
-                    calculated.hasKnownPrices &&
-                    state.firstVisit
-                );
-
-                totalOld.textContent = amountLabel(calculated.base, calculated);
+                totalOld.hidden = true;
+                totalOld.textContent = "";
 
                 totalValue.textContent = amountLabel(
                     calculated.total,
@@ -5384,15 +5377,7 @@
                         "Стоимость выбранных услуг подтвердит администратор."
                     );
                 } else {
-                    totalLabel.textContent = state.firstVisit
-                        ? "Ориентировочно со скидкой"
-                        : "Ориентировочная стоимость";
-
-                    if (state.firstVisit) {
-                        notes.push(
-                            `Скидка 20% на первый визит — ${money(calculated.discount)}.`
-                        );
-                    }
+                    totalLabel.textContent = "Ориентировочная стоимость";
 
                     if (calculated.hasUnknown) {
                         notes.push(
@@ -5411,18 +5396,44 @@
                 totalCaption.hidden = notes.length === 0;
             }
 
+            function getMissingFields() {
+                const missing = [];
+
+                if (!modelInput.value.trim()) {
+                    missing.push({ input: modelInput, label: "марку авто" });
+                }
+
+                if (!nameInput.value.trim()) {
+                    missing.push({ input: nameInput, label: "имя" });
+                }
+
+                const phoneDigits = phoneInput.value.replace(/\D/g, "");
+                if (phoneDigits.length < 10) {
+                    missing.push({
+                        input: phoneInput,
+                        label: phoneInput.value.trim() ? "корректный телефон" : "телефон"
+                    });
+                }
+
+                return missing;
+            }
+
             function buildRequest() {
                 const items = getSelectedItems();
                 const calculated = calculate(items);
                 const category = STUDIO_DATA.categories[state.category];
                 const model = modelInput.value.trim();
+                const clientName = nameInput.value.trim();
+                const clientPhone = phoneInput.value.trim();
 
                 const lines = [
                     "Здравствуйте, MEGVIT detailing!",
                     "",
                     "Хочу согласовать запись на уход за автомобилем.",
                     "",
-                    `Автомобиль: ${model || "уточню при записи"}`,
+                    `Имя: ${clientName}`,
+                    `Телефон: ${clientPhone}`,
+                    `Автомобиль: ${model}`,
                     `Категория: ${category.name} (${category.subtitle})`,
                     "",
                     "Выбранные услуги:"
@@ -5440,23 +5451,7 @@
 
                 if (calculated.hasKnownPrices) {
                     lines.push(
-                        `Стоимость по прайсу: ${amountLabel(calculated.base, calculated)}`
-                    );
-
-                    if (state.firstVisit) {
-                        lines.push("Первое посещение: да, прошу учесть скидку 20%.");
-
-                        lines.push(
-                            `Ориентировочно со скидкой: ${amountLabel(calculated.total, calculated)}`
-                        );
-                    } else {
-                        lines.push(
-                            `Ориентировочный итог: ${amountLabel(calculated.total, calculated)}`
-                        );
-                    }
-                } else if (state.firstVisit) {
-                    lines.push(
-                        "Первое посещение: да, прошу уточнить условия скидки 20%."
+                        `Ориентировочный итог: ${amountLabel(calculated.total, calculated)}`
                     );
                 }
 
@@ -5474,16 +5469,61 @@
                 return lines.join("\n");
             }
 
-            function updateMessengerLinks() {
-                const message = encodeURIComponent(buildRequest());
+            function updateMessengerLinks({ showErrors = false } = {}) {
+                const missing = getMissingFields();
+                const valid = missing.length === 0;
 
-                $("#send-telegram").href =
-                    `${contacts.telegram}?text=${message}`;
+                [sendTelegram, sendWhatsapp, copyEstimateBtn].forEach(el => {
+                    el.classList.toggle("is-disabled", !valid);
+                    if (valid) {
+                        el.removeAttribute("aria-disabled");
+                    } else {
+                        el.setAttribute("aria-disabled", "true");
+                    }
+                });
 
-                $("#send-whatsapp").href =
-                    `${contacts.whatsapp}?text=${message}`;
+                [modelInput, nameInput, phoneInput].forEach(input => {
+                    const isBad = showErrors && missing.some(m => m.input === input);
+                    input.classList.toggle("is-invalid", isBad);
+                });
 
-                copyFallback.value = buildRequest();
+                if (valid) {
+                    const request = buildRequest();
+                    const message = encodeURIComponent(request);
+
+                    sendTelegram.href = `${contacts.telegram}?text=${message}`;
+                    sendWhatsapp.href = `${contacts.whatsapp}?text=${message}`;
+                    copyFallback.value = request;
+
+                    fieldsHint.hidden = true;
+                    fieldsHint.classList.remove("is-error");
+                } else {
+                    sendTelegram.removeAttribute("href");
+                    sendWhatsapp.removeAttribute("href");
+                    copyFallback.value = "";
+
+                    fieldsHint.hidden = false;
+                    fieldsHint.classList.toggle("is-error", showErrors);
+                    fieldsHint.textContent = showErrors
+                        ? `Заполните обязательные поля: ${missing.map(m => m.label).join(", ")}.`
+                        : "Заполните марку авто, имя и телефон, чтобы отправить запрос.";
+                }
+
+                return valid;
+            }
+
+            function guardRequestAction(event) {
+                if (updateMessengerLinks({ showErrors: true })) {
+                    return true;
+                }
+
+                event.preventDefault();
+                const missing = getMissingFields();
+                if (missing.length) {
+                    missing[0].input.focus();
+                    announce(`Заполните обязательные поля: ${missing.map(m => m.label).join(", ")}.`);
+                }
+                return false;
             }
 
             function renderEstimate() {
@@ -5493,8 +5533,6 @@
                 $("#empty-estimate").hidden = !empty;
                 $("#filled-estimate").hidden = empty;
                 $("#clear-estimate").hidden = empty;
-
-                visitToggle.checked = state.firstVisit;
 
                 copyFeedback.textContent = "";
                 copyFallback.hidden = true;
@@ -5674,26 +5712,21 @@
 
                     renderEstimate();
 
-                    visitToggle.focus({ preventScroll: true });
+                    modelInput.focus({ preventScroll: true });
                     announce("Готовая программа добавлена в смету.");
                 });
             });
 
-            visitToggle.addEventListener("change", () => {
-                state.firstVisit = visitToggle.checked;
-                renderEstimate();
+            [modelInput, nameInput, phoneInput].forEach(input => {
+                input.addEventListener("input", () => {
+                    updateMessengerLinks();
+                    copyFeedback.textContent = "";
+                    copyFallback.hidden = true;
+                });
             });
 
-            $("#activate-offer").addEventListener("click", () => {
-                state.firstVisit = true;
-                renderEstimate();
-            });
-
-            modelInput.addEventListener("input", () => {
-                updateMessengerLinks();
-                copyFeedback.textContent = "";
-                copyFallback.hidden = true;
-            });
+            sendTelegram.addEventListener("click", guardRequestAction);
+            sendWhatsapp.addEventListener("click", guardRequestAction);
 
             /* =====================================================
                07. КАРТОЧКИ ДЕТЕЙЛИНГА
@@ -5735,7 +5768,9 @@
 
             let feedbackTimer = null;
 
-            $("#copy-estimate").addEventListener("click", async () => {
+            copyEstimateBtn.addEventListener("click", async event => {
+                if (!guardRequestAction(event)) return;
+
                 const message = buildRequest();
                 let copied = false;
 
