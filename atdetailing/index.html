@@ -42,6 +42,7 @@
         html, body { overflow-x: clip; }
 
         html {
+            background: var(--night);
             scroll-behavior: smooth;
             scroll-padding-top: 24px;
         }
@@ -731,7 +732,7 @@
             width: 54%;
             height: 94%;
             max-height: 650px;
-            overflow: visible;
+            overflow: hidden;
             pointer-events: none;
         }
 
@@ -2705,6 +2706,100 @@
 
             .dialog-textarea {
                 font-size: 16px;
+            }
+
+            /* Фикс артефактов GPU-тайлов в мобильном Chrome / WebView (Android) */
+            html, body {
+                overflow-x: hidden;
+            }
+
+            .hero,
+            .case-visual,
+            .material {
+                overflow: hidden;
+            }
+
+            .hero-image img,
+            .case-visual > img,
+            .material img {
+                filter: none;
+            }
+
+            .hero-image::after {
+                mix-blend-mode: normal;
+                background: rgba(16, 38, 72, .38);
+                opacity: 1;
+            }
+
+            .case-visual::before {
+                mix-blend-mode: normal;
+                background: rgba(16, 38, 72, .36);
+                opacity: 1;
+            }
+
+            .material::after {
+                mix-blend-mode: normal;
+                background: rgba(16, 38, 72, .32);
+                opacity: 1;
+            }
+
+            .marker-text,
+            .request-dialog::backdrop {
+                backdrop-filter: none;
+                -webkit-backdrop-filter: none;
+            }
+
+            .blueprint {
+                background-color: var(--navy);
+            }
+
+            .car-stage {
+                isolation: auto;
+                overflow: hidden;
+                background-color: var(--navy);
+                background-image: radial-gradient(ellipse at center, rgba(38, 78, 133, .34), transparent 68%);
+                background-size: 100% 100%;
+            }
+
+            .car-stage::before,
+            .car-stage::after {
+                z-index: 0;
+                background: none;
+            }
+
+            .car-stage::before {
+                width: 0;
+                border-left: 1px dashed rgba(141, 177, 223, .33);
+            }
+
+            .car-stage::after {
+                height: 0;
+                border-top: 1px dashed rgba(141, 177, 223, .2);
+            }
+
+            .car-svg {
+                z-index: 1;
+            }
+
+            .car-part {
+                opacity: 0;
+            }
+
+            .zone-dot::before,
+            .zone-dot::after {
+                transform: none;
+            }
+
+            .zone-dot::before {
+                width: 9px;
+                height: 1px;
+                margin: -.5px 0 0 -4.5px;
+            }
+
+            .zone-dot::after {
+                width: 1px;
+                height: 9px;
+                margin: -4.5px 0 0 -.5px;
             }
         }
 
