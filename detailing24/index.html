@@ -1,0 +1,5252 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#0d0e10">
+  <meta name="color-scheme" content="dark">
+
+  <title>Детейлинг24.рф — детейлинг, автостёкла и восстановление автомобиля в Москве</title>
+
+  <meta
+    name="description"
+    content="Ремонт автостёкол и фар, удаление вмятин без покраски, полировка, керамика, оклейка и химчистка. Москва, 1-й Красносельский пер., 3. Подземный паркинг — вниз и налево."
+  >
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="preconnect" href="https://images.pexels.com">
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=IBM+Plex+Mono:wght@400;500;600&family=Manrope:wght@400;500;600;700;800&family=Oswald:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  >
+
+  <style>
+    /* =========================================================
+       01. ОСНОВА
+       ========================================================= */
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    :root {
+      --bg: #0d0e10;
+      --surface: #14161a;
+      --surface-light: #1b1e23;
+      --surface-hover: #22262c;
+      --text: #f1f2f4;
+      --muted: #a5acb7;
+      --faint: #929aa6;
+      --line: #30343a;
+      --line-light: #41464e;
+      --amber: #e09145;
+      --amber-hover: #f0a65f;
+      --amber-dark: #231a12;
+      --black: #101113;
+      --display: "Oswald", "Arial Narrow", sans-serif;
+      --body: "Manrope", Arial, sans-serif;
+      --mono: "IBM Plex Mono", monospace;
+      --radius: 3px;
+      --container: 1440px;
+      --gutter: clamp(24px, 5.55vw, 96px);
+    }
+
+    html,
+    body {
+      overflow-x: clip;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 24px;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: var(--body);
+      font-size: 16px;
+      line-height: 1.6;
+      font-weight: 500;
+      font-variant-numeric: tabular-nums;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    ::selection {
+      background: var(--amber);
+      color: var(--black);
+    }
+
+    button,
+    input,
+    textarea {
+      font: inherit;
+      color: inherit;
+    }
+
+    button,
+    a {
+      -webkit-tap-highlight-color: transparent;
+      touch-action: manipulation;
+    }
+
+    button {
+      border: 0;
+      background: none;
+      cursor: pointer;
+    }
+
+    button:disabled {
+      cursor: not-allowed;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    svg {
+      display: block;
+      flex-shrink: 0;
+    }
+
+    fieldset {
+      border: 0;
+      min-width: 0;
+    }
+
+    [hidden] {
+      display: none !important;
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--amber-hover);
+      outline-offset: 5px;
+    }
+
+    .container {
+      width: min(
+        calc(100% - var(--gutter) * 2),
+        var(--container)
+      );
+      margin-inline: auto;
+    }
+
+    .icon {
+      width: 22px;
+      height: 22px;
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 1.7;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    .mono {
+      font-family: var(--mono);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .accent {
+      color: var(--amber);
+    }
+
+    .muted {
+      color: var(--muted);
+    }
+
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: clip;
+      clip-path: inset(50%);
+      white-space: nowrap;
+      border: 0;
+    }
+
+    .skip-link {
+      position: absolute;
+      z-index: 100;
+      left: 12px;
+      top: 12px;
+      padding: 14px 20px;
+      background: var(--amber);
+      color: var(--black);
+      transform: translateY(-160%);
+    }
+
+    .skip-link:focus {
+      transform: translateY(0);
+    }
+
+    .eyebrow {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-family: var(--mono);
+      font-size: 11px;
+      font-weight: 500;
+      letter-spacing: .12em;
+      line-height: 1.6;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+
+    .eyebrow::before {
+      content: "";
+      width: 24px;
+      height: 2px;
+      background: var(--amber);
+      flex-shrink: 0;
+    }
+
+    .section-title {
+      font-family: var(--display);
+      font-weight: 500;
+      font-size: clamp(46px, 5.4vw, 84px);
+      line-height: 1.09;
+      letter-spacing: -.025em;
+      text-transform: uppercase;
+      text-wrap: balance;
+    }
+
+    .section-copy {
+      color: var(--muted);
+      max-width: 490px;
+      font-size: 15px;
+      line-height: 1.8;
+    }
+
+    .section-space {
+      padding-block: clamp(80px, 9vw, 144px);
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 16px;
+      min-height: 56px;
+      padding: 15px 23px;
+      border: 1px solid transparent;
+      border-radius: var(--radius);
+      font-weight: 800;
+      font-size: 14px;
+      line-height: 1.4;
+      text-align: center;
+      transition:
+        background .2s ease,
+        color .2s ease,
+        border-color .2s ease;
+    }
+
+    .btn .icon {
+      width: 20px;
+      height: 20px;
+      transition: transform .2s ease;
+    }
+
+    .btn-primary {
+      background: var(--amber);
+      color: var(--black);
+    }
+
+    .btn-primary:hover {
+      background: var(--amber-hover);
+    }
+
+    .btn-primary:hover .icon {
+      transform: translateX(3px);
+    }
+
+    .btn-outline {
+      background: rgba(13, 14, 16, .35);
+      color: var(--text);
+      border-color: #555b63;
+    }
+
+    .btn-outline:hover {
+      background: var(--surface-light);
+      border-color: var(--amber);
+    }
+
+    .text-link {
+      display: inline-flex;
+      align-items: center;
+      justify-content: flex-start;
+      gap: 10px;
+      min-height: 48px;
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--text);
+      transition: color .2s ease;
+    }
+
+    .text-link:hover {
+      color: var(--amber-hover);
+    }
+
+    .text-link .icon {
+      width: 18px;
+      height: 18px;
+      color: var(--amber);
+    }
+
+    .photo {
+      position: relative;
+      isolation: isolate;
+      background:
+        radial-gradient(
+          ellipse at 75% 35%,
+          #383b3f 0%,
+          #1b1e23 35%,
+          #101114 78%
+        );
+      overflow: clip;
+    }
+
+    .photo > img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      z-index: -1;
+    }
+
+    .photo > img.failed {
+      opacity: 0;
+    }
+
+    /* =========================================================
+       02. ШАПКА
+       ========================================================= */
+
+    .header {
+      position: relative;
+      z-index: 5;
+      background: var(--bg);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .header-inner {
+      min-height: 82px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 30px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 11px;
+      min-height: 48px;
+      flex-shrink: 0;
+    }
+
+    .brand-symbol {
+      width: 38px;
+      height: 34px;
+      color: var(--amber);
+    }
+
+    .brand-word {
+      font-family: var(--display);
+      font-size: 25px;
+      font-weight: 600;
+      line-height: 1;
+      letter-spacing: -.04em;
+      text-transform: uppercase;
+      white-space: nowrap;
+    }
+
+    .brand-word span {
+      color: var(--amber);
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      gap: clamp(20px, 2.7vw, 44px);
+    }
+
+    .nav a {
+      display: flex;
+      align-items: center;
+      min-height: 48px;
+      font-size: 14px;
+      font-weight: 600;
+      color: #c5cad1;
+      white-space: nowrap;
+      transition: color .2s ease;
+    }
+
+    .nav a:hover {
+      color: var(--amber);
+    }
+
+    .header-contact {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+    }
+
+    .header-phone {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      min-height: 48px;
+      font-family: var(--mono);
+      font-weight: 500;
+      font-size: 16px;
+      white-space: nowrap;
+    }
+
+    .header-phone:hover {
+      color: var(--amber-hover);
+    }
+
+    .header-phone .icon {
+      color: var(--amber);
+      width: 18px;
+      height: 18px;
+    }
+
+    .header-route {
+      min-height: 44px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 10px 16px;
+      font-size: 13px;
+      font-weight: 700;
+      border: 1px solid var(--line-light);
+      border-radius: var(--radius);
+      transition: border-color .2s ease;
+    }
+
+    .header-route:hover {
+      border-color: var(--amber);
+    }
+
+    .header-route .icon {
+      width: 17px;
+      height: 17px;
+      color: var(--amber);
+    }
+
+    .menu-toggle,
+    .mobile-nav {
+      display: none;
+    }
+
+    /* =========================================================
+       03. ПЕРВЫЙ ЭКРАН
+       ========================================================= */
+
+    .hero {
+      display: flex;
+      flex-direction: column;
+      min-height: min(850px, calc(100svh - 82px));
+    }
+
+    .hero-main {
+      flex: 1;
+      position: relative;
+      isolation: isolate;
+      display: flex;
+      align-items: center;
+      min-height: 490px;
+    }
+
+    .hero-image {
+      position: absolute;
+      inset: 0;
+      z-index: -3;
+      background:
+        radial-gradient(
+          ellipse at 75% 55%,
+          #4a4037 0%,
+          #24282d 26%,
+          #111317 67%,
+          #0d0e10 100%
+        );
+    }
+
+    .hero-image img {
+      object-position: 66% 56%;
+      filter: brightness(.78) saturate(.69) contrast(1.1);
+    }
+
+    .hero-main::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: -2;
+      pointer-events: none;
+      background:
+        linear-gradient(
+          90deg,
+          #0d0e10 0%,
+          rgba(13, 14, 16, .96) 13%,
+          rgba(13, 14, 16, .83) 32%,
+          rgba(13, 14, 16, .48) 51%,
+          rgba(13, 14, 16, .09) 79%
+        ),
+        linear-gradient(
+          0deg,
+          rgba(13, 14, 16, .92) 0%,
+          transparent 28%,
+          transparent 72%,
+          rgba(13, 14, 16, .3) 100%
+        );
+    }
+
+    .hero-main::after {
+      content: "";
+      position: absolute;
+      pointer-events: none;
+      inset: 0;
+      z-index: -1;
+      opacity: .2;
+      background-image:
+        url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Cpath fill='%23fff' opacity='.17' filter='url(%23n)' d='M0 0h180v180H0z'/%3E%3C/svg%3E");
+    }
+
+    .hero-inner {
+      position: relative;
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      align-items: end;
+      gap: 28px;
+      padding-block: clamp(44px, 6.2vh, 90px);
+    }
+
+    .hero-content {
+      max-width: 830px;
+    }
+
+    .hero-kicker {
+      margin-bottom: clamp(20px, 3vh, 32px);
+      color: #c1c6ce;
+    }
+
+    .hero-title {
+      font-family: var(--display);
+      font-weight: 600;
+      font-size: clamp(68px, min(6.45vw, 11.5vh), 115px);
+      letter-spacing: -.035em;
+      line-height: 1.035;
+      text-transform: uppercase;
+    }
+
+    .hero-title span {
+      display: block;
+    }
+
+    .hero-title .hero-muted {
+      color: #b9bec5;
+    }
+
+    .hero-description {
+      max-width: 510px;
+      margin-top: clamp(20px, 3.4vh, 32px);
+      font-size: clamp(15px, 1.2vw, 18px);
+      line-height: 1.7;
+      font-weight: 500;
+      color: #c2c7cf;
+      text-wrap: pretty;
+    }
+
+    .hero-actions {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: clamp(24px, 4vh, 37px);
+    }
+
+    .hero-actions .btn-primary {
+      min-width: 229px;
+    }
+
+    .hero-actions .btn-outline {
+      min-width: 170px;
+    }
+
+    .hero-sign {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      padding: 19px 0 19px 20px;
+      align-self: end;
+      border-left: 1px solid rgba(255, 255, 255, .35);
+      text-shadow: 0 2px 10px #0d0e10;
+    }
+
+    .hero-sign-arrow {
+      width: 65px;
+      height: 65px;
+      color: var(--amber);
+      transition: transform .25s ease;
+    }
+
+    .hero-sign:hover .hero-sign-arrow {
+      transform: translate(-4px, 4px);
+    }
+
+    .hero-sign small {
+      display: block;
+      margin-bottom: 5px;
+      font-family: var(--mono);
+      font-size: 10px;
+      color: #d1d4da;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+    }
+
+    .hero-sign strong {
+      display: block;
+      font-family: var(--display);
+      font-size: clamp(20px, 2vw, 30px);
+      font-weight: 500;
+      line-height: 1.2;
+      text-transform: uppercase;
+    }
+
+    .hero-info {
+      background: #111316;
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .hero-info-inner {
+      min-height: 110px;
+      display: grid;
+      grid-template-columns: 1.4fr 1fr 1fr 1.05fr;
+      align-items: stretch;
+    }
+
+    .info-item {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+      min-width: 0;
+      padding: 22px clamp(16px, 2.4vw, 40px);
+      border-left: 1px solid var(--line);
+    }
+
+    .info-item:first-child {
+      border-left: 0;
+      padding-left: 0;
+    }
+
+    .info-item:last-child {
+      padding-right: 0;
+    }
+
+    .info-item > .icon {
+      width: 25px;
+      height: 25px;
+      color: var(--amber);
+    }
+
+    .info-caption {
+      display: block;
+      color: var(--muted);
+      font-size: 12px;
+      margin-bottom: 4px;
+    }
+
+    .info-value {
+      display: block;
+      font-size: 14px;
+      font-weight: 700;
+      line-height: 1.5;
+    }
+
+    .info-item:hover .info-value {
+      color: var(--amber-hover);
+    }
+
+    .info-rating {
+      display: flex;
+      align-items: baseline;
+      gap: 10px;
+    }
+
+    .info-rating strong {
+      font-family: var(--display);
+      font-size: 35px;
+      line-height: 1;
+      font-weight: 500;
+    }
+
+    .info-stars {
+      font-size: 13px;
+      color: var(--amber);
+      letter-spacing: 2px;
+    }
+
+    /* =========================================================
+       04. ВЕДОМОСТЬ РАБОТ
+       ========================================================= */
+
+    .works {
+      position: relative;
+    }
+
+    .works-heading {
+      display: grid;
+      grid-template-columns: 1.5fr 1fr;
+      align-items: end;
+      gap: 48px;
+      margin-bottom: 53px;
+    }
+
+    .works-heading .eyebrow,
+    .reputation .eyebrow,
+    .visit .eyebrow {
+      margin-bottom: 24px;
+    }
+
+    .works-heading .section-copy {
+      justify-self: end;
+      padding-bottom: 5px;
+      max-width: 400px;
+    }
+
+    .workbench {
+      display: grid;
+      grid-template-columns: minmax(0, 1.85fr) minmax(310px, 1fr);
+      gap: clamp(28px, 4vw, 64px);
+      align-items: start;
+    }
+
+    .catalog {
+      min-width: 0;
+    }
+
+    .category-tabs {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .category-tab {
+      position: relative;
+      padding: 21px 12px 22px 0;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-start;
+      align-items: flex-start;
+      gap: 10px;
+      color: var(--muted);
+      text-align: left;
+      transition: color .2s ease;
+    }
+
+    .category-tab::after {
+      content: "";
+      position: absolute;
+      bottom: -1px;
+      left: 0;
+      height: 2px;
+      width: 100%;
+      background: transparent;
+    }
+
+    .category-tab[aria-selected="true"] {
+      color: var(--text);
+    }
+
+    .category-tab[aria-selected="true"]::after {
+      background: var(--amber);
+    }
+
+    .category-tab:hover {
+      color: var(--text);
+    }
+
+    .category-tab-number {
+      font-family: var(--mono);
+      font-size: 11px;
+      letter-spacing: .05em;
+    }
+
+    .category-tab[aria-selected="true"] .category-tab-number {
+      color: var(--amber);
+    }
+
+    .category-tab-title {
+      font-weight: 700;
+      font-size: clamp(13px, 1.2vw, 17px);
+      line-height: 1.4;
+    }
+
+    .category-counter {
+      color: var(--amber);
+    }
+
+    .category-visual {
+      min-height: 215px;
+      margin-top: 26px;
+      display: flex;
+      align-items: flex-end;
+      padding: 25px 27px;
+    }
+
+    .category-visual img {
+      object-position: center 53%;
+      filter: saturate(.66) brightness(.78);
+    }
+
+    .category-visual::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: -1;
+      background:
+        linear-gradient(
+          90deg,
+          rgba(10, 12, 15, .86),
+          rgba(10, 12, 15, .53) 54%,
+          rgba(10, 12, 15, .1)
+        ),
+        linear-gradient(
+          0deg,
+          rgba(10, 12, 15, .6),
+          transparent 75%
+        );
+    }
+
+    .category-visual-copy {
+      max-width: 69%;
+    }
+
+    .category-visual-title {
+      font-family: var(--display);
+      font-size: clamp(32px, 3.3vw, 50px);
+      text-transform: uppercase;
+      line-height: 1.1;
+      font-weight: 500;
+      margin-bottom: 12px;
+    }
+
+    .category-visual-text {
+      color: #d2d6dc;
+      font-size: 14px;
+      line-height: 1.65;
+      max-width: 430px;
+    }
+
+    .category-index {
+      position: absolute;
+      right: 22px;
+      top: 19px;
+      font-size: 12px;
+      color: #e3e5e8;
+      font-family: var(--mono);
+    }
+
+    .list-heading {
+      min-height: 66px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      color: var(--muted);
+      font-size: 11px;
+      letter-spacing: .08em;
+      font-family: var(--mono);
+      text-transform: uppercase;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .service-row {
+      position: relative;
+      display: grid;
+      grid-template-columns: 25px minmax(0, 1fr) auto;
+      align-items: center;
+      gap: 16px;
+      padding: 21px 0;
+      min-height: 84px;
+      cursor: pointer;
+      border-bottom: 1px solid var(--line);
+      transition: background .2s ease;
+    }
+
+    .service-row:hover {
+      background: rgba(255, 255, 255, .025);
+    }
+
+    .service-row.is-checked {
+      background:
+        linear-gradient(
+          90deg,
+          rgba(224, 145, 69, .075),
+          transparent 85%
+        );
+    }
+
+    .service-row input {
+      position: absolute;
+      opacity: 0;
+      width: 24px;
+      height: 24px;
+      left: 0;
+      top: 50%;
+      transform: translateY(-50%);
+    }
+
+    .service-check {
+      display: grid;
+      place-items: center;
+      width: 24px;
+      height: 24px;
+      border: 1px solid #656d79;
+      border-radius: 2px;
+      color: transparent;
+      transition: .2s ease;
+    }
+
+    .service-check .icon {
+      width: 17px;
+      height: 17px;
+      stroke-width: 2.5;
+    }
+
+    .service-row:hover .service-check {
+      border-color: var(--amber);
+    }
+
+    .service-row input:focus-visible + .service-check {
+      outline: 2px solid var(--amber-hover);
+      outline-offset: 5px;
+    }
+
+    .service-row input:checked + .service-check {
+      border-color: var(--amber);
+      background: var(--amber);
+      color: var(--black);
+    }
+
+    .service-name {
+      display: block;
+      font-weight: 700;
+      font-size: 16px;
+      line-height: 1.5;
+    }
+
+    .service-description {
+      display: block;
+      margin-top: 4px;
+      color: var(--muted);
+      font-size: 13px;
+      line-height: 1.65;
+    }
+
+    .service-price {
+      font-family: var(--mono);
+      font-size: 15px;
+      font-weight: 500;
+      white-space: nowrap;
+      text-align: right;
+    }
+
+    .service-price.unknown {
+      font-family: var(--body);
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--muted);
+    }
+
+    .catalog-footnote {
+      display: flex;
+      gap: 10px;
+      align-items: flex-start;
+      margin-top: 23px;
+      font-size: 13px;
+      line-height: 1.7;
+      color: var(--muted);
+    }
+
+    .catalog-footnote .icon {
+      width: 17px;
+      height: 17px;
+      margin-top: 3px;
+      color: var(--amber);
+    }
+
+    .summary {
+      position: sticky;
+      top: 24px;
+      min-width: 0;
+      padding: clamp(22px, 2.6vw, 36px);
+      background: var(--surface);
+      border-top: 3px solid var(--amber);
+    }
+
+    .summary-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 25px;
+    }
+
+    .summary-label {
+      color: var(--muted);
+      font-family: var(--mono);
+      font-size: 11px;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+    }
+
+    .summary-number {
+      color: var(--amber);
+      font-family: var(--mono);
+      font-size: 12px;
+    }
+
+    .summary-title {
+      font-family: var(--display);
+      font-weight: 500;
+      line-height: 1.2;
+      font-size: clamp(29px, 2.6vw, 40px);
+      text-transform: uppercase;
+      margin-bottom: 22px;
+    }
+
+    .summary-empty {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 14px;
+      padding: 23px 0 27px;
+      border-block: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.7;
+    }
+
+    .summary-empty .icon {
+      width: 33px;
+      height: 33px;
+      stroke-width: 1.35;
+      color: var(--amber);
+    }
+
+    .selected-list {
+      list-style: none;
+      border-top: 1px solid var(--line);
+    }
+
+    .selected-item {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 40px;
+      align-items: center;
+      padding: 9px 0;
+      gap: 10px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .selected-item strong {
+      font-size: 14px;
+      line-height: 1.5;
+      font-weight: 600;
+      display: block;
+    }
+
+    .selected-item small {
+      color: var(--muted);
+      display: block;
+      margin-top: 4px;
+      font-size: 12px;
+    }
+
+    .remove-item {
+      display: grid;
+      place-items: center;
+      min-height: 48px;
+      width: 40px;
+      color: var(--muted);
+      transition: color .2s ease;
+    }
+
+    .remove-item:hover {
+      color: var(--amber);
+    }
+
+    .remove-item .icon {
+      width: 17px;
+      height: 17px;
+    }
+
+    .clear-selection {
+      display: inline-flex;
+      align-items: center;
+      min-height: 48px;
+      color: var(--muted);
+      font-size: 13px;
+      text-decoration: underline;
+      text-underline-offset: 4px;
+    }
+
+    .clear-selection:hover {
+      color: var(--text);
+    }
+
+    .summary-total {
+      padding-block: 24px;
+    }
+
+    .summary-total-label {
+      display: block;
+      font-size: 13px;
+      color: var(--muted);
+      margin-bottom: 7px;
+    }
+
+    .summary-total-value {
+      display: block;
+      font-family: var(--display);
+      font-size: clamp(28px, 2.7vw, 42px);
+      font-weight: 500;
+      line-height: 1.2;
+      color: var(--text);
+      overflow-wrap: anywhere;
+    }
+
+    .summary-total-note {
+      margin-top: 10px;
+      color: var(--muted);
+      font-size: 12px;
+      line-height: 1.65;
+    }
+
+    .message-field {
+      margin-bottom: 20px;
+    }
+
+    .message-field label {
+      font-size: 13px;
+      display: block;
+      color: #d7dbe0;
+      margin-bottom: 9px;
+    }
+
+    .message-field textarea,
+    .manual-copy textarea {
+      display: block;
+      width: 100%;
+      min-height: 86px;
+      resize: vertical;
+      border: 1px solid var(--line-light);
+      border-radius: var(--radius);
+      background: #101215;
+      padding: 13px 14px;
+      font-size: 14px;
+      line-height: 1.65;
+    }
+
+    textarea::placeholder {
+      color: #929aa6;
+    }
+
+    .summary-contact-title {
+      margin-bottom: 12px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    .messengers {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 8px;
+    }
+
+    .messenger {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 9px;
+      min-height: 50px;
+      padding: 11px 8px;
+      border: 1px solid var(--line-light);
+      border-radius: var(--radius);
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--text);
+      transition: .2s ease;
+    }
+
+    .messenger:hover {
+      border-color: var(--amber);
+      color: var(--amber-hover);
+    }
+
+    .messenger .icon {
+      width: 18px;
+      height: 18px;
+    }
+
+    .messenger.primary {
+      color: var(--black);
+      background: var(--amber);
+      border-color: var(--amber);
+    }
+
+    .messenger.primary:hover {
+      background: var(--amber-hover);
+    }
+
+    .summary-tip {
+      color: var(--muted);
+      font-size: 12px;
+      line-height: 1.7;
+      margin-top: 15px;
+    }
+
+    .copy-status {
+      font-size: 13px;
+      margin-top: 12px;
+      color: var(--amber-hover);
+    }
+
+    .copy-status:empty {
+      display: none;
+    }
+
+    .manual-copy {
+      margin-top: 15px;
+    }
+
+    .manual-copy label {
+      display: block;
+      font-size: 13px;
+      margin-bottom: 8px;
+    }
+
+    .manual-copy textarea {
+      min-height: 180px;
+    }
+
+    .mobile-summary-jump {
+      display: none;
+    }
+
+    /* =========================================================
+       05. ВИЗУАЛЬНАЯ ПАУЗА
+       ========================================================= */
+
+    .inspection {
+      display: grid;
+      grid-template-columns: 1.25fr 1fr;
+      min-height: 430px;
+      border-block: 1px solid var(--line);
+    }
+
+    .inspection-image {
+      min-height: 420px;
+    }
+
+    .inspection-image img {
+      object-position: center 55%;
+      filter: brightness(.8) saturate(.7);
+    }
+
+    .inspection-image::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: -1;
+      background:
+        linear-gradient(
+          90deg,
+          transparent 60%,
+          rgba(13, 14, 16, .3)
+        ),
+        linear-gradient(
+          0deg,
+          rgba(13, 14, 16, .7),
+          transparent 50%
+        );
+    }
+
+    .image-marker {
+      position: absolute;
+      bottom: 25px;
+      left: max(var(--gutter), calc((100vw - 1440px) / 2));
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      color: #d1d5dc;
+      font-family: var(--mono);
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: .08em;
+    }
+
+    .image-marker::before {
+      content: "";
+      height: 2px;
+      width: 20px;
+      background: var(--amber);
+    }
+
+    .inspection-content {
+      padding: clamp(40px, 6vw, 94px);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      background: var(--surface);
+    }
+
+    .inspection-content .eyebrow {
+      margin-bottom: 23px;
+    }
+
+    .inspection-title {
+      font-family: var(--display);
+      font-size: clamp(39px, 4.4vw, 66px);
+      font-weight: 500;
+      line-height: 1.12;
+      text-transform: uppercase;
+      max-width: 510px;
+      margin-bottom: 25px;
+    }
+
+    .inspection-content p {
+      font-size: 15px;
+      color: var(--muted);
+      line-height: 1.85;
+      max-width: 455px;
+    }
+
+    .inspection-content .text-link {
+      align-self: flex-start;
+      margin-top: 19px;
+    }
+
+    /* =========================================================
+       06. РЕПУТАЦИЯ
+       ========================================================= */
+
+    .reputation-grid {
+      display: grid;
+      grid-template-columns: .95fr 1.05fr;
+      gap: clamp(44px, 7vw, 115px);
+      align-items: start;
+    }
+
+    .rating-main {
+      display: flex;
+      align-items: center;
+      gap: 26px;
+      margin: 30px 0 22px;
+    }
+
+    .rating-number {
+      font-family: var(--display);
+      font-size: clamp(100px, 11vw, 168px);
+      font-weight: 500;
+      letter-spacing: -.05em;
+      line-height: 1;
+    }
+
+    .rating-stars {
+      display: flex;
+      gap: 5px;
+      color: var(--amber);
+      margin-bottom: 12px;
+    }
+
+    .rating-stars svg {
+      width: clamp(20px, 2.1vw, 30px);
+      height: clamp(20px, 2.1vw, 30px);
+    }
+
+    .rating-meta {
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.8;
+    }
+
+    .rating-source {
+      color: var(--text);
+      font-weight: 700;
+    }
+
+    .reputation-counts {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 28px;
+      margin-top: 31px;
+      padding-top: 22px;
+      border-top: 1px solid var(--line);
+    }
+
+    .reputation-counts a {
+      display: flex;
+      align-items: baseline;
+      gap: 7px;
+      min-height: 48px;
+      padding-block: 8px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .reputation-counts strong {
+      font-family: var(--mono);
+      font-size: 21px;
+      font-weight: 500;
+      color: var(--text);
+    }
+
+    .reputation-counts a:hover,
+    .reputation-counts a:hover strong {
+      color: var(--amber);
+    }
+
+    .award {
+      display: grid;
+      grid-template-columns: 74px 1fr;
+      align-items: center;
+      gap: 25px;
+      padding: 30px 0;
+      border-block: 1px solid var(--line);
+    }
+
+    .award-symbol {
+      width: 74px;
+      height: 80px;
+      color: var(--amber);
+    }
+
+    .award-title {
+      font-family: var(--display);
+      font-size: clamp(27px, 2.8vw, 42px);
+      line-height: 1.2;
+      font-weight: 500;
+      text-transform: uppercase;
+      margin-bottom: 8px;
+    }
+
+    .award p {
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    .metrics {
+      margin-top: 22px;
+    }
+
+    .metric-row {
+      display: grid;
+      grid-template-columns: minmax(120px, 1fr) 1fr 56px;
+      gap: 16px;
+      align-items: center;
+      min-height: 45px;
+      font-size: 14px;
+    }
+
+    .metric-track {
+      height: 3px;
+      background: var(--line);
+    }
+
+    .metric-bar {
+      height: 100%;
+      background: var(--amber);
+    }
+
+    .metric-value {
+      font-family: var(--mono);
+      font-size: 14px;
+      text-align: right;
+    }
+
+    .reputation-description {
+      color: var(--muted);
+      line-height: 1.8;
+      margin: 25px 0 15px;
+      font-size: 15px;
+      max-width: 470px;
+    }
+
+    .photo-disclaimer {
+      margin-top: 50px;
+      padding-top: 20px;
+      border-top: 1px solid var(--line);
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0 12px;
+      color: var(--muted);
+      font-size: 12px;
+    }
+
+    .photo-disclaimer a {
+      display: inline-flex;
+      min-height: 48px;
+      align-items: center;
+      text-decoration: underline;
+      text-underline-offset: 4px;
+      color: #c4cad2;
+    }
+
+    .photo-disclaimer a:hover {
+      color: var(--amber);
+    }
+
+    /* =========================================================
+       07. ЗАЕЗД И КАРТА
+       ========================================================= */
+
+    .visit {
+      background: var(--surface);
+      border-top: 1px solid var(--line);
+    }
+
+    .visit-heading {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 40px;
+      align-items: end;
+      margin-bottom: 44px;
+    }
+
+    .visit-heading .section-title {
+      max-width: 900px;
+    }
+
+    .visit-direction {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 24px;
+      padding-bottom: 7px;
+    }
+
+    .parking-p {
+      width: 92px;
+      height: 92px;
+      border: 2px solid var(--amber);
+      border-radius: var(--radius);
+      display: grid;
+      place-items: center;
+      font-family: var(--display);
+      font-size: 66px;
+      color: var(--amber);
+      line-height: 1;
+      font-weight: 500;
+    }
+
+    .visit-arrow {
+      width: 115px;
+      height: 115px;
+      color: var(--amber);
+    }
+
+    .visit-grid {
+      display: grid;
+      grid-template-columns: minmax(0, .85fr) minmax(0, 1.3fr);
+      gap: clamp(34px, 5vw, 80px);
+      align-items: stretch;
+    }
+
+    .visit-info {
+      border-top: 1px solid var(--line-light);
+      padding-top: 29px;
+    }
+
+    .address {
+      font-style: normal;
+    }
+
+    .address h3 {
+      font-size: clamp(22px, 2vw, 30px);
+      font-weight: 700;
+      line-height: 1.45;
+      margin-bottom: 13px;
+    }
+
+    .address p {
+      color: var(--muted);
+      font-size: 15px;
+      line-height: 1.8;
+    }
+
+    .visit-actions {
+      margin: 25px 0;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px 22px;
+    }
+
+    .transport-main {
+      padding-block: 22px;
+      border-block: 1px solid var(--line);
+      display: grid;
+      gap: 17px;
+    }
+
+    .transport-row {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      align-items: center;
+      gap: 14px;
+      font-size: 14px;
+    }
+
+    .transport-name {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .transport-name .icon {
+      color: var(--amber);
+      width: 20px;
+      height: 20px;
+    }
+
+    .transport-distance {
+      color: var(--muted);
+      font-family: var(--mono);
+      font-size: 13px;
+      white-space: nowrap;
+    }
+
+    .transport-details {
+      border-bottom: 1px solid var(--line);
+    }
+
+    .transport-details summary {
+      list-style: none;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      min-height: 62px;
+      font-size: 14px;
+      font-weight: 700;
+    }
+
+    .transport-details summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .transport-details summary .icon {
+      color: var(--amber);
+      width: 20px;
+      height: 20px;
+      transition: transform .2s ease;
+    }
+
+    .transport-details[open] summary .icon {
+      transform: rotate(45deg);
+    }
+
+    .transport-extra {
+      display: grid;
+      gap: 16px;
+      padding-bottom: 23px;
+    }
+
+    .transport-extra .transport-name {
+      color: var(--muted);
+    }
+
+    .visit-contact {
+      margin-top: 26px;
+      display: grid;
+      gap: 5px;
+    }
+
+    .visit-contact small {
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .visit-contact-phone {
+      display: inline-flex;
+      align-items: center;
+      justify-self: start;
+      min-height: 48px;
+      font-family: var(--mono);
+      font-size: clamp(21px, 2.2vw, 30px);
+      font-weight: 500;
+    }
+
+    .visit-contact-phone:hover {
+      color: var(--amber);
+    }
+
+    .contact-channels {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0 20px;
+    }
+
+    .contact-channels a {
+      display: inline-flex;
+      min-height: 48px;
+      align-items: center;
+      gap: 7px;
+      color: var(--muted);
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+    .contact-channels a:hover {
+      color: var(--amber);
+    }
+
+    .contact-channels .icon {
+      width: 16px;
+      height: 16px;
+    }
+
+    .map-wrap {
+      display: flex;
+      flex-direction: column;
+      min-height: 510px;
+      background: #191d22;
+      border: 1px solid var(--line-light);
+    }
+
+    .map-canvas {
+      position: relative;
+      flex: 1;
+      min-height: 420px;
+      isolation: isolate;
+      background-color: #171a1f;
+      background-image:
+        linear-gradient(#252a30 1px, transparent 1px),
+        linear-gradient(90deg, #252a30 1px, transparent 1px);
+      background-size: 42px 42px;
+    }
+
+    .map-canvas iframe {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+
+    .map-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px 18px;
+      min-height: 64px;
+      padding: 8px 20px;
+      border-top: 1px solid var(--line);
+      background: var(--surface-light);
+    }
+
+    .map-coordinates {
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    .map-footer .text-link {
+      font-size: 13px;
+    }
+
+    /* =========================================================
+       08. ПОДВАЛ
+       ========================================================= */
+
+    .footer {
+      border-top: 1px solid var(--line);
+    }
+
+    .footer-top {
+      display: grid;
+      grid-template-columns: 1fr 1fr auto;
+      align-items: center;
+      gap: 30px;
+      padding-block: 40px;
+    }
+
+    .footer-brand p {
+      margin-top: 10px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    .footer-middle {
+      font-size: 14px;
+      color: var(--muted);
+      line-height: 1.8;
+    }
+
+    .back-top {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      min-height: 48px;
+      font-size: 14px;
+      font-weight: 700;
+    }
+
+    .back-top .icon {
+      color: var(--amber);
+    }
+
+    .back-top:hover {
+      color: var(--amber);
+    }
+
+    .footer-bottom {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      border-top: 1px solid var(--line);
+      padding-block: 22px;
+      color: var(--muted);
+      font-size: 12px;
+    }
+
+    .footer-marking {
+      width: 110px;
+      height: 12px;
+      opacity: .6;
+      background:
+        repeating-linear-gradient(
+          -55deg,
+          var(--amber) 0,
+          var(--amber) 5px,
+          transparent 5px,
+          transparent 12px
+        );
+    }
+
+    /* =========================================================
+       09. АДАПТИВ: НОУТБУКИ
+       ========================================================= */
+
+    @media (min-width: 1101px) and (max-height: 815px) {
+      .header-inner {
+        min-height: 74px;
+      }
+
+      .hero {
+        min-height: calc(100svh - 74px);
+      }
+
+      .hero-main {
+        min-height: 465px;
+      }
+
+      .hero-inner {
+        padding-block: 36px;
+      }
+
+      .hero-title {
+        font-size: clamp(66px, min(6.15vw, 10.8vh), 88px);
+      }
+
+      .hero-kicker {
+        margin-bottom: 20px;
+      }
+
+      .hero-description {
+        margin-top: 22px;
+        font-size: 16px;
+        line-height: 1.65;
+      }
+
+      .hero-actions {
+        margin-top: 25px;
+      }
+
+      .hero-info-inner {
+        min-height: 100px;
+      }
+    }
+
+    @media (max-width: 1200px) {
+      .header-route {
+        display: none;
+      }
+
+      .header-inner {
+        gap: 22px;
+      }
+
+      .hero-sign {
+        gap: 12px;
+        padding-left: 15px;
+      }
+
+      .hero-sign-arrow {
+        width: 52px;
+        height: 52px;
+      }
+
+      .info-item {
+        padding-inline: 19px;
+        gap: 12px;
+      }
+
+      .info-item > .icon {
+        width: 21px;
+        height: 21px;
+      }
+
+      .info-value {
+        font-size: 13px;
+      }
+    }
+
+    @media (max-width: 1050px) {
+      .nav {
+        gap: 22px;
+      }
+
+      .nav a {
+        font-size: 13px;
+      }
+
+      .header-phone {
+        font-size: 14px;
+      }
+
+      .brand-word {
+        font-size: 23px;
+      }
+
+      .brand-symbol {
+        width: 32px;
+      }
+
+      .hero-sign {
+        display: none;
+      }
+
+      .hero-inner {
+        grid-template-columns: 1fr;
+      }
+
+      .hero-title {
+        font-size: clamp(65px, 8.6vw, 88px);
+      }
+
+      .hero-info-inner {
+        grid-template-columns: 1.2fr 1fr;
+      }
+
+      .info-item {
+        min-height: 88px;
+        padding: 17px 24px;
+      }
+
+      .info-item:nth-child(odd) {
+        border-left: 0;
+        padding-left: 0;
+      }
+
+      .info-item:nth-child(n + 3) {
+        border-top: 1px solid var(--line);
+      }
+
+      .workbench {
+        grid-template-columns: minmax(0, 1.5fr) minmax(290px, 1fr);
+        gap: 28px;
+      }
+
+      .category-tabs {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .category-tab {
+        padding: 16px 10px 17px 0;
+        gap: 5px;
+      }
+
+      .category-tab:nth-child(-n + 2) {
+        border-bottom: 1px solid var(--line);
+      }
+
+      .category-tab-title {
+        font-size: 15px;
+      }
+
+      .service-row {
+        gap: 12px;
+        grid-template-columns: 24px minmax(0, 1fr);
+      }
+
+      .service-check {
+        grid-row: 1 / 3;
+      }
+
+      .service-price {
+        grid-column: 2;
+        text-align: left;
+      }
+
+      .service-price.unknown {
+        font-size: 12px;
+      }
+
+      .summary {
+        padding: 23px;
+      }
+
+      .messenger {
+        font-size: 12px;
+        gap: 6px;
+      }
+
+      .visit-grid {
+        grid-template-columns: 1fr 1.1fr;
+      }
+
+      .visit-direction {
+        gap: 15px;
+      }
+
+      .parking-p {
+        width: 75px;
+        height: 75px;
+        font-size: 52px;
+      }
+
+      .visit-arrow {
+        width: 87px;
+        height: 87px;
+      }
+    }
+
+    @media (max-width: 900px) {
+      .header-phone .icon {
+        display: none;
+      }
+
+      .nav {
+        gap: 16px;
+      }
+
+      .nav a:last-child {
+        display: none;
+      }
+
+      .hero {
+        min-height: auto;
+      }
+
+      .hero-main {
+        min-height: 585px;
+      }
+
+      .hero-main::before {
+        background:
+          linear-gradient(
+            90deg,
+            rgba(13, 14, 16, .96),
+            rgba(13, 14, 16, .76) 45%,
+            rgba(13, 14, 16, .25) 100%
+          ),
+          linear-gradient(
+            0deg,
+            rgba(13, 14, 16, .9),
+            transparent 60%
+          );
+      }
+
+      .works-heading {
+        grid-template-columns: 1.4fr 1fr;
+        gap: 30px;
+      }
+
+      .inspection {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .inspection-content {
+        padding: 45px 30px;
+      }
+
+      .reputation-grid {
+        gap: 40px;
+      }
+
+      .rating-main {
+        gap: 15px;
+      }
+
+      .rating-number {
+        font-size: 100px;
+      }
+
+      .rating-stars {
+        gap: 3px;
+      }
+
+      .award {
+        grid-template-columns: 53px 1fr;
+        gap: 17px;
+      }
+
+      .award-symbol {
+        width: 53px;
+        height: 65px;
+      }
+
+      .visit-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .map-wrap {
+        min-height: 460px;
+      }
+
+      .map-canvas {
+        min-height: 390px;
+      }
+
+      .footer-top {
+        grid-template-columns: 1fr auto;
+      }
+
+      .footer-middle {
+        grid-row: 2;
+      }
+    }
+
+    /* =========================================================
+       10. МОБИЛЬНАЯ ВЕРСИЯ
+       ========================================================= */
+
+    @media (max-width: 767px) {
+      :root {
+        --gutter: 20px;
+      }
+
+      html {
+        scroll-padding-top: 14px;
+      }
+
+      body {
+        font-size: 15px;
+      }
+
+      .header {
+        position: static;
+      }
+
+      .header-inner {
+        min-height: 69px;
+        gap: 12px;
+      }
+
+      .brand {
+        gap: 8px;
+      }
+
+      .brand-word {
+        font-size: 22px;
+      }
+
+      .brand-symbol {
+        width: 31px;
+        height: 28px;
+      }
+
+      .nav,
+      .header-route {
+        display: none;
+      }
+
+      .header-contact {
+        gap: 4px;
+      }
+
+      .header-phone {
+        width: 48px;
+        min-height: 48px;
+        justify-content: center;
+      }
+
+      .header-phone .icon {
+        display: block;
+        width: 22px;
+        height: 22px;
+      }
+
+      .header-phone span {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        overflow: clip;
+        clip-path: inset(50%);
+        white-space: nowrap;
+      }
+
+      .menu-toggle {
+        width: 48px;
+        min-height: 48px;
+        display: grid;
+        place-items: center;
+        border: 1px solid var(--line-light);
+        border-radius: var(--radius);
+      }
+
+      .menu-toggle .icon {
+        width: 23px;
+        height: 23px;
+      }
+
+      .mobile-nav:not([hidden]) {
+        display: grid;
+        padding-bottom: 14px;
+        border-top: 1px solid var(--line);
+      }
+
+      .mobile-nav a {
+        min-height: 56px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        border-bottom: 1px solid var(--line);
+        font-size: 15px;
+        font-weight: 700;
+      }
+
+      .mobile-nav .icon {
+        width: 18px;
+        height: 18px;
+        color: var(--amber);
+      }
+
+      .hero {
+        min-height: 0;
+      }
+
+      .hero-main {
+        min-height: 0;
+      }
+
+      .hero-image img {
+        object-position: 64% 50%;
+        filter: brightness(.69) saturate(.7);
+      }
+
+      .hero-main::before {
+        background:
+          linear-gradient(
+            90deg,
+            rgba(13, 14, 16, .89),
+            rgba(13, 14, 16, .43) 75%,
+            rgba(13, 14, 16, .35)
+          ),
+          linear-gradient(
+            0deg,
+            #0d0e10 0%,
+            rgba(13, 14, 16, .75) 27%,
+            transparent 82%
+          );
+      }
+
+      .hero-inner {
+        display: block;
+        padding: 55px 0 33px;
+      }
+
+      .hero-kicker {
+        margin-bottom: 25px;
+        font-size: 10px;
+        gap: 9px;
+        letter-spacing: .06em;
+      }
+
+      .eyebrow::before {
+        width: 18px;
+      }
+
+      .hero-title {
+        font-size: clamp(42px, 11vw, 76px);
+        letter-spacing: -.035em;
+        line-height: 1.11;
+      }
+
+      .hero-description {
+        margin-top: 24px;
+        font-size: 15px;
+        line-height: 1.75;
+      }
+
+      .hero-actions {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 10px;
+        margin-top: 28px;
+      }
+
+      .hero-actions .btn {
+        width: 100%;
+        min-height: 55px;
+      }
+
+      .hero-sign {
+        display: flex;
+        margin-top: 31px;
+        padding: 0;
+        border: 0;
+        gap: 14px;
+        min-height: 60px;
+      }
+
+      .hero-sign-arrow {
+        width: 49px;
+        height: 49px;
+      }
+
+      .hero-sign strong {
+        font-size: 23px;
+      }
+
+      .hero-sign small {
+        margin-bottom: 4px;
+        font-size: 10px;
+      }
+
+      .hero-sign br {
+        display: none;
+      }
+
+      .hero-info-inner {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .info-item {
+        min-height: 102px;
+        padding: 17px 0 17px 15px;
+        gap: 6px;
+        flex-direction: column;
+        align-items: flex-start;
+        justify-content: center;
+      }
+
+      .info-item:first-child {
+        padding-right: 12px;
+      }
+
+      .info-item:nth-child(odd) {
+        padding-right: 12px;
+      }
+
+      .info-item > .icon {
+        width: 19px;
+        height: 19px;
+      }
+
+      .info-caption {
+        font-size: 11px;
+        margin-bottom: 3px;
+      }
+
+      .info-value {
+        font-size: 12px;
+      }
+
+      .info-rating {
+        gap: 6px;
+      }
+
+      .info-rating strong {
+        font-size: 29px;
+      }
+
+      .info-stars {
+        font-size: 10px;
+        letter-spacing: 1px;
+      }
+
+      .section-space {
+        padding-block: 76px;
+      }
+
+      .section-title {
+        font-size: clamp(40px, 10.4vw, 64px);
+        line-height: 1.12;
+      }
+
+      .works-heading {
+        display: block;
+        margin-bottom: 32px;
+      }
+
+      .works-heading .eyebrow,
+      .reputation .eyebrow,
+      .visit .eyebrow {
+        margin-bottom: 19px;
+      }
+
+      .works-heading .section-copy {
+        margin-top: 19px;
+        font-size: 14px;
+      }
+
+      .workbench {
+        display: flex;
+        flex-direction: column;
+        gap: 34px;
+      }
+
+      .catalog,
+      .summary {
+        width: 100%;
+      }
+
+      .summary {
+        position: static;
+        padding: 24px 20px;
+      }
+
+      .category-tab {
+        min-height: 81px;
+        padding: 15px 8px 15px 0;
+      }
+
+      .category-tab-title {
+        font-size: 14px;
+      }
+
+      .category-tab-number {
+        font-size: 11px;
+      }
+
+      .category-visual {
+        min-height: 190px;
+        padding: 22px 18px;
+        margin-top: 21px;
+      }
+
+      .category-visual-copy {
+        max-width: 90%;
+      }
+
+      .category-visual-title {
+        font-size: 34px;
+      }
+
+      .category-visual-text {
+        font-size: 13px;
+      }
+
+      .category-index {
+        top: 14px;
+        right: 15px;
+      }
+
+      .list-heading {
+        min-height: 57px;
+        font-size: 10px;
+      }
+
+      .service-row {
+        min-height: 90px;
+        padding: 19px 0;
+        gap: 6px 14px;
+      }
+
+      .service-name {
+        font-size: 15px;
+      }
+
+      .service-description {
+        font-size: 13px;
+      }
+
+      .service-price {
+        font-size: 14px;
+      }
+
+      .service-price.unknown {
+        color: #b0b6bf;
+        font-size: 12px;
+      }
+
+      .catalog-footnote {
+        font-size: 12px;
+      }
+
+      .mobile-summary-jump:not([hidden]) {
+        display: flex;
+        width: 100%;
+        margin-top: 22px;
+      }
+
+      .summary-title {
+        font-size: 35px;
+      }
+
+      .summary-total-value {
+        font-size: 35px;
+      }
+
+      .summary-total-note {
+        font-size: 13px;
+      }
+
+      .selected-item {
+        grid-template-columns: minmax(0, 1fr) 48px;
+      }
+
+      .remove-item {
+        width: 48px;
+      }
+
+      .message-field textarea,
+      .manual-copy textarea {
+        font-size: 16px;
+      }
+
+      .messenger {
+        min-height: 52px;
+        font-size: 13px;
+      }
+
+      .inspection {
+        display: flex;
+        flex-direction: column;
+      }
+
+      .inspection-image {
+        min-height: 270px;
+      }
+
+      .inspection-content {
+        padding: 42px var(--gutter) 47px;
+      }
+
+      .inspection-title {
+        font-size: clamp(38px, 9.5vw, 56px);
+      }
+
+      .inspection-content p {
+        font-size: 14px;
+      }
+
+      .image-marker {
+        bottom: 18px;
+        font-size: 10px;
+      }
+
+      .reputation-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 30px;
+      }
+
+      .rating-main {
+        gap: 24px;
+        margin-top: 28px;
+      }
+
+      .rating-number {
+        font-size: clamp(100px, 27vw, 140px);
+      }
+
+      .rating-stars svg {
+        width: 22px;
+        height: 22px;
+      }
+
+      .rating-meta {
+        font-size: 13px;
+      }
+
+      .reputation-counts {
+        margin-top: 25px;
+        gap: 0 21px;
+      }
+
+      .reputation-counts a {
+        font-size: 13px;
+      }
+
+      .reputation-counts strong {
+        font-size: 19px;
+      }
+
+      .award {
+        grid-template-columns: 58px 1fr;
+      }
+
+      .award-title {
+        font-size: 29px;
+      }
+
+      .award-symbol {
+        width: 58px;
+        height: 70px;
+      }
+
+      .reputation-description {
+        font-size: 14px;
+      }
+
+      .metric-row {
+        grid-template-columns: minmax(103px, 1.2fr) 1fr 46px;
+        gap: 10px;
+        font-size: 13px;
+      }
+
+      .photo-disclaimer {
+        margin-top: 35px;
+        padding-top: 18px;
+        line-height: 1.7;
+      }
+
+      .visit-heading {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 24px;
+        margin-bottom: 27px;
+      }
+
+      .visit-direction {
+        gap: 19px;
+        padding: 0;
+      }
+
+      .parking-p {
+        width: 61px;
+        height: 61px;
+        font-size: 45px;
+      }
+
+      .visit-arrow {
+        width: 74px;
+        height: 74px;
+      }
+
+      .visit-grid {
+        gap: 32px;
+      }
+
+      .visit-info {
+        padding-top: 24px;
+      }
+
+      .address h3 {
+        font-size: 23px;
+      }
+
+      .address p {
+        font-size: 14px;
+      }
+
+      .visit-actions {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 4px;
+      }
+
+      .visit-actions .btn {
+        width: 100%;
+      }
+
+      .transport-row {
+        font-size: 13px;
+      }
+
+      .transport-distance {
+        font-size: 12px;
+      }
+
+      .visit-contact-phone {
+        font-size: clamp(20px, 6vw, 28px);
+      }
+
+      .contact-channels {
+        gap: 0 16px;
+      }
+
+      .map-wrap {
+        min-height: 385px;
+      }
+
+      .map-canvas {
+        min-height: 320px;
+      }
+
+      .map-footer {
+        padding: 13px 15px;
+        gap: 2px 12px;
+      }
+
+      .map-coordinates {
+        font-size: 11px;
+      }
+
+      .footer-top {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+        padding-block: 33px;
+      }
+
+      .footer-bottom {
+        display: grid;
+        gap: 20px;
+        font-size: 11px;
+      }
+
+      .footer-marking {
+        width: 78px;
+        height: 10px;
+      }
+    }
+
+    @media (max-width: 374px) {
+      :root {
+        --gutter: 16px;
+      }
+
+      .hero-title {
+        font-size: clamp(35px, 10.8vw, 41px);
+      }
+
+      .brand-word {
+        font-size: 20px;
+      }
+
+      .brand-symbol {
+        width: 27px;
+      }
+
+      .hero-kicker {
+        font-size: 9px;
+      }
+
+      .info-stars {
+        font-size: 9px;
+      }
+
+      .messenger {
+        font-size: 12px;
+      }
+
+      .rating-main {
+        gap: 15px;
+      }
+
+      .rating-stars svg {
+        width: 18px;
+        height: 18px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *,
+      *::before,
+      *::after {
+        scroll-behavior: auto !important;
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: .01ms !important;
+      }
+    }
+  </style>
+</head>
+
+<body id="top">
+  <a href="#main" class="skip-link">
+    Перейти к&nbsp;содержанию
+  </a>
+
+  <!-- Общая библиотека SVG-иконок -->
+  <svg
+    xmlns="http://www.w3.org/2000/svg"
+    width="0"
+    height="0"
+    aria-hidden="true"
+    style="position:absolute"
+  >
+    <defs>
+      <symbol id="i-arrow" viewBox="0 0 24 24">
+        <path d="M4 12h16M13 5l7 7-7 7"/>
+      </symbol>
+
+      <symbol id="i-up" viewBox="0 0 24 24">
+        <path d="M12 20V4M5 11l7-7 7 7"/>
+      </symbol>
+
+      <symbol id="i-external" viewBox="0 0 24 24">
+        <path d="M6 18L18 6M6 6h12v12"/>
+      </symbol>
+
+      <symbol id="i-phone" viewBox="0 0 24 24">
+        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0 1 22 16.92z"/>
+      </symbol>
+
+      <symbol id="i-pin" viewBox="0 0 24 24">
+        <path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0z"/>
+        <circle cx="12" cy="10" r="3"/>
+      </symbol>
+
+      <symbol id="i-clock" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="9"/>
+        <path d="M12 7v5l3 2"/>
+      </symbol>
+
+      <symbol id="i-metro" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="10"/>
+        <path d="M5.5 16l3-9 3.5 6 3.5-6 3 9M4.5 16h4M15.5 16h4"/>
+      </symbol>
+
+      <symbol id="i-train" viewBox="0 0 24 24">
+        <rect x="5" y="3" width="14" height="15" rx="3"/>
+        <path d="M5 11h14M12 3v8M8 18l-3 3M16 18l3 3"/>
+        <circle cx="9" cy="14.5" r=".7"/>
+        <circle cx="15" cy="14.5" r=".7"/>
+      </symbol>
+
+      <symbol id="i-check" viewBox="0 0 24 24">
+        <path d="M4 12l5 5L20 6"/>
+      </symbol>
+
+      <symbol id="i-list" viewBox="0 0 24 24">
+        <rect x="5" y="4" width="14" height="18" rx="2"/>
+        <path d="M9 4V2h6v2M8 10l1.5 1.5L12 9M14 10h2M8 16l1.5 1.5L12 15M14 16h2"/>
+      </symbol>
+
+      <symbol id="i-close" viewBox="0 0 24 24">
+        <path d="M5 5l14 14M19 5L5 19"/>
+      </symbol>
+
+      <symbol id="i-plus" viewBox="0 0 24 24">
+        <path d="M12 5v14M5 12h14"/>
+      </symbol>
+
+      <symbol id="i-info" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="9"/>
+        <path d="M12 11v5M12 8h.01"/>
+      </symbol>
+
+      <symbol id="i-menu" viewBox="0 0 24 24">
+        <path d="M3 6h18M3 12h18M3 18h18"/>
+      </symbol>
+
+      <symbol id="i-copy" viewBox="0 0 24 24">
+        <rect x="8" y="8" width="13" height="13" rx="2"/>
+        <path d="M16 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h3"/>
+      </symbol>
+
+      <symbol id="i-telegram" viewBox="0 0 24 24">
+        <path d="M21.5 3.5L3 10.8c-1.3.5-1.3 1.2-.2 1.5L7.5 14l1.8 5.4c.2.6.4.8.9.8l2.8-2.7 4.8 3.5c.9.5 1.5.2 1.7-.8l3.1-15.3c.2-1.2-.4-1.8-1.1-1.4z"/>
+        <path d="M7.5 14L18 7.5l-8 8-.2 4.2"/>
+      </symbol>
+
+      <symbol id="i-whatsapp" viewBox="0 0 24 24">
+        <path d="M20.5 11.6a8.5 8.5 0 0 1-12.6 7.5L3 20.5l1.4-4.7A8.5 8.5 0 1 1 20.5 11.6z"/>
+        <path d="M8.6 7.6c.4-.4.8-.4 1 0l1 2c.2.4 0 .7-.4 1.1l-.4.4c.7 1.5 1.5 2.3 3 3l.6-.7c.3-.3.6-.4 1-.2l1.8.9c.5.3.5.6.3 1.1-.4 1-1.2 1.4-2.3 1.2-3-.5-6.3-3.7-6.8-6.4-.2-1 .2-1.8 1.2-2.4z"/>
+      </symbol>
+
+      <symbol id="i-viber" viewBox="0 0 24 24">
+        <path d="M20.5 5c-1.4-1.5-4.8-2-8.5-2S5 3.5 3.5 5C2 6.6 2 9.8 2 12s.5 5.2 2.5 6.4c.9.6 2.1.9 3.5 1.1V22l3.2-2.3h.8c3.7 0 7-.5 8.5-2.1S22 13.8 22 11s0-4.4-1.5-6z"/>
+        <path d="M8 7.5l1.7 2.7-1 1c.6 1.5 1.6 2.5 3.2 3.1l1-1 2.6 1.6c-.2 1.1-.9 1.8-2 1.7-3.1-.4-6.6-3.8-7-6.9-.1-1.1.5-1.9 1.5-2.2zM13 7c2.2 0 4 1.8 4 4M13 9c1.1 0 2 .9 2 2"/>
+      </symbol>
+
+      <symbol id="i-vk" viewBox="0 0 24 24">
+        <path d="M3 6h3c.8 3 2 5 4 6V6h3v6c2-1 3.5-3 4.5-6H21c-.8 3-2.3 5-4.4 7 2.3 1.5 3.9 3.3 4.9 5H18c-1.3-1.7-2.8-3-5-4v4h-1C6.5 18 4 12.8 3 6z"/>
+      </symbol>
+
+      <symbol id="i-parking-arrow" viewBox="0 0 100 100">
+        <path
+          d="M79 13v33c0 15-9 24-24 24H15M38 47L15 70l23 23"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="9"
+          stroke-linecap="square"
+          stroke-linejoin="miter"
+        />
+      </symbol>
+
+      <symbol id="i-star" viewBox="0 0 24 24">
+        <path
+          fill="currentColor"
+          d="M12 1.8l3.1 6.3 7 1-5.1 4.9 1.2 7-6.2-3.3L5.8 21 7 14 1.9 9.1l7-1z"
+        />
+      </symbol>
+
+      <symbol id="brand-symbol" viewBox="0 0 44 38">
+        <path
+          fill="currentColor"
+          d="M0 35L13 3h8L8 35zm13 0L26 3h8L21 35zm13 0L39 3h5L31 35z"
+        />
+      </symbol>
+    </defs>
+  </svg>
+
+  <!-- Шапка -->
+  <header class="header">
+    <div class="container header-inner">
+      <a
+        class="brand"
+        href="#top"
+        aria-label="Детейлинг24.рф — на главную"
+      >
+        <svg class="brand-symbol" aria-hidden="true">
+          <use href="#brand-symbol"></use>
+        </svg>
+
+        <span class="brand-word">
+          Детейлинг<span>24</span>.рф
+        </span>
+      </a>
+
+      <nav class="nav" aria-label="Основная навигация">
+        <a href="#works">Подбор работ</a>
+        <a href="#reputation">Отзывы</a>
+        <a href="#visit">Как заехать</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+
+      <div class="header-contact">
+        <a
+          class="header-phone"
+          href="tel:+79251009090"
+          data-phone
+          aria-label="Позвонить Николаю: +7 (925) 100-90-90"
+        >
+          <svg class="icon" aria-hidden="true">
+            <use href="#i-phone"></use>
+          </svg>
+
+          <span data-phone-text>+7 (925) 100-90-90</span>
+        </a>
+
+        <a
+          class="header-route"
+          href="https://yandex.ru/maps/?rtext=~55.782844,37.669221"
+          data-route
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <svg class="icon" aria-hidden="true">
+            <use href="#i-pin"></use>
+          </svg>
+          Маршрут
+        </a>
+
+        <button
+          class="menu-toggle"
+          type="button"
+          id="menu-toggle"
+          aria-expanded="false"
+          aria-controls="mobile-nav"
+          aria-label="Открыть меню"
+        >
+          <svg class="icon" aria-hidden="true">
+            <use href="#i-menu"></use>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <nav
+      class="container mobile-nav"
+      id="mobile-nav"
+      aria-label="Мобильная навигация"
+      hidden
+    >
+      <a href="#works">
+        Подбор работ
+        <svg class="icon" aria-hidden="true">
+          <use href="#i-arrow"></use>
+        </svg>
+      </a>
+
+      <a href="#reputation">
+        Отзывы
+        <svg class="icon" aria-hidden="true">
+          <use href="#i-arrow"></use>
+        </svg>
+      </a>
+
+      <a href="#visit">
+        Как заехать
+        <svg class="icon" aria-hidden="true">
+          <use href="#i-arrow"></use>
+        </svg>
+      </a>
+
+      <a href="#contacts">
+        Контакты
+        <svg class="icon" aria-hidden="true">
+          <use href="#i-arrow"></use>
+        </svg>
+      </a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- Первый экран -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-main">
+        <div class="hero-image photo" aria-hidden="true">
+          <img
+            src="https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?auto=format&amp;fit=crop&amp;w=2100&amp;q=88"
+            alt=""
+            width="2100"
+            height="1400"
+            fetchpriority="high"
+            decoding="async"
+          >
+        </div>
+
+        <div class="container hero-inner">
+          <div class="hero-content">
+            <p class="eyebrow hero-kicker">
+              Москва / Красносельская
+            </p>
+
+            <h1 class="hero-title" id="hero-title">
+              <span>Детейлинг</span>
+              <span class="hero-muted">и&nbsp;восстановление</span>
+              <span>автомобиля<span
+                class="accent"
+                style="display:inline"
+              >.</span></span>
+            </h1>
+
+            <p class="hero-description">
+              Ремонт стёкол и&nbsp;фар, удаление вмятин
+              без&nbsp;покраски, полировка, оклейка
+              и&nbsp;уход за&nbsp;салоном.
+            </p>
+
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#works">
+                Подобрать работы
+
+                <svg class="icon" aria-hidden="true">
+                  <use href="#i-arrow"></use>
+                </svg>
+              </a>
+
+              <a class="btn btn-outline" href="#visit">
+                <svg class="icon" aria-hidden="true">
+                  <use href="#i-pin"></use>
+                </svg>
+
+                Как заехать
+              </a>
+            </div>
+          </div>
+
+          <a class="hero-sign" href="#visit">
+            <svg class="hero-sign-arrow" aria-hidden="true">
+              <use href="#i-parking-arrow"></use>
+            </svg>
+
+            <span>
+              <small>Подземный паркинг</small>
+              <strong>Вниз<br> и&nbsp;налево</strong>
+            </span>
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-info">
+        <div class="container hero-info-inner">
+          <a class="info-item" href="#visit">
+            <svg class="icon" aria-hidden="true">
+              <use href="#i-pin"></use>
+            </svg>
+
+            <div>
+              <span class="info-caption">Москва</span>
+
+              <span class="info-value">
+                1-й&nbsp;Красносельский&nbsp;пер., 3
+              </span>
+            </div>
+          </a>
+
+          <a class="info-item" href="#visit">
+            <svg class="icon" aria-hidden="true">
+              <use href="#i-metro"></use>
+            </svg>
+
+            <div>
+              <span class="info-caption">Метро · 520&nbsp;м</span>
+              <span class="info-value">Красносельская</span>
+            </div>
+          </a>
+
+          <a class="info-item" href="#contacts">
+            <svg class="icon" aria-hidden="true">
+              <use href="#i-clock"></use>
+            </svg>
+
+            <div>
+              <span class="info-caption">Ежедневно</span>
+              <span class="info-value mono" data-hours>
+                10:00–20:00
+              </span>
+            </div>
+          </a>
+
+          <a class="info-item" href="#reputation">
+            <div>
+              <span class="info-caption">Яндекс Карты</span>
+
+              <span class="info-rating">
+                <strong data-rating>5,0</strong>
+                <span class="info-stars" aria-hidden="true">
+                  ★★★★★
+                </span>
+              </span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Подбор работ -->
+    <section
+      class="works section-space"
+      id="works"
+      aria-labelledby="works-title"
+    >
+      <div class="container">
+        <div class="works-heading">
+          <div>
+            <p class="eyebrow">01 / Подбор работ</p>
+
+            <h2 class="section-title" id="works-title">
+              Что нужно<br>
+              <span class="accent">восстановить?</span>
+            </h2>
+          </div>
+
+          <p class="section-copy">
+            Выберите работы в&nbsp;одной или нескольких категориях.
+            Список сохранится при&nbsp;переключении. Его можно
+            отправить Николаю, чтобы уточнить стоимость
+            и&nbsp;договориться о&nbsp;визите.
+          </p>
+        </div>
+
+        <div class="workbench">
+          <div class="catalog">
+            <div
+              class="category-tabs"
+              id="category-tabs"
+              role="tablist"
+              aria-label="Категории работ"
+            ></div>
+
+            <div
+              id="category-panel"
+              role="tabpanel"
+              tabindex="0"
+            >
+              <div class="category-visual photo">
+                <img
+                  id="category-image"
+                  alt=""
+                  width="1100"
+                  height="580"
+                  loading="lazy"
+                  decoding="async"
+                >
+
+                <span
+                  class="category-index"
+                  id="category-index"
+                  aria-hidden="true"
+                ></span>
+
+                <div class="category-visual-copy">
+                  <h3
+                    class="category-visual-title"
+                    id="category-title"
+                  ></h3>
+
+                  <p
+                    class="category-visual-text"
+                    id="category-description"
+                  ></p>
+                </div>
+              </div>
+
+              <div class="list-heading" aria-hidden="true">
+                <span>Выберите работы</span>
+                <span>Стоимость</span>
+              </div>
+
+              <fieldset id="service-list">
+                <legend class="sr-only">
+                  Список доступных работ
+                </legend>
+              </fieldset>
+
+              <p class="catalog-footnote">
+                <svg class="icon" aria-hidden="true">
+                  <use href="#i-info"></use>
+                </svg>
+
+                <span>
+                  Точная стоимость зависит от&nbsp;состояния
+                  автомобиля и&nbsp;объёма работ. Позиции
+                  без&nbsp;цены уточняются при&nbsp;осмотре.
+                </span>
+              </p>
+
+              <a
+                href="#summary"
+                class="btn btn-outline mobile-summary-jump"
+                id="summary-jump"
+                hidden
+              >
+                <span id="summary-jump-label">
+                  Перейти к&nbsp;списку
+                </span>
+
+                <svg class="icon" aria-hidden="true">
+                  <use href="#i-arrow"></use>
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <!-- Ведомость -->
+          <aside
+            class="summary"
+            id="summary"
+            aria-labelledby="summary-title"
+          >
+            <div class="summary-top">
+              <span class="summary-label">Лист осмотра</span>
+              <span class="summary-number" id="summary-count">
+                00 позиций
+              </span>
+            </div>
+
+            <h3 class="summary-title" id="summary-title">
+              Ваш автомобиль
+            </h3>
+
+            <div class="summary-empty" id="summary-empty">
+              <svg class="icon" aria-hidden="true">
+                <use href="#i-list"></use>
+              </svg>
+
+              <p>
+                Отметьте нужные работы. Здесь появится
+                список для&nbsp;обсуждения со&nbsp;студией.
+              </p>
+            </div>
+
+            <ul
+              id="selected-list"
+              class="selected-list"
+              aria-label="Выбранные работы"
+              hidden
+            ></ul>
+
+            <button
+              class="clear-selection"
+              id="clear-selection"
+              type="button"
+              hidden
+            >
+              Очистить список
+            </button>
+
+            <div class="summary-total">
+              <span class="summary-total-label">
+                Предварительная стоимость
+              </span>
+
+              <output
+                class="summary-total-value"
+                id="summary-total"
+                aria-live="polite"
+              >
+                Не рассчитана
+              </output>
+
+              <p
+                class="summary-total-note"
+                id="summary-total-note"
+              >
+                Выберите хотя бы&nbsp;одну работу.
+              </p>
+            </div>
+
+            <div class="message-field">
+              <label for="car-description">
+                Автомобиль и&nbsp;задача
+              </label>
+
+              <textarea
+                id="car-description"
+                rows="3"
+                maxlength="600"
+                placeholder="Марка, модель, год. Что случилось?"
+              ></textarea>
+            </div>
+
+            <p class="summary-contact-title">
+              Обсудить с&nbsp;Николаем
+            </p>
+
+            <div class="messengers" id="messengers">
+              <a
+                class="messenger primary"
+                id="send-telegram"
+                data-channel="telegram"
+                href="https://t.me/+79251009090"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <svg class="icon" aria-hidden="true">
+                  <use href="#i-telegram"></use>
+                </svg>
+                Telegram
+              </a>
+
+              <a
+                class="messenger"
+                id="send-whatsapp"
+                data-channel="whatsapp"
+                href="https://wa.me/79251009090"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <svg class="icon" aria-hidden="true">
+                  <use href="#i-whatsapp"></use>
+                </svg>
+                WhatsApp
+              </a>
+
+              <a
+                class="messenger"
+                id="send-viber"
+                data-channel="viber"
+                href="viber://chat?number=%2B79251009090"
+              >
+                <svg class="icon" aria-hidden="true">
+                  <use href="#i-viber"></use>
+                </svg>
+                Viber
+              </a>
+
+              <a
+                class="messenger"
+                id="send-vk"
+                data-channel="vk"
+                target="_blank"
+                rel="noopener noreferrer"
+                hidden
+              >
+                <svg class="icon" aria-hidden="true">
+                  <use href="#i-vk"></use>
+                </svg>
+                VK
+              </a>
+
+              <button
+                class="messenger"
+                type="button"
+                id="copy-message"
+              >
+                <svg class="icon" aria-hidden="true">
+                  <use href="#i-copy"></use>
+                </svg>
+
+                <span id="copy-label">Скопировать</span>
+              </button>
+            </div>
+
+            <p class="summary-tip">
+              Сообщение формируется автоматически.
+              Для&nbsp;Viber текст копируется отдельно —
+              вставьте его в&nbsp;открывшийся чат.
+            </p>
+
+            <div
+              class="copy-status"
+              role="status"
+              aria-live="polite"
+              id="copy-status"
+            ></div>
+
+            <div class="manual-copy" id="manual-copy" hidden>
+              <label for="manual-message">
+                Текст сообщения — выделите и&nbsp;скопируйте
+              </label>
+
+              <textarea
+                id="manual-message"
+                rows="7"
+                readonly
+              ></textarea>
+            </div>
+
+            <span
+              class="sr-only"
+              id="selection-status"
+              role="status"
+              aria-live="polite"
+            ></span>
+          </aside>
+        </div>
+
+        <noscript>
+          <p style="margin-top:24px;color:#c5cad1">
+            Для интерактивного подбора работ включите JavaScript
+            или позвоните Николаю:
+            <a href="tel:+79251009090">+7 (925) 100-90-90</a>.
+          </p>
+        </noscript>
+      </div>
+    </section>
+
+    <!-- Визуальная пауза -->
+    <section
+      class="inspection"
+      aria-labelledby="inspection-title"
+    >
+      <div class="inspection-image photo">
+        <img
+          src="https://images.pexels.com/photos/6873084/pexels-photo-6873084.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1400"
+          alt="Иллюстрация работы с поверхностью автомобиля"
+          width="1400"
+          height="950"
+          loading="lazy"
+          decoding="async"
+        >
+
+        <span class="image-marker">
+          Осмотр / Состояние поверхности
+        </span>
+      </div>
+
+      <div class="inspection-content">
+        <p class="eyebrow">Перед визитом</p>
+
+        <h2 class="inspection-title" id="inspection-title">
+          Покажите,<br>
+          <span class="accent">что случилось.</span>
+        </h2>
+
+        <p>
+          Если не&nbsp;знаете, что выбрать, опишите повреждение
+          и&nbsp;пришлите фотографии в&nbsp;мессенджер.
+          Укажите марку и&nbsp;модель автомобиля.
+          Окончательный объём работ можно определить
+          после осмотра.
+        </p>
+
+        <a
+          class="text-link"
+          href="https://t.me/+79251009090"
+          data-direct-channel="telegram"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Написать Николаю
+
+          <svg class="icon" aria-hidden="true">
+            <use href="#i-external"></use>
+          </svg>
+        </a>
+      </div>
+    </section>
+
+    <!-- Репутация -->
+    <section
+      class="reputation section-space"
+      id="reputation"
+      aria-labelledby="reputation-title"
+    >
+      <div class="container">
+        <div class="reputation-grid">
+          <div>
+            <p class="eyebrow">02 / Яндекс Карты</p>
+
+            <h2 class="section-title" id="reputation-title">
+              Оценки<br>
+              <span class="accent">и&nbsp;отзывы.</span>
+            </h2>
+
+            <div class="rating-main">
+              <div
+                class="rating-number"
+                data-rating
+                aria-label="Рейтинг 5,0 из 5"
+              >
+                5,0
+              </div>
+
+              <div>
+                <div class="rating-stars" aria-hidden="true">
+                  <svg><use href="#i-star"></use></svg>
+                  <svg><use href="#i-star"></use></svg>
+                  <svg><use href="#i-star"></use></svg>
+                  <svg><use href="#i-star"></use></svg>
+                  <svg><use href="#i-star"></use></svg>
+                </div>
+
+                <div class="rating-meta">
+                  <span class="rating-source">Яндекс Карты</span>
+                  <br>
+                  На&nbsp;основе
+                  <span id="rating-votes">249 оценок</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="reputation-counts">
+              <a
+                href="https://yandex.ru/maps/org/deteyling24_rf/19543808373/reviews/"
+                data-map-page="reviews"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <strong data-reviews>224</strong>
+                отзыва
+              </a>
+
+              <a
+                href="https://yandex.ru/maps/org/deteyling24_rf/19543808373/gallery/"
+                data-map-page="gallery"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <strong data-photos>163</strong>
+                фото
+              </a>
+            </div>
+          </div>
+
+          <div>
+            <div class="award">
+              <svg
+                class="award-symbol"
+                viewBox="0 0 90 100"
+                fill="none"
+                aria-hidden="true"
+              >
+                <path
+                  d="M45 5L80 18V49C80 69 63 85 45 94C27 85 10 69 10 49V18L45 5Z"
+                  stroke="currentColor"
+                  stroke-width="2"
+                />
+
+                <path
+                  d="M45 13L73 23V48C73 64 60 77 45 86C30 77 17 64 17 48V23L45 13Z"
+                  stroke="currentColor"
+                  stroke-width="1"
+                  opacity=".45"
+                />
+
+                <path
+                  d="M45 26L51 38L65 40L55 50L57.5 64L45 57L32.5 64L35 50L25 40L39 38Z"
+                  fill="currentColor"
+                />
+              </svg>
+
+              <div>
+                <h3 class="award-title" id="award-title">
+                  Хорошее место 2026
+                </h3>
+
+                <p>Награда Яндекс Карт</p>
+              </div>
+            </div>
+
+            <div
+              class="metrics"
+              id="reputation-metrics"
+              aria-label="Оценки по категориям"
+              hidden
+            ></div>
+
+            <p class="reputation-description">
+              В&nbsp;карточке студии можно прочитать отзывы,
+              посмотреть фотографии и&nbsp;проверить
+              актуальные оценки.
+            </p>
+
+            <a
+              class="text-link"
+              href="https://yandex.ru/maps/org/deteyling24_rf/19543808373/reviews/"
+              data-map-page="reviews"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Читать отзывы на&nbsp;Яндекс Картах
+
+              <svg class="icon" aria-hidden="true">
+                <use href="#i-external"></use>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="photo-disclaimer">
+          <span>
+            Фотографии на&nbsp;сайте иллюстративные.
+          </span>
+
+          <a
+            href="https://yandex.ru/maps/org/deteyling24_rf/19543808373/gallery/"
+            data-map-page="gallery"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <span data-photos>163</span>&nbsp;фото студии
+            на&nbsp;Яндекс Картах
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Заезд -->
+    <section
+      class="visit section-space"
+      id="visit"
+      aria-labelledby="visit-title"
+    >
+      <div class="container">
+        <div class="visit-heading">
+          <div>
+            <p class="eyebrow">03 / Заезд в студию</p>
+
+            <h2 class="section-title" id="visit-title">
+              Подземный паркинг —<br>
+              <span class="accent">вниз и&nbsp;налево.</span>
+            </h2>
+          </div>
+
+          <div class="visit-direction" aria-hidden="true">
+            <div class="parking-p">P</div>
+
+            <svg class="visit-arrow">
+              <use href="#i-parking-arrow"></use>
+            </svg>
+          </div>
+        </div>
+
+        <div class="visit-grid">
+          <div class="visit-info">
+            <address class="address">
+              <h3>
+                Москва,<br>
+                1-й&nbsp;Красносельский&nbsp;пер., 3
+              </h3>
+
+              <p>
+                Въезд в&nbsp;подземный паркинг.
+                Спускайтесь вниз и&nbsp;поворачивайте налево.
+              </p>
+            </address>
+
+            <div class="visit-actions">
+              <a
+                class="btn btn-primary"
+                href="https://yandex.ru/maps/?rtext=~55.782844,37.669221"
+                data-route
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Построить маршрут
+
+                <svg class="icon" aria-hidden="true">
+                  <use href="#i-external"></use>
+                </svg>
+              </a>
+
+              <a
+                class="text-link"
+                href="https://yandex.ru/maps/org/deteyling24_rf/19543808373/"
+                data-map-page="main"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Яндекс Карты
+
+                <svg class="icon" aria-hidden="true">
+                  <use href="#i-external"></use>
+                </svg>
+              </a>
+            </div>
+
+            <div
+              class="transport-main"
+              id="transport-main"
+              aria-label="Ближайшие станции"
+            ></div>
+
+            <details class="transport-details">
+              <summary>
+                Остальные станции и&nbsp;остановки
+
+                <svg class="icon" aria-hidden="true">
+                  <use href="#i-plus"></use>
+                </svg>
+              </summary>
+
+              <div
+                class="transport-extra"
+                id="transport-extra"
+              ></div>
+            </details>
+
+            <div class="visit-contact" id="contacts">
+              <small>
+                <span data-contact-name>Николай</span>
+                · Ежедневно,
+                <span class="mono" data-hours>10:00–20:00</span>
+              </small>
+
+              <a
+                class="visit-contact-phone"
+                href="tel:+79251009090"
+                data-phone
+                data-phone-text
+              >
+                +7 (925) 100-90-90
+              </a>
+
+              <div
+                class="contact-channels"
+                id="contact-channels"
+                aria-label="Мессенджеры студии"
+              ></div>
+            </div>
+          </div>
+
+          <div class="map-wrap">
+            <div class="map-canvas">
+              <iframe
+                id="studio-map"
+                title="Детейлинг24.рф на Яндекс Картах — Москва, 1-й Красносельский переулок, 3"
+                loading="lazy"
+                allowfullscreen
+                referrerpolicy="strict-origin-when-cross-origin"
+              ></iframe>
+            </div>
+
+            <div class="map-footer">
+              <span
+                class="map-coordinates mono"
+                id="map-coordinates"
+              >
+                55.782844, 37.669221
+              </span>
+
+              <a
+                class="text-link"
+                href="https://yandex.ru/maps/org/deteyling24_rf/19543808373/"
+                data-map-page="main"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Открыть карту
+
+                <svg class="icon" aria-hidden="true">
+                  <use href="#i-external"></use>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Подвал -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a
+            class="brand"
+            href="#top"
+            aria-label="Детейлинг24.рф — наверх"
+          >
+            <svg class="brand-symbol" aria-hidden="true">
+              <use href="#brand-symbol"></use>
+            </svg>
+
+            <span class="brand-word">
+              Детейлинг<span>24</span>.рф
+            </span>
+          </a>
+
+          <p id="studio-profile">
+            Детейлинг, оклейка машин, автостёкла
+          </p>
+        </div>
+
+        <div class="footer-middle">
+          Москва, 1-й&nbsp;Красносельский&nbsp;пер., 3
+          <br>
+          Подземный паркинг — вниз и&nbsp;налево
+        </div>
+
+        <a class="back-top" href="#top">
+          Наверх
+
+          <svg class="icon" aria-hidden="true">
+            <use href="#i-up"></use>
+          </svg>
+        </a>
+      </div>
+
+      <div class="footer-bottom">
+        <span>
+          Детейлинг24.рф · Москва
+        </span>
+
+        <div class="footer-marking" aria-hidden="true"></div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const STUDIO_DATA = {
+      name: "Детейлинг24.рф",
+
+      profile: "Детейлинг, оклейка машин, автостёкла",
+
+      address: {
+        city: "Москва",
+        street: "1-й Красносельский пер., 3",
+        entrance: "Подземный паркинг — вниз и налево"
+      },
+
+      contacts: {
+        name: "Николай",
+        phone: "+7 (925) 100-90-90",
+        tel: "tel:+79251009090",
+
+        // Перед публикацией проверить привязку мессенджеров
+        // к указанному номеру телефона.
+        messengers: {
+          telegram: "https://t.me/+79251009090",
+          whatsapp: "https://wa.me/79251009090",
+          viber: "viber://chat?number=%2B79251009090",
+
+          // Кнопка автоматически скрыта, пока URL не задан.
+          vk: null
+        }
+      },
+
+      schedule: {
+        days: "Ежедневно (Пн–Вс)",
+
+        // Перепроверить у студии:
+        // в карточке Яндекс Карт также встречалось
+        // «Открыто до 22:00».
+        hours: "10:00–20:00"
+      },
+
+      coordinates: {
+        latitude: 55.782844,
+        longitude: 37.669221
+      },
+
+      maps: {
+        organization:
+          "https://yandex.ru/maps/org/deteyling24_rf/19543808373/",
+
+        widget:
+          "https://yandex.ru/map-widget/v1/?ll=37.669221,55.782844&pt=37.669221,55.782844,pm2rdm&z=17&l=map&theme=dark",
+
+        route:
+          "https://yandex.ru/maps/?rtext=~55.782844,37.669221"
+      },
+
+      reputation: {
+        rating: 5.0,
+        ratings: 249,
+        reviews: 224,
+        photos: 163,
+        award: "Хорошее место 2026",
+
+        categories: [
+          { name: "Персонал", percent: 99 },         // 149 отзывов
+          { name: "Ремонт", percent: 99 },           // 146 отзывов
+          { name: "Время ожидания", percent: 99 },   // 96 отзывов
+          { name: "Кузовной ремонт", percent: 100 }, // 50 отзывов
+          { name: "Полировка", percent: 98 },        // 41 отзыв
+          { name: "Запчасти", percent: 100 }         // 12 отзывов
+        ]
+      },
+
+      transport: {
+        main: [
+          {
+            name: "м. Красносельская",
+            distance: "520 м",
+            icon: "metro"
+          },
+          {
+            name: "МЦД Митьково",
+            distance: "600 м",
+            icon: "train"
+          }
+        ],
+
+        extra: [
+          {
+            name: "м. Сокольники",
+            distance: "1,12 км"
+          },
+          {
+            name: "м. Сокольники — другая ветка",
+            distance: "1,13 км"
+          },
+          {
+            name: "Русаковская улица",
+            distance: "110 м"
+          },
+          {
+            name: "Леснорядская улица",
+            distance: "186 м"
+          },
+          {
+            name: "Метро Красносельская",
+            distance: "530 м"
+          },
+          {
+            name: "2-й Красносельский переулок",
+            distance: "600 м"
+          }
+        ]
+      },
+
+      /*
+       * ПРАЙС
+       *
+       * price:
+       *   число — подтверждённая минимальная стоимость в рублях;
+       *   null — стоимость уточняется после осмотра
+       *          или входит в другую позицию.
+       *
+       * Числовые цены автоматически участвуют в расчёте суммы.
+       */
+      catalog: [
+        {
+          id: "glass",
+          title: "Автостёкла",
+
+          description:
+            "Скол, трещина или следы износа на стекле. Выберите подходящую задачу.",
+
+          photo:
+            "https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=1200&q=82",
+
+          alt:
+            "Автомобиль и лобовое стекло, иллюстративная фотография",
+
+          services: [
+            {
+              id: "glass-chip",
+              name: "Ремонт скола",
+              description: "Локальное повреждение стекла. Уточняется по размеру; в карточке также есть базовая позиция от 149 ₽.",
+              price: 990
+            },
+            {
+              id: "glass-crack",
+              name: "Ремонт трещины",
+              description: "Уточняется по длине и сложности повреждения.",
+              price: 99
+            },
+            {
+              id: "glass-polish",
+              name: "Полировка автостекла",
+              description: "Лобовое, боковые и задние стёкла: следы износа и поверхностные царапины.",
+              price: 4990
+            },
+            {
+              id: "glass-replace",
+              name: "Замена автостекла",
+              description: "Продажа и установка. Укажите марку, модель и нужное стекло.",
+              price: 5000
+            }
+          ]
+        },
+
+        {
+          id: "optics",
+          title: "Оптика",
+
+          description:
+            "Ремонт автомобильных фар и изменение оптики.",
+
+          photo:
+            "https://images.unsplash.com/photo-1544829099-b9a0c07fad1a?auto=format&fit=crop&w=1200&q=82",
+
+          alt:
+            "Автомобильная оптика, иллюстративная фотография",
+
+          services: [
+            {
+              id: "lights-repair",
+              name: "Ремонт фар",
+              description: "Ремонт, восстановление и тюнинг (2 шт.: запотевания, чистка, замена стёкол, полировка, линзы).",
+              price: 2990
+            },
+            {
+              id: "lights-tuning",
+              name: "Тюнинг фар",
+              description: "Входит в общую позицию от 2 990 ₽ за 2 шт. или оценивается отдельно после осмотра.",
+
+              // Не суммировать повторно с lights-repair.
+              price: null
+            }
+          ]
+        },
+
+        {
+          id: "body",
+          title: "Кузов и защита",
+
+          description:
+            "Восстановление поверхности кузова и защита лакокрасочного покрытия.",
+
+          photo:
+            "https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1200&q=84",
+
+          alt:
+            "Кузов автомобиля и отражение света на покрытии",
+
+          services: [
+            {
+              id: "body-polish",
+              name: "Полировка кузова",
+              description: "Восстановительная абразивная полировка. Объём зависит от состояния покрытия.",
+              price: 9990
+            },
+            {
+              id: "body-ceramic",
+              name: "Керамическое покрытие",
+              description: "Жидкое стекло, блеск и гидрофобный эффект.",
+              price: 9990
+            },
+            {
+              id: "body-film",
+              name: "Оклейка плёнкой",
+              description: "Антигравийная плёнка (полиуретан / гибрид). Укажите детали кузова или автомобиль целиком.",
+
+              // Уточнить у Николая — за элемент или промо-старт.
+              price: 4990
+            }
+          ]
+        },
+
+        {
+          id: "interior",
+          title: "PDR и салон",
+
+          description:
+            "Удаление вмятин без покраски, чистка салона и устранение запахов.",
+
+          photo:
+            "https://images.unsplash.com/photo-1502161254066-6c74afbf07aa?auto=format&fit=crop&w=1200&q=82",
+
+          alt:
+            "Салон автомобиля, иллюстративная фотография",
+
+          services: [
+            {
+              id: "pdr",
+              name: "Удаление вмятин без покраски",
+              description: "Сохранение заводской геометрии детали и оригинального ЛКП.",
+              price: 990
+            },
+            {
+              id: "interior-clean",
+              name: "Химчистка салона",
+              description: "Полная химчистка: пол, потолок, сиденья, багажник.",
+              price: 9990
+            },
+            {
+              id: "dry-fog",
+              name: "Сухой туман",
+              description: "Устранение и профилактика запахов в салоне.",
+              price: 990
+            }
+          ]
+        }
+      ]
+    };
+
+
+    /* =========================================================
+       СОСТОЯНИЕ И ВСПОМОГАТЕЛЬНЫЕ ФУНКЦИИ
+       ========================================================= */
+
+    const $ = (selector, root = document) =>
+      root.querySelector(selector);
+
+    const $$ = (selector, root = document) =>
+      Array.from(root.querySelectorAll(selector));
+
+    const NBSP = "\u00A0";
+
+    const catalog = STUDIO_DATA.catalog;
+
+    const allServices = catalog.flatMap(category =>
+      category.services.map(service => ({
+        ...service,
+        categoryId: category.id,
+        categoryTitle: category.title
+      }))
+    );
+
+    const serviceById = new Map(
+      allServices.map(service => [service.id, service])
+    );
+
+    const selected = new Set();
+
+    let activeCategory = 0;
+    let copyTimer = null;
+
+    const moneyFormat = new Intl.NumberFormat("ru-RU", {
+      maximumFractionDigits: 0
+    });
+
+    const channelNames = {
+      telegram: "Telegram",
+      whatsapp: "WhatsApp",
+      viber: "Viber",
+      vk: "VK"
+    };
+
+    function hasPrice(price) {
+      return typeof price === "number"
+        && Number.isFinite(price)
+        && price > 0;
+    }
+
+    function formatMoney(value) {
+      if (!hasPrice(value)) {
+        return "После осмотра";
+      }
+
+      return `${moneyFormat.format(value)}${NBSP}₽`;
+    }
+
+    function formatServicePrice(price) {
+      return hasPrice(price)
+        ? `от${NBSP}${formatMoney(price)}`
+        : "После осмотра";
+    }
+
+    function plural(number, forms) {
+      const lastTwo = Math.abs(number) % 100;
+      const last = Math.abs(number) % 10;
+
+      if (lastTwo >= 11 && lastTwo <= 19) {
+        return forms[2];
+      }
+
+      if (last === 1) {
+        return forms[0];
+      }
+
+      if (last >= 2 && last <= 4) {
+        return forms[1];
+      }
+
+      return forms[2];
+    }
+
+    function pad(number) {
+      return String(number).padStart(2, "0");
+    }
+
+    function typography(text) {
+      return String(text).replace(
+        /(^|[\s(])([а-яё]{1,2}|без|для|при|под|над|или|что|как|где|это)\s+/giu,
+        (_, prefix, word) => prefix + word + NBSP
+      );
+    }
+
+    function makeElement(tag, className, text) {
+      const element = document.createElement(tag);
+
+      if (className) {
+        element.className = className;
+      }
+
+      if (text !== undefined) {
+        element.textContent = text;
+      }
+
+      return element;
+    }
+
+    function makeIcon(id) {
+      const namespace = "http://www.w3.org/2000/svg";
+
+      const svg = document.createElementNS(namespace, "svg");
+      const use = document.createElementNS(namespace, "use");
+
+      svg.setAttribute("class", "icon");
+      svg.setAttribute("aria-hidden", "true");
+
+      use.setAttribute("href", `#i-${id}`);
+
+      svg.append(use);
+
+      return svg;
+    }
+
+    function getSelectedServices() {
+      return Array.from(selected)
+        .map(id => serviceById.get(id))
+        .filter(Boolean);
+    }
+
+    function getEstimate() {
+      const services = getSelectedServices();
+
+      let sum = 0;
+      let pricedCount = 0;
+      let inspectionCount = 0;
+
+      services.forEach(service => {
+        if (hasPrice(service.price)) {
+          const nextSum = sum + service.price;
+
+          if (Number.isFinite(nextSum)) {
+            sum = nextSum;
+            pricedCount++;
+          } else {
+            inspectionCount++;
+          }
+        } else {
+          inspectionCount++;
+        }
+      });
+
+      return {
+        services,
+        sum,
+        pricedCount,
+        inspectionCount
+      };
+    }
+
+    /* =========================================================
+       ПОДСТАНОВКА ОБЩИХ ДАННЫХ
+       ========================================================= */
+
+    function renderStudioData() {
+      const data = STUDIO_DATA;
+
+      $$("[data-phone]").forEach(link => {
+        link.href = data.contacts.tel;
+      });
+
+      $$("[data-phone-text]").forEach(element => {
+        element.textContent = data.contacts.phone;
+      });
+
+      $$("[data-contact-name]").forEach(element => {
+        element.textContent = data.contacts.name;
+      });
+
+      $$("[data-hours]").forEach(element => {
+        element.textContent = data.schedule.hours;
+      });
+
+      $$("[data-route]").forEach(link => {
+        link.href = data.maps.route;
+      });
+
+      $$("[data-map-page]").forEach(link => {
+        const page = link.dataset.mapPage;
+
+        const suffix = page === "main" ? "" : `${page}/`;
+
+        link.href = data.maps.organization + suffix;
+      });
+
+      $$("[data-direct-channel]").forEach(link => {
+        const channel = link.dataset.directChannel;
+        const url = data.contacts.messengers[channel];
+
+        link.hidden = !url;
+
+        if (url) {
+          link.href = url;
+        }
+      });
+
+      $("#studio-profile").textContent = data.profile;
+
+      $("#map-coordinates").textContent =
+        `${data.coordinates.latitude}, ${data.coordinates.longitude}`;
+
+      $("#studio-map").src = data.maps.widget;
+    }
+
+    /* =========================================================
+       МЕНЮ
+       ========================================================= */
+
+    const menuToggle = $("#menu-toggle");
+    const mobileNav = $("#mobile-nav");
+
+    function setMenu(open) {
+      menuToggle.setAttribute("aria-expanded", String(open));
+
+      menuToggle.setAttribute(
+        "aria-label",
+        open ? "Закрыть меню" : "Открыть меню"
+      );
+
+      mobileNav.hidden = !open;
+
+      $("use", menuToggle).setAttribute(
+        "href",
+        open ? "#i-close" : "#i-menu"
+      );
+    }
+
+    menuToggle.addEventListener("click", () => {
+      setMenu(menuToggle.getAttribute("aria-expanded") !== "true");
+    });
+
+    $$("a", mobileNav).forEach(link => {
+      link.addEventListener("click", () => {
+        setMenu(false);
+      });
+    });
+
+    document.addEventListener("keydown", event => {
+      if (
+        event.key === "Escape"
+        && menuToggle.getAttribute("aria-expanded") === "true"
+      ) {
+        setMenu(false);
+        menuToggle.focus();
+      }
+    });
+
+    const desktopMedia = window.matchMedia("(min-width: 768px)");
+
+    desktopMedia.addEventListener("change", event => {
+      if (event.matches) {
+        setMenu(false);
+      }
+    });
+
+    /* =========================================================
+       ВКЛАДКИ КАТАЛОГА
+       ========================================================= */
+
+    function createTabs() {
+      const tabs = $("#category-tabs");
+
+      tabs.replaceChildren();
+
+      catalog.forEach((category, index) => {
+        const button = makeElement("button", "category-tab");
+
+        button.type = "button";
+        button.id = `tab-${category.id}`;
+
+        button.setAttribute("role", "tab");
+        button.setAttribute("aria-controls", "category-panel");
+        button.setAttribute(
+          "aria-selected",
+          String(index === activeCategory)
+        );
+
+        button.tabIndex = index === activeCategory ? 0 : -1;
+
+        const number = makeElement(
+          "span",
+          "category-tab-number",
+          `${pad(index + 1)} / `
+        );
+
+        const counter = makeElement("span", "category-counter");
+
+        counter.dataset.categoryCounter = category.id;
+
+        number.append(counter);
+
+        const title = makeElement(
+          "span",
+          "category-tab-title",
+          typography(category.title)
+        );
+
+        button.append(number, title);
+
+        button.addEventListener("click", () => {
+          selectCategory(index);
+        });
+
+        button.addEventListener("keydown", event => {
+          const keys = [
+            "ArrowRight",
+            "ArrowLeft",
+            "ArrowUp",
+            "ArrowDown",
+            "Home",
+            "End"
+          ];
+
+          if (!keys.includes(event.key)) {
+            return;
+          }
+
+          event.preventDefault();
+
+          let next = index;
+
+          const twoColumns = window.matchMedia(
+            "(max-width: 1050px)"
+          ).matches;
+
+          switch (event.key) {
+            case "ArrowRight":
+              next = index + 1;
+              break;
+
+            case "ArrowLeft":
+              next = index - 1;
+              break;
+
+            case "ArrowDown":
+              next = index + (twoColumns ? 2 : 1);
+              break;
+
+            case "ArrowUp":
+              next = index - (twoColumns ? 2 : 1);
+              break;
+
+            case "Home":
+              next = 0;
+              break;
+
+            case "End":
+              next = catalog.length - 1;
+              break;
+          }
+
+          next = (next + catalog.length) % catalog.length;
+
+          selectCategory(next, true);
+        });
+
+        tabs.append(button);
+      });
+
+      updateTabCounters();
+    }
+
+    function updateTabCounters() {
+      catalog.forEach((category, index) => {
+        const count = category.services.filter(service =>
+          selected.has(service.id)
+        ).length;
+
+        const counter = $(
+          `[data-category-counter="${category.id}"]`
+        );
+
+        if (counter) {
+          counter.textContent = count
+            ? `+${count}`
+            : pad(category.services.length);
+
+          counter.style.color = count
+            ? "var(--amber)"
+            : "inherit";
+        }
+
+        const tab = $(`#tab-${category.id}`);
+
+        if (tab) {
+          tab.setAttribute(
+            "aria-label",
+            `${category.title}. Выбрано ${count} из ${category.services.length}`
+          );
+
+          tab.setAttribute(
+            "aria-selected",
+            String(index === activeCategory)
+          );
+
+          tab.tabIndex = index === activeCategory ? 0 : -1;
+        }
+      });
+    }
+
+    function selectCategory(index, focus = false) {
+      if (!catalog[index]) {
+        return;
+      }
+
+      activeCategory = index;
+
+      const category = catalog[index];
+
+      updateTabCounters();
+
+      $("#category-panel").setAttribute(
+        "aria-labelledby",
+        `tab-${category.id}`
+      );
+
+      $("#category-title").textContent =
+        typography(category.title);
+
+      $("#category-description").textContent =
+        typography(category.description);
+
+      $("#category-index").textContent =
+        `${pad(index + 1)} / ${pad(catalog.length)}`;
+
+      const image = $("#category-image");
+
+      image.classList.remove("failed");
+      image.alt = category.alt;
+      image.src = category.photo;
+
+      renderServices(category);
+
+      if (focus) {
+        $(`#tab-${category.id}`).focus();
+      }
+    }
+
+    /* =========================================================
+       СПИСОК УСЛУГ
+       ========================================================= */
+
+    function renderServices(category) {
+      const list = $("#service-list");
+
+      list.replaceChildren();
+
+      const legend = makeElement(
+        "legend",
+        "sr-only",
+        `Работы в категории «${category.title}»`
+      );
+
+      list.append(legend);
+
+      category.services.forEach(service => {
+        const row = makeElement("label", "service-row");
+
+        const checkbox = document.createElement("input");
+
+        checkbox.type = "checkbox";
+        checkbox.value = service.id;
+        checkbox.id = `service-${service.id}`;
+        checkbox.checked = selected.has(service.id);
+
+        row.htmlFor = checkbox.id;
+
+        row.classList.toggle("is-checked", checkbox.checked);
+
+        const check = makeElement("span", "service-check");
+
+        check.setAttribute("aria-hidden", "true");
+        check.append(makeIcon("check"));
+
+        const info = makeElement("span", "service-info");
+
+        const name = makeElement(
+          "span",
+          "service-name",
+          typography(service.name)
+        );
+
+        info.append(name);
+
+        if (service.description) {
+          const description = makeElement(
+            "span",
+            "service-description",
+            typography(service.description)
+          );
+
+          info.append(description);
+        }
+
+        const price = makeElement(
+          "span",
+          "service-price",
+          formatServicePrice(service.price)
+        );
+
+        if (!hasPrice(service.price)) {
+          price.classList.add("unknown");
+        }
+
+        checkbox.addEventListener("change", () => {
+          if (checkbox.checked) {
+            selected.add(service.id);
+          } else {
+            selected.delete(service.id);
+          }
+
+          row.classList.toggle("is-checked", checkbox.checked);
+
+          updateSummary();
+
+          $("#selection-status").textContent =
+            `${service.name}: ${
+              checkbox.checked ? "добавлено" : "удалено"
+            }. Выбрано работ: ${selected.size}.`;
+        });
+
+        row.append(checkbox, check, info, price);
+
+        list.append(row);
+      });
+    }
+
+    function syncCheckboxes() {
+      $$("#service-list input[type='checkbox']").forEach(input => {
+        input.checked = selected.has(input.value);
+
+        input.closest(".service-row").classList.toggle(
+          "is-checked",
+          input.checked
+        );
+      });
+    }
+
+    /* =========================================================
+       ВЕДОМОСТЬ И ПРЕДВАРИТЕЛЬНАЯ СУММА
+       ========================================================= */
+
+    function removeService(id, previousIndex) {
+      const service = serviceById.get(id);
+
+      selected.delete(id);
+
+      syncCheckboxes();
+      updateSummary();
+
+      const remainingButtons = $$(".remove-item");
+
+      if (remainingButtons.length) {
+        remainingButtons[
+          Math.min(previousIndex, remainingButtons.length - 1)
+        ].focus();
+      } else {
+        const visibleCheckbox = $(`#service-${id}`);
+
+        if (visibleCheckbox) {
+          visibleCheckbox.focus({ preventScroll: true });
+        } else {
+          $("#car-description").focus({ preventScroll: true });
+        }
+      }
+
+      $("#selection-status").textContent =
+        `${service.name}: удалено. Выбрано работ: ${selected.size}.`;
+    }
+
+    function updateSummary() {
+      const {
+        services,
+        sum,
+        pricedCount,
+        inspectionCount
+      } = getEstimate();
+
+      const count = services.length;
+
+      const countWord = plural(count, [
+        "позиция",
+        "позиции",
+        "позиций"
+      ]);
+
+      $("#summary-count").textContent =
+        `${pad(count)} ${countWord}`;
+
+      $("#summary-empty").hidden = count > 0;
+      $("#clear-selection").hidden = count === 0;
+      $("#summary-jump").hidden = count === 0;
+
+      $("#summary-jump-label").textContent =
+        `К списку работ · ${count}`;
+
+      const list = $("#selected-list");
+
+      list.hidden = count === 0;
+      list.replaceChildren();
+
+      services.forEach((service, index) => {
+        const item = makeElement("li", "selected-item");
+
+        const content = makeElement("div");
+
+        const name = makeElement(
+          "strong",
+          "",
+          typography(service.name)
+        );
+
+        const price = makeElement(
+          "small",
+          "",
+          formatServicePrice(service.price)
+        );
+
+        content.append(name, price);
+
+        const remove = makeElement("button", "remove-item");
+
+        remove.type = "button";
+
+        remove.setAttribute(
+          "aria-label",
+          `Убрать из списка: ${service.name}`
+        );
+
+        remove.append(makeIcon("close"));
+
+        remove.addEventListener("click", () => {
+          removeService(service.id, index);
+        });
+
+        item.append(content, remove);
+        list.append(item);
+      });
+
+      const total = $("#summary-total");
+      const note = $("#summary-total-note");
+
+      if (count === 0) {
+        total.textContent = "Не рассчитана";
+
+        note.textContent = typography(
+          "Выберите хотя бы одну работу."
+        );
+      } else if (pricedCount === 0) {
+        total.textContent = "После осмотра";
+
+        note.textContent = typography(
+          "Стоимость выбранных работ нужно уточнить у студии."
+        );
+      } else {
+        total.textContent = `от${NBSP}${formatMoney(sum)}`;
+
+        if (inspectionCount > 0) {
+          const word = plural(inspectionCount, [
+            "работа",
+            "работы",
+            "работ"
+          ]);
+
+          note.textContent = typography(
+            `Ещё ${inspectionCount} ${word} — после осмотра. ` +
+            "Они не включены в указанную сумму."
+          );
+        } else {
+          note.textContent = typography(
+            "Это предварительный ориентир. " +
+            "Итоговая стоимость уточняется при осмотре."
+          );
+        }
+      }
+
+      updateTabCounters();
+      updateMessageLinks();
+
+      $("#copy-status").textContent = "";
+      $("#manual-copy").hidden = true;
+    }
+
+    $("#clear-selection").addEventListener("click", () => {
+      selected.clear();
+
+      syncCheckboxes();
+      updateSummary();
+
+      $("#selection-status").textContent =
+        "Список работ очищен.";
+
+      $("#car-description").focus({ preventScroll: true });
+    });
+
+    /* =========================================================
+       ФОРМИРОВАНИЕ СООБЩЕНИЯ
+       ========================================================= */
+
+    function buildMessage() {
+      const {
+        services,
+        sum,
+        pricedCount,
+        inspectionCount
+      } = getEstimate();
+
+      const description = $("#car-description").value.trim();
+
+      const lines = [
+        `Здравствуйте, ${STUDIO_DATA.contacts.name}!`,
+        "",
+        "Хочу уточнить стоимость работ и согласовать визит."
+      ];
+
+      if (description) {
+        lines.push(
+          "",
+          "Автомобиль и задача:",
+          description
+        );
+      }
+
+      if (services.length) {
+        lines.push("", "Интересуют следующие работы:");
+
+        services.forEach((service, index) => {
+          const price = hasPrice(service.price)
+            ? `от ${formatMoney(service.price)}`
+            : "стоимость после осмотра";
+
+          lines.push(
+            `${index + 1}. ${service.name} — ${price}`
+          );
+        });
+
+        if (pricedCount > 0) {
+          lines.push(
+            "",
+            `Предварительный ориентир: от ${formatMoney(sum)}.`
+          );
+
+          if (inspectionCount > 0) {
+            lines.push(
+              "Работы без указанной цены в сумму не включены."
+            );
+          }
+        } else {
+          lines.push(
+            "",
+            "Подскажите, пожалуйста, стоимость выбранных работ."
+          );
+        }
+      } else if (!description) {
+        lines.push(
+          "",
+          "Помогите, пожалуйста, подобрать подходящие работы."
+        );
+      }
+
+      lines.push(
+        "",
+        "Когда можно подъехать на осмотр?"
+      );
+
+      return lines.join("\n");
+    }
+
+    function updateMessageLinks() {
+      const message = buildMessage();
+      const encoded = encodeURIComponent(message);
+
+      const channels = STUDIO_DATA.contacts.messengers;
+
+      $$("[data-channel]").forEach(link => {
+        const channel = link.dataset.channel;
+        const baseUrl = channels[channel];
+
+        if (!baseUrl) {
+          link.hidden = true;
+          link.removeAttribute("href");
+          return;
+        }
+
+        link.hidden = false;
+
+        if (channel === "telegram" || channel === "whatsapp") {
+          const separator = baseUrl.includes("?") ? "&" : "?";
+
+          link.href = `${baseUrl}${separator}text=${encoded}`;
+        } else {
+          link.href = baseUrl;
+        }
+      });
+
+      $("#manual-message").value = message;
+    }
+
+    $("#car-description").addEventListener("input", () => {
+      updateMessageLinks();
+
+      $("#copy-status").textContent = "";
+      $("#manual-copy").hidden = true;
+    });
+
+    /* =========================================================
+       КОПИРОВАНИЕ И VIBER
+       ========================================================= */
+
+    async function copyText(text) {
+      try {
+        if (
+          navigator.clipboard
+          && window.isSecureContext
+        ) {
+          await navigator.clipboard.writeText(text);
+          return true;
+        }
+      } catch (error) {
+        // Переходим к резервному варианту.
+      }
+
+      try {
+        const previousFocus = document.activeElement;
+
+        const fallback = document.createElement("textarea");
+
+        fallback.value = text;
+        fallback.setAttribute("readonly", "");
+
+        Object.assign(fallback.style, {
+          position: "absolute",
+          left: "-9999px",
+          top: `${window.scrollY}px`,
+          width: "1px",
+          height: "1px",
+          opacity: "0"
+        });
+
+        document.body.append(fallback);
+
+        fallback.select();
+        fallback.setSelectionRange(0, fallback.value.length);
+
+        const success = document.execCommand("copy");
+
+        fallback.remove();
+
+        if (previousFocus && previousFocus.focus) {
+          previousFocus.focus({ preventScroll: true });
+        }
+
+        return Boolean(success);
+      } catch (error) {
+        return false;
+      }
+    }
+
+    function showManualCopy() {
+      const manualCopy = $("#manual-copy");
+      const textarea = $("#manual-message");
+
+      manualCopy.hidden = false;
+
+      textarea.value = buildMessage();
+
+      textarea.focus();
+      textarea.select();
+
+      $("#copy-status").textContent =
+        "Автоматическое копирование недоступно. Скопируйте текст вручную.";
+    }
+
+    $("#copy-message").addEventListener("click", async () => {
+      const copied = await copyText(buildMessage());
+
+      if (!copied) {
+        showManualCopy();
+        return;
+      }
+
+      $("#manual-copy").hidden = true;
+      $("#copy-label").textContent = "Скопировано";
+      $("#copy-status").textContent =
+        "Сообщение скопировано в буфер обмена.";
+
+      clearTimeout(copyTimer);
+
+      copyTimer = setTimeout(() => {
+        $("#copy-label").textContent = "Скопировать";
+      }, 2600);
+    });
+
+    $("#send-viber").addEventListener("click", async event => {
+      event.preventDefault();
+
+      const href = STUDIO_DATA.contacts.messengers.viber;
+
+      if (!href) {
+        return;
+      }
+
+      const copied = await copyText(buildMessage());
+
+      if (copied) {
+        $("#copy-status").textContent =
+          "Текст скопирован. Вставьте его в чат Viber.";
+      } else {
+        showManualCopy();
+      }
+
+      window.location.href = href;
+    });
+
+    const vkButton = $("#send-vk");
+
+    vkButton.addEventListener("click", () => {
+      copyText(buildMessage()).then(copied => {
+        if (copied) {
+          $("#copy-status").textContent =
+            "Сообщение скопировано. Вставьте его в чат VK.";
+        } else {
+          showManualCopy();
+        }
+      });
+    });
+
+    /* =========================================================
+       РЕПУТАЦИЯ
+       ========================================================= */
+
+    function renderReputation() {
+      const reputation = STUDIO_DATA.reputation;
+
+      const formattedRating = reputation.rating.toLocaleString(
+        "ru-RU",
+        {
+          minimumFractionDigits: 1,
+          maximumFractionDigits: 1
+        }
+      );
+
+      $$("[data-rating]").forEach(element => {
+        element.textContent = formattedRating;
+      });
+
+      $$("[data-reviews]").forEach(element => {
+        element.textContent = reputation.reviews;
+      });
+
+      $$("[data-photos]").forEach(element => {
+        element.textContent = reputation.photos;
+      });
+
+      $("#rating-votes").textContent =
+        `${reputation.ratings}${NBSP}оценок`;
+
+      $("#award-title").textContent =
+        typography(reputation.award);
+
+      const metrics = $("#reputation-metrics");
+
+      metrics.replaceChildren();
+
+      const confirmedMetrics = reputation.categories.filter(
+        item =>
+          item
+          && typeof item.name === "string"
+          && item.name.trim()
+          && typeof item.percent === "number"
+          && Number.isFinite(item.percent)
+          && item.percent >= 0
+          && item.percent <= 100
+      );
+
+      metrics.hidden = confirmedMetrics.length === 0;
+
+      confirmedMetrics.forEach(item => {
+        const row = makeElement("div", "metric-row");
+
+        const name = makeElement(
+          "span",
+          "metric-name",
+          typography(item.name)
+        );
+
+        const track = makeElement("div", "metric-track");
+
+        track.setAttribute("aria-hidden", "true");
+
+        const bar = makeElement("div", "metric-bar");
+
+        bar.style.width = `${item.percent}%`;
+
+        track.append(bar);
+
+        const value = makeElement(
+          "span",
+          "metric-value",
+          `${item.percent.toLocaleString("ru-RU")}%`
+        );
+
+        row.append(name, track, value);
+
+        metrics.append(row);
+      });
+    }
+
+    /* =========================================================
+       ТРАНСПОРТ И КОНТАКТЫ
+       ========================================================= */
+
+    function renderTransport() {
+      const data = STUDIO_DATA.transport;
+
+      const groups = [
+        {
+          root: $("#transport-main"),
+          items: data.main
+        },
+        {
+          root: $("#transport-extra"),
+          items: data.extra
+        }
+      ];
+
+      groups.forEach(group => {
+        group.root.replaceChildren();
+
+        group.items.forEach(item => {
+          const row = makeElement("div", "transport-row");
+
+          const name = makeElement("span", "transport-name");
+
+          if (item.icon) {
+            name.append(makeIcon(item.icon));
+          }
+
+          name.append(
+            document.createTextNode(typography(item.name))
+          );
+
+          const distance = makeElement(
+            "span",
+            "transport-distance",
+            item.distance.replace(/ /g, NBSP)
+          );
+
+          row.append(name, distance);
+
+          group.root.append(row);
+        });
+      });
+    }
+
+    function renderContactChannels() {
+      const root = $("#contact-channels");
+
+      root.replaceChildren();
+
+      const channels = STUDIO_DATA.contacts.messengers;
+
+      Object.entries(channels).forEach(([id, url]) => {
+        if (!url) {
+          return;
+        }
+
+        const link = makeElement("a");
+
+        link.href = url;
+
+        if (id !== "viber") {
+          link.target = "_blank";
+          link.rel = "noopener noreferrer";
+        }
+
+        link.append(
+          makeIcon(id),
+          document.createTextNode(channelNames[id] || id)
+        );
+
+        root.append(link);
+      });
+    }
+
+    /* =========================================================
+       ОБРАБОТКА НЕДОСТУПНЫХ ФОТОГРАФИЙ
+       ========================================================= */
+
+    function prepareImages() {
+      $$("img").forEach(image => {
+        image.addEventListener("error", () => {
+          image.classList.add("failed");
+        });
+
+        image.addEventListener("load", () => {
+          image.classList.remove("failed");
+        });
+
+        if (
+          image.hasAttribute("src")
+          && image.complete
+          && image.naturalWidth === 0
+        ) {
+          image.classList.add("failed");
+        }
+      });
+    }
+
+    /* =========================================================
+       ИНИЦИАЛИЗАЦИЯ
+       ========================================================= */
+
+    prepareImages();
+
+    renderStudioData();
+    renderReputation();
+    renderTransport();
+    renderContactChannels();
+
+    createTabs();
+    selectCategory(0);
+    updateSummary();
+  </script>
+</body>
+</html>
