@@ -3743,8 +3743,9 @@
                                     <span>Телефон *</span>
                                     <input type="tel"
                                            id="client-phone"
-                                           placeholder="+7 (___) ___-__-__"
-                                           maxlength="30"
+                                           placeholder="+7 999 999 99-99"
+                                           inputmode="tel"
+                                           maxlength="24"
                                            autocomplete="tel"
                                            required>
                                 </label>
@@ -5396,6 +5397,31 @@
                 totalCaption.hidden = notes.length === 0;
             }
 
+            function extractPhoneDigits(raw) {
+                const trimmed = String(raw || "").trim();
+                let digits = trimmed.replace(/\D/g, "");
+
+                if (trimmed.startsWith("+7")) {
+                    digits = digits.slice(1);
+                }
+
+                if (digits.length >= 11 && (digits[0] === "7" || digits[0] === "8")) {
+                    digits = digits.slice(1);
+                }
+
+                return digits.slice(0, 10);
+            }
+
+            function formatRuPhone(digits) {
+                if (!digits.length) return "+7 ";
+
+                let out = "+7 " + digits.slice(0, 3);
+                if (digits.length > 3) out += " " + digits.slice(3, 6);
+                if (digits.length > 6) out += " " + digits.slice(6, 8);
+                if (digits.length > 8) out += "-" + digits.slice(8, 10);
+                return out;
+            }
+
             function getMissingFields() {
                 const missing = [];
 
@@ -5407,11 +5433,11 @@
                     missing.push({ input: nameInput, label: "имя" });
                 }
 
-                const phoneDigits = phoneInput.value.replace(/\D/g, "");
-                if (phoneDigits.length < 10) {
+                const phoneDigits = extractPhoneDigits(phoneInput.value);
+                if (phoneDigits.length !== 10) {
                     missing.push({
                         input: phoneInput,
-                        label: phoneInput.value.trim() ? "корректный телефон" : "телефон"
+                        label: phoneDigits.length ? "телефон (10 цифр после +7)" : "телефон"
                     });
                 }
 
@@ -5717,12 +5743,68 @@
                 });
             });
 
-            [modelInput, nameInput, phoneInput].forEach(input => {
+            [modelInput, nameInput].forEach(input => {
                 input.addEventListener("input", () => {
                     updateMessengerLinks();
                     copyFeedback.textContent = "";
                     copyFallback.hidden = true;
                 });
+            });
+
+            function applyPhoneMask(rawValue) {
+                const digits = extractPhoneDigits(rawValue);
+                phoneInput.value = formatRuPhone(digits);
+                const end = phoneInput.value.length;
+                if (document.activeElement === phoneInput) {
+                    phoneInput.setSelectionRange(end, end);
+                }
+            }
+
+            phoneInput.addEventListener("focus", () => {
+                if (!phoneInput.value.trim()) {
+                    phoneInput.value = "+7 ";
+                }
+                const end = phoneInput.value.length;
+                window.requestAnimationFrame(() => {
+                    if (document.activeElement === phoneInput) {
+                        phoneInput.setSelectionRange(end, end);
+                    }
+                });
+            });
+
+            phoneInput.addEventListener("blur", () => {
+                if (!extractPhoneDigits(phoneInput.value).length) {
+                    phoneInput.value = "";
+                }
+            });
+
+            phoneInput.addEventListener("keydown", event => {
+                if (
+                    event.key === "Backspace" &&
+                    phoneInput.selectionStart <= 3 &&
+                    phoneInput.selectionEnd <= 3
+                ) {
+                    event.preventDefault();
+                    phoneInput.setSelectionRange(3, 3);
+                }
+            });
+
+            phoneInput.addEventListener("paste", event => {
+                const text = (event.clipboardData || window.clipboardData)?.getData("text");
+                if (typeof text !== "string") return;
+
+                event.preventDefault();
+                applyPhoneMask(text);
+                updateMessengerLinks();
+                copyFeedback.textContent = "";
+                copyFallback.hidden = true;
+            });
+
+            phoneInput.addEventListener("input", () => {
+                applyPhoneMask(phoneInput.value);
+                updateMessengerLinks();
+                copyFeedback.textContent = "";
+                copyFallback.hidden = true;
             });
 
             sendTelegram.addEventListener("click", guardRequestAction);
