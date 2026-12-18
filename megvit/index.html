@@ -1,0 +1,6036 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#07080b">
+    <meta name="color-scheme" content="dark">
+    <meta name="robots" content="noindex, nofollow">
+
+    <title>MEGVIT detailing — Детейлинг и премиальная автомойка в Москве</title>
+    <meta name="description" content="MEGVIT detailing на улице Удальцова в Москве. Трёхфазная мойка, нано-уход, полировка, керамика, химчистка и шиномонтаж. Скидка 20% на первое посещение.">
+    <meta property="og:title" content="MEGVIT detailing — Искусство ухода за автомобилем">
+    <meta property="og:description" content="Детейлинг, премиальная автомойка и собственная кофейня на улице Удальцова в Москве.">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="ru_RU">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://images.unsplash.com">
+    <link rel="preconnect" href="https://images.pexels.com">
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700&family=Tenor+Sans&display=swap" rel="stylesheet">
+
+    <style>
+        /* =========================================================
+           01. DESIGN SYSTEM
+        ========================================================= */
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        :root {
+            --bg: #07080b;
+            --surface: #0e1015;
+            --surface-elevated: #14171f;
+            --text: #f2efe9;
+            --muted: #9398a3;
+            --bronze: #c9a97e;
+            --bronze-light: #e2c8a3;
+            --quartz: #c8d3e0;
+            --border: rgba(255, 255, 255, .10);
+
+            --heading: "Tenor Sans", Georgia, serif;
+            --body: "Manrope", Arial, sans-serif;
+            --gutter: clamp(24px, 6.25vw, 120px);
+            --container: 1600px;
+            --section-space: clamp(88px, 9vw, 160px);
+            --header-height: 88px;
+            --ease: cubic-bezier(.22, .61, .36, 1);
+        }
+
+        html, body {
+            overflow-x: clip;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 100px;
+            background: var(--bg);
+        }
+
+        body {
+            background: var(--bg);
+            color: var(--text);
+            font-family: var(--body);
+            font-size: 15px;
+            line-height: 1.7;
+            font-weight: 400;
+            font-variant-numeric: tabular-nums;
+            -webkit-font-smoothing: antialiased;
+            text-rendering: optimizeLegibility;
+        }
+
+        ::selection {
+            background: var(--bronze);
+            color: var(--bg);
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        button, input, textarea {
+            font: inherit;
+            color: inherit;
+            font-variant-numeric: tabular-nums;
+        }
+
+        button {
+            border: 0;
+            background: none;
+            cursor: pointer;
+        }
+
+        button, a, input, summary {
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        button:disabled {
+            cursor: default;
+        }
+
+        :focus-visible {
+            outline: 2px solid var(--bronze-light);
+            outline-offset: 5px;
+        }
+
+        img {
+            display: block;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        svg {
+            display: block;
+            flex-shrink: 0;
+            width: 20px;
+            height: 20px;
+            fill: none;
+            stroke: currentColor;
+            stroke-width: 1.4;
+            stroke-linecap: round;
+            stroke-linejoin: round;
+        }
+
+        h1, h2, h3, h4 {
+            font-family: var(--heading);
+            font-weight: 400;
+            line-height: 1.12;
+            letter-spacing: -.035em;
+        }
+
+        h1 {
+            font-size: clamp(62px, 6.3vw, 110px);
+        }
+
+        h2 {
+            font-size: clamp(44px, 4.7vw, 80px);
+        }
+
+        h3 {
+            font-size: clamp(25px, 2.2vw, 38px);
+        }
+
+        p {
+            line-height: 1.75;
+        }
+
+        ul, ol {
+            list-style: none;
+        }
+
+        [hidden] {
+            display: none !important;
+        }
+
+        .container {
+            width: min(calc(100% - var(--gutter) * 2), var(--container));
+            margin-inline: auto;
+        }
+
+        .section {
+            padding-block: var(--section-space);
+        }
+
+        .section-head {
+            display: flex;
+            align-items: flex-end;
+            justify-content: space-between;
+            gap: 40px;
+            margin-bottom: clamp(42px, 5vw, 80px);
+        }
+
+        .section-head > div {
+            min-width: 0;
+        }
+
+        .section-head p {
+            max-width: 370px;
+            color: var(--muted);
+            font-size: 15px;
+        }
+
+        .eyebrow {
+            display: flex;
+            align-items: center;
+            gap: 13px;
+            margin-bottom: 23px;
+            font-size: 10px;
+            font-weight: 600;
+            line-height: 1.5;
+            text-transform: uppercase;
+            letter-spacing: .21em;
+            color: var(--bronze);
+        }
+
+        .eyebrow::before {
+            content: "";
+            width: 29px;
+            height: 1px;
+            background: currentColor;
+            opacity: .75;
+        }
+
+        .muted {
+            color: var(--muted);
+        }
+
+        .bronze {
+            color: var(--bronze);
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 24px;
+            min-height: 56px;
+            padding: 15px 27px;
+            border: 1px solid transparent;
+            border-radius: 1px;
+            font-size: 13px;
+            font-weight: 600;
+            line-height: 1.4;
+            letter-spacing: .015em;
+            transition:
+                background .35s,
+                border-color .35s,
+                color .35s;
+        }
+
+        .btn svg {
+            width: 18px;
+            height: 18px;
+            transition: transform .35s var(--ease);
+        }
+
+        .btn:hover svg {
+            transform: translate(3px, -2px);
+        }
+
+        .btn-primary {
+            background: var(--bronze);
+            color: #100f0d;
+        }
+
+        .btn-primary:hover {
+            background: var(--bronze-light);
+        }
+
+        .btn-outline {
+            border-color: rgba(242, 239, 233, .29);
+            color: var(--text);
+        }
+
+        .btn-outline:hover {
+            border-color: var(--bronze);
+            color: var(--bronze-light);
+        }
+
+        .text-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            min-height: 48px;
+            font-size: 13px;
+            font-weight: 500;
+            transition: color .3s;
+        }
+
+        .text-link:hover {
+            color: var(--bronze-light);
+        }
+
+        .text-link svg {
+            width: 17px;
+            height: 17px;
+            transition: transform .35s var(--ease);
+        }
+
+        .text-link:hover svg {
+            transform: translate(3px, -3px);
+        }
+
+        .icon-btn {
+            display: inline-grid;
+            place-items: center;
+            width: 48px;
+            height: 48px;
+            color: var(--text);
+            transition: color .3s, border-color .3s, background .3s;
+        }
+
+        .icon-btn:hover {
+            color: var(--bronze-light);
+        }
+
+        .photo {
+            position: relative;
+            overflow: hidden;
+            isolation: isolate;
+            background:
+                linear-gradient(135deg, #272e35 0%, #15191e 35%, #090b0f 78%);
+        }
+
+        .photo img {
+            transition: transform 1.2s var(--ease), filter .8s;
+        }
+
+        .photo img.failed {
+            visibility: hidden;
+        }
+
+        .photo:hover img {
+            transform: scale(1.045);
+        }
+
+        .sr-only {
+            position: absolute;
+            width: 1px;
+            height: 1px;
+            padding: 0;
+            margin: -1px;
+            overflow: hidden;
+            clip-path: inset(50%);
+            white-space: nowrap;
+            border: 0;
+        }
+
+        .skip-link {
+            position: fixed;
+            z-index: 1000;
+            left: 12px;
+            top: 12px;
+            padding: 12px 20px;
+            background: var(--bronze);
+            color: var(--bg);
+            transform: translateY(-150%);
+        }
+
+        .skip-link:focus {
+            transform: translateY(0);
+        }
+
+        .js .reveal {
+            opacity: 0;
+            transform: translateY(26px);
+            transition:
+                opacity 1s var(--ease),
+                transform 1s var(--ease);
+            transition-delay: var(--delay, 0ms);
+        }
+
+        .js .reveal.visible {
+            opacity: 1;
+            transform: none;
+        }
+
+        /* =========================================================
+           02. HEADER
+        ========================================================= */
+
+        .header {
+            position: fixed;
+            z-index: 100;
+            inset: 0 0 auto;
+            border-bottom: 1px solid rgba(255,255,255,.09);
+            transition: background .4s, border-color .4s;
+        }
+
+        .header.scrolled {
+            background: rgba(7, 8, 11, .88);
+            backdrop-filter: blur(19px);
+            -webkit-backdrop-filter: blur(19px);
+            border-color: var(--border);
+        }
+
+        .header-inner {
+            min-height: var(--header-height);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 30px;
+        }
+
+        .logo {
+            display: inline-flex;
+            flex-direction: column;
+            align-items: flex-start;
+            flex-shrink: 0;
+            width: max-content;
+        }
+
+        .logo-name {
+            font-family: var(--heading);
+            font-size: 30px;
+            letter-spacing: .19em;
+            line-height: 1;
+        }
+
+        .logo-caption {
+            margin-top: 8px;
+            font-size: 8px;
+            line-height: 1;
+            color: var(--quartz);
+            letter-spacing: .32em;
+            font-weight: 500;
+        }
+
+        .main-nav {
+            display: flex;
+            align-items: center;
+            gap: clamp(22px, 2.6vw, 50px);
+        }
+
+        .main-nav a {
+            position: relative;
+            padding-block: 13px;
+            font-size: 13px;
+            font-weight: 500;
+            color: #d8d8da;
+            transition: color .3s;
+        }
+
+        .main-nav a::after {
+            position: absolute;
+            content: "";
+            left: 0;
+            right: 0;
+            bottom: 5px;
+            height: 1px;
+            background: var(--bronze);
+            transform: scaleX(0);
+            transform-origin: left;
+            transition: transform .4s var(--ease);
+        }
+
+        .main-nav a:hover,
+        .main-nav a.active {
+            color: var(--bronze-light);
+        }
+
+        .main-nav a:hover::after,
+        .main-nav a.active::after {
+            transform: scaleX(1);
+        }
+
+        .header-actions {
+            display: flex;
+            align-items: center;
+            gap: 18px;
+        }
+
+        .header-book {
+            min-height: 43px;
+            min-width: 116px;
+            padding: 11px 25px;
+            font-size: 12px;
+        }
+
+        .header-map {
+            width: 35px;
+        }
+
+        .header-map svg {
+            width: 23px;
+            height: 23px;
+        }
+
+        .burger {
+            display: none;
+        }
+
+        .mobile-nav {
+            display: none;
+        }
+
+        /* =========================================================
+           03. HERO
+        ========================================================= */
+
+        .hero {
+            position: relative;
+            isolation: isolate;
+            height: 100svh;
+            min-height: 760px;
+            display: flex;
+            flex-direction: column;
+            background: var(--bg);
+        }
+
+        .hero-visual,
+        .hero-slide,
+        .hero-shade {
+            position: absolute;
+            inset: 0;
+            pointer-events: none;
+        }
+
+        .hero-visual {
+            z-index: -3;
+            overflow: hidden;
+            background:
+                linear-gradient(115deg, #07080b 17%, #1b2229 62%, #080a0e);
+        }
+
+        .hero-slide {
+            opacity: 0;
+            transition: opacity 1.5s ease-in-out;
+        }
+
+        .hero-slide.active {
+            opacity: 1;
+        }
+
+        .hero-slide img {
+            object-position: 60% 55%;
+            filter: brightness(.77) saturate(.65);
+            transform: scale(1.025);
+            transition: transform 10s linear;
+        }
+
+        .hero-slide.active img {
+            transform: scale(1.085);
+        }
+
+        .hero-slide:nth-child(2) img {
+            object-position: center;
+            filter: brightness(.65) saturate(.52);
+        }
+
+        .hero-slide:nth-child(3) img {
+            object-position: 58% center;
+        }
+
+        .hero-shade {
+            z-index: -1;
+            background:
+                linear-gradient(90deg,
+                    rgba(5, 6, 8, .92) 0%,
+                    rgba(5, 6, 8, .72) 33%,
+                    rgba(5, 6, 8, .25) 68%,
+                    rgba(5, 6, 8, .08) 100%),
+                linear-gradient(0deg,
+                    rgba(7, 8, 11, .98) 0%,
+                    rgba(7, 8, 11, .3) 24%,
+                    transparent 57%,
+                    rgba(7, 8, 11, .39) 100%);
+        }
+
+        .hero-body {
+            flex: 1;
+            display: flex;
+            align-items: center;
+            position: relative;
+            padding-top: calc(var(--header-height) + 40px);
+            padding-bottom: 55px;
+            min-height: 0;
+        }
+
+        .hero-content {
+            max-width: 920px;
+        }
+
+        .hero-rating {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 9px;
+            width: fit-content;
+            color: #d4d4d5;
+            font-size: 12px;
+            line-height: 1.7;
+            font-weight: 500;
+            letter-spacing: .035em;
+            margin-bottom: clamp(23px, 2.2vw, 38px);
+            transition: color .3s;
+        }
+
+        .hero-rating:hover {
+            color: var(--bronze-light);
+        }
+
+        .hero-rating .star {
+            color: var(--bronze);
+            font-size: 16px;
+            line-height: 1;
+        }
+
+        .hero-rating .dot {
+            color: var(--muted);
+        }
+
+        .hero h1 {
+            line-height: 1.045;
+            letter-spacing: -.045em;
+            text-wrap: balance;
+        }
+
+        .hero h1 span {
+            display: block;
+        }
+
+        .hero-description {
+            max-width: 490px;
+            margin-top: clamp(22px, 2.1vw, 36px);
+            color: #c1c5cb;
+            font-size: clamp(15px, 1.18vw, 18px);
+            font-weight: 400;
+            line-height: 1.75;
+        }
+
+        .hero-actions {
+            display: flex;
+            align-items: center;
+            gap: 35px;
+            margin-top: clamp(28px, 3vw, 48px);
+        }
+
+        .hero-actions .btn {
+            min-width: 225px;
+        }
+
+        .hero-actions .text-link svg {
+            width: 16px;
+            height: 16px;
+        }
+
+        .hero-actions .text-link:hover svg {
+            transform: translateY(4px);
+        }
+
+        .slider-controls {
+            position: absolute;
+            right: 0;
+            bottom: 48px;
+            display: flex;
+            align-items: center;
+            gap: 21px;
+        }
+
+        .slide-count {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            font-size: 12px;
+            letter-spacing: .1em;
+        }
+
+        .slide-count .total {
+            color: var(--muted);
+        }
+
+        .slide-rule {
+            position: relative;
+            width: 64px;
+            height: 1px;
+            background: rgba(255,255,255,.25);
+        }
+
+        .slide-rule i {
+            position: absolute;
+            inset: 0 auto 0 0;
+            background: var(--bronze);
+            width: 33.333%;
+            transition: width .6s var(--ease);
+        }
+
+        .slide-buttons {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .slide-buttons .icon-btn {
+            width: 44px;
+            height: 44px;
+            border: 1px solid rgba(255,255,255,.2);
+        }
+
+        .slide-buttons .icon-btn:hover {
+            border-color: var(--bronze);
+        }
+
+        .slide-buttons svg {
+            width: 19px;
+            height: 19px;
+        }
+
+        .slider-pause {
+            width: 30px;
+            color: var(--muted);
+        }
+
+        .slider-pause svg {
+            width: 14px;
+            height: 14px;
+        }
+
+        .hero-meta {
+            flex-shrink: 0;
+            border-top: 1px solid rgba(255,255,255,.16);
+            min-height: 92px;
+            display: grid;
+            grid-template-columns: 1fr 1.45fr 1fr;
+            align-items: center;
+            gap: 25px;
+        }
+
+        .hero-meta-item {
+            display: flex;
+            align-items: center;
+            gap: 13px;
+            color: #c0c3c9;
+            font-size: 13px;
+            line-height: 1.5;
+        }
+
+        .hero-meta-item svg {
+            width: 18px;
+            height: 18px;
+            color: var(--quartz);
+        }
+
+        .hero-meta-item:nth-child(2) {
+            justify-self: center;
+        }
+
+        .hero-meta-item:last-child {
+            justify-self: end;
+            color: var(--bronze-light);
+        }
+
+        .hero-meta-item:last-child svg {
+            color: var(--bronze);
+        }
+
+        /* =========================================================
+           04. TRUST
+        ========================================================= */
+
+        .trust {
+            background: var(--surface);
+            border-bottom: 1px solid var(--border);
+        }
+
+        .metrics {
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            padding-block: clamp(50px, 5.5vw, 90px);
+        }
+
+        .metric {
+            padding-inline: clamp(20px, 3vw, 60px);
+            border-left: 1px solid var(--border);
+        }
+
+        .metric:first-child {
+            padding-left: 0;
+            border-left: 0;
+        }
+
+        .metric:last-child {
+            padding-right: 0;
+        }
+
+        .metric-value {
+            display: block;
+            margin-bottom: 14px;
+            font-family: var(--heading);
+            font-size: clamp(43px, 4.4vw, 76px);
+            line-height: 1;
+            letter-spacing: -.055em;
+            white-space: nowrap;
+        }
+
+        .metric:last-child .metric-value {
+            color: var(--bronze);
+        }
+
+        .metric-label {
+            display: block;
+            font-size: 13px;
+            font-weight: 500;
+            color: #d8d9dc;
+            line-height: 1.7;
+        }
+
+        .metric-caption {
+            display: block;
+            font-size: 12px;
+            color: var(--muted);
+            margin-top: 3px;
+            line-height: 1.6;
+        }
+
+        .trust-details {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 25px;
+            border-top: 1px solid var(--border);
+            padding-block: 18px;
+            color: var(--muted);
+            font-size: 12px;
+        }
+
+        .trust-details > div {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px 28px;
+        }
+
+        .trust-details .text-link {
+            min-height: 38px;
+            flex-shrink: 0;
+            color: var(--quartz);
+        }
+
+        /* =========================================================
+           05. CALCULATOR
+        ========================================================= */
+
+        .pricing {
+            background: var(--bg);
+        }
+
+        .calculator-layout {
+            display: grid;
+            grid-template-columns: minmax(0, 1fr) minmax(330px, 365px);
+            align-items: start;
+            gap: clamp(35px, 5vw, 90px);
+        }
+
+        .price-main {
+            min-width: 0;
+        }
+
+        .category-tabs {
+            display: flex;
+            justify-content: space-between;
+            gap: 16px;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .category-tab {
+            position: relative;
+            text-align: left;
+            padding: 0 0 22px;
+            flex: 1;
+            min-width: 0;
+            font-size: 15px;
+            font-weight: 500;
+            color: var(--muted);
+            transition: color .3s;
+        }
+
+        .category-tab strong {
+            display: block;
+            color: inherit;
+            font-size: 16px;
+            font-weight: 500;
+            margin-bottom: 5px;
+        }
+
+        .category-tab span {
+            display: block;
+            color: var(--muted);
+            font-size: 12px;
+            line-height: 1.5;
+        }
+
+        .category-tab::after {
+            content: "";
+            position: absolute;
+            left: 0;
+            right: 0;
+            bottom: -1px;
+            height: 1px;
+            background: var(--bronze);
+            transform: scaleX(0);
+            transform-origin: left;
+            transition: transform .4s var(--ease);
+        }
+
+        .category-tab:hover,
+        .category-tab[aria-selected="true"] {
+            color: var(--bronze-light);
+        }
+
+        .category-tab[aria-selected="true"]::after {
+            transform: scaleX(1);
+        }
+
+        .category-description {
+            margin-block: 21px 35px;
+            min-height: 46px;
+            color: var(--muted);
+            font-size: 13px;
+            line-height: 1.7;
+        }
+
+        .price-grid {
+            display: grid;
+            grid-template-columns: minmax(155px, 1.2fr) 1fr 1fr;
+            gap: 15px;
+            align-items: center;
+        }
+
+        .price-heading {
+            padding-bottom: 17px;
+            border-bottom: 1px solid var(--border);
+            color: var(--muted);
+            font-size: 11px;
+            font-weight: 500;
+            line-height: 1.6;
+        }
+
+        .price-heading span:not(:first-child) {
+            text-align: right;
+        }
+
+        .price-row {
+            min-height: 91px;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .service-name {
+            font-size: 15px;
+            line-height: 1.6;
+            font-weight: 500;
+        }
+
+        .service-name small {
+            display: block;
+            margin-top: 3px;
+            color: var(--muted);
+            font-size: 12px;
+            font-weight: 400;
+        }
+
+        .price-btn {
+            display: flex;
+            justify-content: flex-end;
+            align-items: center;
+            gap: 12px;
+            width: 100%;
+            min-height: 50px;
+            font-size: 16px;
+            font-weight: 500;
+            font-variant-numeric: tabular-nums;
+            white-space: nowrap;
+            transition: color .25s;
+        }
+
+        .price-btn:hover {
+            color: var(--bronze-light);
+        }
+
+        .price-btn .selection-mark {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            width: 23px;
+            height: 23px;
+            border: 1px solid var(--border);
+            font-size: 19px;
+            line-height: 1;
+            font-weight: 300;
+            color: var(--quartz);
+            transition: color .3s, background .3s, border-color .3s;
+        }
+
+        .price-btn:hover .selection-mark {
+            border-color: var(--bronze);
+            color: var(--bronze);
+        }
+
+        .price-btn.selected {
+            color: var(--bronze-light);
+        }
+
+        .price-btn.selected .selection-mark {
+            background: var(--bronze);
+            border-color: var(--bronze);
+            color: var(--bg);
+            font-size: 15px;
+            font-weight: 600;
+        }
+
+        .price-btn.unknown {
+            color: var(--muted);
+            font-size: 12px;
+        }
+
+        .price-btn.unknown.selected,
+        .price-btn.unknown:hover {
+            color: var(--bronze-light);
+        }
+
+        .mobile-coating {
+            display: none;
+        }
+
+        .price-note {
+            margin-top: 20px;
+            font-size: 12px;
+            color: var(--muted);
+        }
+
+        .extras {
+            margin-top: 55px;
+        }
+
+        .extras h3 {
+            margin-bottom: 22px;
+        }
+
+        .extra-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 20px;
+            min-height: 66px;
+            padding-block: 8px;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .extra-row .service-name {
+            font-size: 14px;
+            font-weight: 400;
+        }
+
+        .extra-row .price-btn {
+            width: auto;
+            flex-shrink: 0;
+            font-size: 14px;
+        }
+
+        .extra-row .price-btn.unknown {
+            font-size: 12px;
+        }
+
+        .estimate {
+            position: sticky;
+            top: 112px;
+            padding: clamp(24px, 2.5vw, 38px);
+            background: var(--surface);
+            border-top: 1px solid var(--bronze);
+            scroll-margin-top: 120px;
+        }
+
+        .estimate-top {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 15px;
+            margin-bottom: 28px;
+        }
+
+        .estimate-top h3 {
+            font-size: 29px;
+        }
+
+        .clear-estimate {
+            font-size: 11px;
+            color: var(--muted);
+            text-decoration: underline;
+            text-underline-offset: 4px;
+            transition: color .3s;
+        }
+
+        .clear-estimate:hover {
+            color: var(--text);
+        }
+
+        .estimate-category {
+            font-size: 11px;
+            color: var(--bronze);
+            margin-bottom: 12px;
+            text-transform: uppercase;
+            letter-spacing: .12em;
+        }
+
+        .empty-estimate {
+            padding-block: 8px 10px;
+        }
+
+        .empty-estimate > p {
+            color: var(--quartz);
+            font-size: 16px;
+            line-height: 1.65;
+            margin-bottom: 30px;
+        }
+
+        .preset-title {
+            font-size: 11px;
+            font-weight: 500;
+            text-transform: uppercase;
+            letter-spacing: .15em;
+            color: var(--muted);
+            margin-bottom: 8px;
+        }
+
+        .preset {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+            width: 100%;
+            min-height: 63px;
+            padding-block: 12px;
+            text-align: left;
+            border-bottom: 1px solid var(--border);
+            color: var(--text);
+            font-weight: 500;
+            font-size: 13px;
+            transition: color .3s;
+        }
+
+        .preset small {
+            display: block;
+            font-size: 11px;
+            margin-top: 3px;
+            color: var(--muted);
+            font-weight: 400;
+            line-height: 1.65;
+        }
+
+        .preset svg {
+            width: 16px;
+            height: 16px;
+            color: var(--bronze);
+            transition: transform .35s;
+        }
+
+        .preset:hover {
+            color: var(--bronze-light);
+        }
+
+        .preset:hover svg {
+            transform: translateX(4px);
+        }
+
+        .estimate-entry {
+            display: grid;
+            grid-template-columns: 1fr auto 23px;
+            align-items: center;
+            gap: 8px;
+            padding-block: 14px;
+            border-bottom: 1px solid var(--border);
+            font-size: 12px;
+            line-height: 1.6;
+        }
+
+        .estimate-entry small {
+            display: block;
+            color: var(--muted);
+            font-size: 11px;
+        }
+
+        .entry-price {
+            white-space: nowrap;
+            font-size: 12px;
+            color: var(--quartz);
+        }
+
+        .remove-entry {
+            display: grid;
+            place-items: center;
+            min-height: 32px;
+            color: var(--muted);
+            font-size: 21px;
+            font-weight: 300;
+            transition: color .3s;
+        }
+
+        .remove-entry:hover {
+            color: var(--text);
+        }
+
+        .visit-toggle {
+            position: relative;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 14px;
+            margin-block: 24px;
+            color: #d0d3d8;
+            font-size: 13px;
+            cursor: pointer;
+        }
+
+        .visit-toggle input {
+            position: absolute;
+            opacity: 0;
+            width: 1px;
+            height: 1px;
+        }
+
+        .switch {
+            display: block;
+            position: relative;
+            width: 38px;
+            height: 21px;
+            flex-shrink: 0;
+            background: #30343c;
+            border-radius: 12px;
+            transition: background .3s;
+        }
+
+        .switch::after {
+            content: "";
+            position: absolute;
+            left: 3px;
+            top: 3px;
+            width: 15px;
+            height: 15px;
+            border-radius: 50%;
+            background: var(--text);
+            transition: transform .3s var(--ease), background .3s;
+        }
+
+        .visit-toggle input:checked + .switch {
+            background: var(--bronze);
+        }
+
+        .visit-toggle input:checked + .switch::after {
+            background: var(--bg);
+            transform: translateX(17px);
+        }
+
+        .visit-toggle input:focus-visible + .switch {
+            outline: 2px solid var(--bronze-light);
+            outline-offset: 5px;
+        }
+
+        .estimate-total {
+            border-top: 1px solid var(--border);
+            padding-top: 22px;
+        }
+
+        .total-label {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 10px;
+            font-size: 12px;
+            color: var(--muted);
+            margin-bottom: 7px;
+        }
+
+        .total-old {
+            text-decoration: line-through;
+        }
+
+        .total-value {
+            font-family: var(--heading);
+            font-size: clamp(35px, 3vw, 47px);
+            line-height: 1.2;
+            letter-spacing: -.04em;
+            color: var(--bronze-light);
+        }
+
+        .total-value.by-request {
+            font-size: 30px;
+        }
+
+        .total-caption {
+            color: var(--muted);
+            font-size: 11px;
+            line-height: 1.65;
+            margin-top: 10px;
+        }
+
+        .model-field {
+            display: block;
+            margin-top: 27px;
+        }
+
+        .model-field span {
+            display: block;
+            color: var(--muted);
+            font-size: 12px;
+            margin-bottom: 5px;
+        }
+
+        .model-field input {
+            width: 100%;
+            border: 0;
+            border-bottom: 1px solid rgba(255,255,255,.22);
+            border-radius: 0;
+            background: transparent;
+            padding: 10px 0 13px;
+            font-size: 15px;
+            outline: none;
+            transition: border-color .3s;
+        }
+
+        .model-field input:focus {
+            border-color: var(--bronze);
+        }
+
+        .model-field input::placeholder {
+            color: #777e89;
+        }
+
+        .send-actions {
+            margin-top: 25px;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 8px;
+        }
+
+        .send-actions .btn {
+            min-height: 48px;
+            padding: 12px 10px;
+            font-size: 12px;
+            gap: 7px;
+        }
+
+        .send-actions svg {
+            width: 15px;
+            height: 15px;
+        }
+
+        .copy-btn {
+            grid-column: 1 / -1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            min-height: 48px;
+            color: var(--quartz);
+            font-size: 12px;
+            transition: color .3s;
+        }
+
+        .copy-btn svg {
+            width: 15px;
+            height: 15px;
+        }
+
+        .copy-btn:hover {
+            color: var(--bronze);
+        }
+
+        .estimate-disclaimer {
+            color: var(--muted);
+            font-size: 11px;
+            line-height: 1.7;
+            margin-top: 23px;
+        }
+
+        .copy-feedback {
+            color: var(--bronze-light);
+            font-size: 12px;
+            text-align: center;
+        }
+
+        .copy-fallback {
+            width: 100%;
+            min-height: 160px;
+            resize: vertical;
+            padding: 12px;
+            border: 1px solid var(--border);
+            background: var(--bg);
+            color: var(--text);
+            font-size: 12px;
+        }
+
+        /* =========================================================
+           06. DETAILING
+        ========================================================= */
+
+        .detailing {
+            background: var(--surface);
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 28px 20px;
+        }
+
+        .service-card {
+            display: flex;
+            flex-direction: column;
+            width: 100%;
+            height: 100%;
+            text-align: left;
+        }
+
+        .service-image {
+            aspect-ratio: 1.18;
+            position: relative;
+        }
+
+        .service-image img {
+            filter: brightness(.72) saturate(.65);
+        }
+
+        .service-image::after {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background:
+                linear-gradient(0deg, rgba(7,8,11,.35), transparent 54%);
+            pointer-events: none;
+        }
+
+        .service-card:hover img {
+            transform: scale(1.06);
+            filter: brightness(.88) saturate(.8);
+        }
+
+        .service-number {
+            position: absolute;
+            top: 22px;
+            left: 24px;
+            z-index: 1;
+            font-size: 12px;
+            letter-spacing: .14em;
+            color: var(--text);
+        }
+
+        .service-action {
+            position: absolute;
+            z-index: 2;
+            right: 20px;
+            bottom: 20px;
+            display: grid;
+            place-items: center;
+            width: 45px;
+            height: 45px;
+            border: 1px solid rgba(255,255,255,.4);
+            color: var(--text);
+            background: rgba(7,8,11,.15);
+            transition: background .35s, border-color .35s, color .35s;
+        }
+
+        .service-card:hover .service-action,
+        .service-card.chosen .service-action {
+            background: var(--bronze);
+            border-color: var(--bronze);
+            color: var(--bg);
+        }
+
+        .service-card.chosen .service-action svg {
+            display: none;
+        }
+
+        .service-card.chosen .service-action::after {
+            content: "✓";
+            font-size: 18px;
+        }
+
+        .service-info {
+            display: flex;
+            flex-direction: column;
+            flex: 1;
+            padding: 23px 0 28px;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .service-title {
+            font-family: var(--heading);
+            font-size: clamp(23px, 2vw, 32px);
+            font-weight: 400;
+            line-height: 1.22;
+            letter-spacing: -.035em;
+            transition: color .3s;
+        }
+
+        .service-card:hover .service-title {
+            color: var(--bronze-light);
+        }
+
+        .service-description {
+            color: var(--muted);
+            font-size: 13px;
+            line-height: 1.7;
+            margin-top: 12px;
+        }
+
+        .service-rate {
+            color: var(--quartz);
+            font-size: 12px;
+            margin-top: auto;
+            padding-top: 12px;
+        }
+
+        /* =========================================================
+           07. LOUNGE
+        ========================================================= */
+
+        .lounge {
+            position: relative;
+            isolation: isolate;
+            min-height: clamp(620px, 52vw, 870px);
+            display: flex;
+            align-items: center;
+            overflow: hidden;
+            background: #100e0b;
+        }
+
+        .lounge-photo {
+            position: absolute;
+            z-index: -3;
+            inset: 0;
+            background:
+                linear-gradient(120deg, #090a0c, #30251b 65%, #171411);
+        }
+
+        .lounge-photo img {
+            object-position: 65% 53%;
+            filter: brightness(.72) saturate(.68);
+        }
+
+        .lounge::after {
+            content: "";
+            position: absolute;
+            z-index: -1;
+            inset: 0;
+            background:
+                linear-gradient(90deg,
+                    rgba(7,8,11,.96) 0%,
+                    rgba(7,8,11,.79) 35%,
+                    rgba(7,8,11,.19) 80%),
+                linear-gradient(0deg, rgba(7,8,11,.4), transparent 55%);
+        }
+
+        .lounge-content {
+            max-width: 650px;
+            padding-block: 95px;
+        }
+
+        .lounge h2 {
+            font-size: clamp(52px, 5.7vw, 96px);
+            line-height: 1.05;
+        }
+
+        .lounge h2 span {
+            display: block;
+            color: var(--bronze-light);
+        }
+
+        .lounge-copy {
+            max-width: 495px;
+            margin-top: 32px;
+            color: #c6c7ca;
+            font-size: clamp(15px, 1.2vw, 18px);
+        }
+
+        .lounge-copy p + p {
+            margin-top: 15px;
+        }
+
+        .lounge-facts {
+            display: flex;
+            gap: 35px;
+            margin-top: 48px;
+        }
+
+        .lounge-fact {
+            display: flex;
+            flex-direction: column;
+            gap: 9px;
+            color: var(--muted);
+            font-size: 12px;
+            line-height: 1.6;
+        }
+
+        .lounge-fact + .lounge-fact {
+            border-left: 1px solid rgba(255,255,255,.2);
+            padding-left: 35px;
+        }
+
+        .lounge-fact strong {
+            color: var(--text);
+            font-family: var(--heading);
+            font-size: 37px;
+            font-weight: 400;
+            letter-spacing: -.04em;
+            line-height: 1;
+        }
+
+        /* =========================================================
+           08. FIRST VISIT
+        ========================================================= */
+
+        .offer {
+            background: var(--surface);
+            border-block: 1px solid var(--border);
+        }
+
+        .offer-inner {
+            display: grid;
+            grid-template-columns: auto 1fr auto;
+            align-items: center;
+            gap: clamp(35px, 5vw, 95px);
+            padding-block: clamp(55px, 6vw, 100px);
+        }
+
+        .offer-value {
+            font-family: var(--heading);
+            color: var(--bronze);
+            font-size: clamp(75px, 8vw, 142px);
+            letter-spacing: -.075em;
+            line-height: 1;
+            white-space: nowrap;
+        }
+
+        .offer-copy h2 {
+            font-size: clamp(30px, 3vw, 49px);
+            margin-bottom: 15px;
+        }
+
+        .offer-copy p {
+            max-width: 470px;
+            color: var(--muted);
+            font-size: 14px;
+        }
+
+        /* =========================================================
+           09. GALLERY
+        ========================================================= */
+
+        .gallery .section-head {
+            align-items: end;
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(12, minmax(0, 1fr));
+            grid-auto-rows: clamp(150px, 16vw, 285px);
+            gap: 12px;
+        }
+
+        .gallery-item {
+            display: block;
+            min-width: 0;
+            cursor: zoom-in;
+            text-align: left;
+        }
+
+        .gallery-item:nth-child(1) {
+            grid-column: span 7;
+            grid-row: span 2;
+        }
+
+        .gallery-item:nth-child(2),
+        .gallery-item:nth-child(3) {
+            grid-column: span 5;
+        }
+
+        .gallery-item:nth-child(4) {
+            grid-column: span 5;
+        }
+
+        .gallery-item:nth-child(5) {
+            grid-column: span 7;
+        }
+
+        .gallery-item img {
+            filter: brightness(.76) saturate(.65);
+        }
+
+        .gallery-item:hover img {
+            filter: brightness(.95) saturate(.85);
+        }
+
+        .gallery-zoom {
+            position: absolute;
+            display: grid;
+            place-items: center;
+            right: 18px;
+            bottom: 18px;
+            width: 40px;
+            height: 40px;
+            border: 1px solid rgba(255,255,255,.45);
+            background: rgba(7,8,11,.25);
+            opacity: 0;
+            transform: translateY(8px);
+            transition: opacity .35s, transform .35s;
+        }
+
+        .gallery-item:hover .gallery-zoom,
+        .gallery-item:focus-visible .gallery-zoom {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .gallery-caption {
+            margin-top: 18px;
+            font-size: 12px;
+            color: var(--muted);
+        }
+
+        .lightbox {
+            position: fixed;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            max-width: none;
+            max-height: none;
+            padding: 35px;
+            border: 0;
+            margin: 0;
+            color: var(--text);
+            background: rgba(5,6,8,.97);
+        }
+
+        .lightbox[open] {
+            display: grid;
+            grid-template-columns: 65px minmax(0, 1fr) 65px;
+            grid-template-rows: 55px minmax(0, 1fr) 55px;
+            align-items: center;
+            justify-items: center;
+            gap: 12px;
+        }
+
+        .lightbox::backdrop {
+            background: #07080b;
+        }
+
+        .lightbox-close {
+            grid-column: 3;
+            grid-row: 1;
+        }
+
+        .lightbox-count {
+            grid-column: 1;
+            grid-row: 1;
+            color: var(--muted);
+            font-size: 13px;
+            white-space: nowrap;
+        }
+
+        .lightbox-prev {
+            grid-column: 1;
+            grid-row: 2;
+        }
+
+        .lightbox-next {
+            grid-column: 3;
+            grid-row: 2;
+        }
+
+        .lightbox-image {
+            grid-column: 2;
+            grid-row: 2;
+            object-fit: contain;
+            width: 100%;
+            height: 100%;
+            min-height: 0;
+        }
+
+        .lightbox-caption {
+            grid-column: 1 / -1;
+            grid-row: 3;
+            font-size: 13px;
+            color: var(--muted);
+            text-align: center;
+        }
+
+        /* =========================================================
+           10. FAQ
+        ========================================================= */
+
+        .faq {
+            background: var(--surface);
+            border-block: 1px solid var(--border);
+        }
+
+        .faq-layout {
+            display: grid;
+            grid-template-columns: .85fr 1.15fr;
+            gap: clamp(55px, 7vw, 130px);
+            align-items: start;
+        }
+
+        .faq-intro p {
+            max-width: 320px;
+            margin-top: 25px;
+            color: var(--muted);
+        }
+
+        .faq-intro .text-link {
+            margin-top: 15px;
+            color: var(--bronze-light);
+        }
+
+        .faq-item {
+            border-bottom: 1px solid var(--border);
+        }
+
+        .faq-item:first-child {
+            border-top: 1px solid var(--border);
+        }
+
+        .faq-item summary {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 35px;
+            padding-block: 26px;
+            cursor: pointer;
+            list-style: none;
+            font-size: clamp(16px, 1.3vw, 20px);
+            font-weight: 500;
+            line-height: 1.6;
+            transition: color .3s;
+        }
+
+        .faq-item summary::-webkit-details-marker {
+            display: none;
+        }
+
+        .faq-item summary:hover,
+        .faq-item[open] summary {
+            color: var(--bronze-light);
+        }
+
+        .faq-plus {
+            position: relative;
+            flex-shrink: 0;
+            width: 20px;
+            height: 20px;
+        }
+
+        .faq-plus::before,
+        .faq-plus::after {
+            content: "";
+            width: 18px;
+            height: 1px;
+            background: currentColor;
+            position: absolute;
+            top: 50%;
+            left: 1px;
+            transition: transform .35s var(--ease);
+        }
+
+        .faq-plus::after {
+            transform: rotate(90deg);
+        }
+
+        .faq-item[open] .faq-plus::after {
+            transform: rotate(0);
+        }
+
+        .faq-answer {
+            padding: 0 38px 28px 0;
+            color: var(--muted);
+            font-size: 14px;
+            line-height: 1.8;
+        }
+
+        .faq-answer a {
+            color: var(--bronze-light);
+        }
+
+        .faq-item[open] .faq-answer {
+            animation: faqAppear .45s var(--ease);
+        }
+
+        @keyframes faqAppear {
+            from { opacity: 0; transform: translateY(-5px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* =========================================================
+           11. CONTACTS
+        ========================================================= */
+
+        .contacts-layout {
+            display: grid;
+            grid-template-columns: .85fr 1.15fr;
+            align-items: stretch;
+            gap: clamp(45px, 6vw, 110px);
+        }
+
+        .contact-address {
+            margin-bottom: 35px;
+        }
+
+        .contact-address h3 {
+            font-size: clamp(27px, 2.8vw, 45px);
+            margin-bottom: 18px;
+            line-height: 1.3;
+        }
+
+        .metro-line {
+            display: flex;
+            align-items: baseline;
+            gap: 10px;
+            margin-top: 7px;
+            color: var(--quartz);
+            font-size: 14px;
+        }
+
+        .metro-symbol {
+            font-weight: 700;
+            font-size: 12px;
+            color: var(--bronze);
+        }
+
+        .metro-line small {
+            color: var(--muted);
+            font-size: 12px;
+            white-space: nowrap;
+        }
+
+        .contact-block {
+            border-top: 1px solid var(--border);
+            padding-block: 23px;
+        }
+
+        .contact-label {
+            display: block;
+            margin-bottom: 12px;
+            color: var(--muted);
+            font-size: 10px;
+            font-weight: 600;
+            letter-spacing: .17em;
+            text-transform: uppercase;
+        }
+
+        .work-hours {
+            display: flex;
+            gap: 15px 30px;
+            flex-wrap: wrap;
+            color: var(--text);
+            font-size: 15px;
+        }
+
+        .contact-phone {
+            display: inline-block;
+            font-family: var(--heading);
+            font-size: clamp(27px, 2.5vw, 42px);
+            line-height: 1.4;
+            letter-spacing: -.035em;
+            white-space: nowrap;
+            transition: color .3s;
+        }
+
+        .contact-phone:hover {
+            color: var(--bronze-light);
+        }
+
+        .contact-messengers {
+            display: flex;
+            gap: 30px;
+            margin-top: 8px;
+        }
+
+        .contact-messengers .text-link {
+            color: var(--quartz);
+            min-height: 40px;
+        }
+
+        .contact-messengers .text-link:hover {
+            color: var(--bronze);
+        }
+
+        .stops {
+            border-top: 1px solid var(--border);
+            border-bottom: 1px solid var(--border);
+            margin-bottom: 30px;
+        }
+
+        .stops summary {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 20px;
+            min-height: 60px;
+            font-size: 14px;
+            cursor: pointer;
+            list-style: none;
+        }
+
+        .stops summary::-webkit-details-marker {
+            display: none;
+        }
+
+        .stops summary svg {
+            width: 16px;
+            transition: transform .35s;
+        }
+
+        .stops[open] summary svg {
+            transform: rotate(180deg);
+        }
+
+        .stops ul {
+            padding-bottom: 20px;
+        }
+
+        .stops li {
+            display: flex;
+            justify-content: space-between;
+            gap: 15px;
+            color: var(--muted);
+            font-size: 13px;
+            padding-block: 5px;
+        }
+
+        .stops li span:last-child {
+            color: var(--quartz);
+            flex-shrink: 0;
+        }
+
+        .contact-actions {
+            display: flex;
+            align-items: center;
+            gap: 15px 25px;
+            flex-wrap: wrap;
+        }
+
+        .map-panel {
+            position: relative;
+            min-height: 600px;
+            background: var(--surface-elevated);
+            border: 1px solid var(--border);
+            overflow: hidden;
+            isolation: isolate;
+        }
+
+        .map-panel iframe {
+            width: 100%;
+            height: 100%;
+            border: 0;
+            position: absolute;
+            inset: 0;
+            z-index: 1;
+        }
+
+        .map-fallback {
+            position: absolute;
+            inset: 0;
+            display: grid;
+            place-items: center;
+            text-align: center;
+            padding: 25px;
+            background:
+                linear-gradient(28deg, transparent 45%, #272c35 45.2%, #272c35 45.5%, transparent 45.7%),
+                linear-gradient(-42deg, transparent 53%, #242a33 53.2%, #242a33 53.6%, transparent 53.8%),
+                repeating-linear-gradient(65deg, transparent 0 77px, rgba(255,255,255,.035) 78px 79px),
+                repeating-linear-gradient(-25deg, transparent 0 104px, rgba(255,255,255,.035) 105px 106px),
+                #10141b;
+        }
+
+        .map-pin {
+            display: inline-flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 15px;
+            padding: 20px;
+            background: rgba(7,8,11,.9);
+        }
+
+        .map-pin svg {
+            width: 37px;
+            height: 37px;
+            color: var(--bronze);
+        }
+
+        .map-pin strong {
+            font-size: 15px;
+            font-weight: 500;
+        }
+
+        .map-pin small {
+            color: var(--muted);
+        }
+
+        /* =========================================================
+           12. FOOTER
+        ========================================================= */
+
+        .footer {
+            background: var(--surface);
+            border-top: 1px solid var(--border);
+        }
+
+        .footer-inner {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 35px;
+            min-height: 145px;
+            padding-block: 30px;
+        }
+
+        .footer-copy {
+            font-size: 12px;
+            color: var(--muted);
+            text-align: center;
+        }
+
+        .footer-copy a:hover {
+            color: var(--bronze-light);
+        }
+
+        .back-top {
+            display: inline-flex;
+            align-items: center;
+            gap: 15px;
+            min-height: 48px;
+            font-size: 13px;
+            transition: color .3s;
+        }
+
+        .back-top:hover {
+            color: var(--bronze-light);
+        }
+
+        .back-top svg {
+            width: 17px;
+            height: 17px;
+            transition: transform .35s;
+        }
+
+        .back-top:hover svg {
+            transform: translateY(-4px);
+        }
+
+        /* =========================================================
+           13. DESKTOP / LAPTOP
+        ========================================================= */
+
+        @media (min-width: 768px) and (max-height: 850px) {
+            :root {
+                --header-height: 76px;
+            }
+
+            .hero-body {
+                padding-top: 105px;
+                padding-bottom: 38px;
+            }
+
+            .hero h1 {
+                font-size: clamp(58px, 5.6vw, 85px);
+            }
+
+            .hero-rating {
+                margin-bottom: 23px;
+            }
+
+            .hero-description {
+                margin-top: 23px;
+            }
+
+            .hero-actions {
+                margin-top: 29px;
+            }
+
+            .hero-meta {
+                min-height: 82px;
+            }
+
+            .slider-controls {
+                bottom: 35px;
+            }
+
+            .estimate {
+                top: 95px;
+            }
+        }
+
+        @media (max-width: 1199px) {
+            :root {
+                --gutter: 5vw;
+            }
+
+            .calculator-layout {
+                grid-template-columns: minmax(0, 1fr) 325px;
+                gap: 35px;
+            }
+
+            .price-grid {
+                grid-template-columns: 1.12fr 1fr 1fr;
+                gap: 12px;
+            }
+
+            .price-btn {
+                font-size: 14px;
+                gap: 8px;
+            }
+
+            .service-name {
+                font-size: 14px;
+            }
+
+            .metric {
+                padding-inline: 22px;
+            }
+
+            .hero-meta-item {
+                font-size: 12px;
+                gap: 9px;
+            }
+
+            .hero-meta {
+                gap: 15px;
+            }
+        }
+
+        @media (max-width: 1023px) {
+            .header-inner {
+                gap: 20px;
+            }
+
+            .main-nav {
+                gap: 17px;
+            }
+
+            .main-nav a {
+                font-size: 12px;
+            }
+
+            .header-actions {
+                gap: 8px;
+            }
+
+            .header-book {
+                min-width: 90px;
+                padding-inline: 15px;
+            }
+
+            .logo-name {
+                font-size: 26px;
+            }
+
+            .logo-caption {
+                font-size: 7px;
+            }
+
+            .hero h1 {
+                font-size: clamp(55px, 7.2vw, 75px);
+            }
+
+            .hero-description {
+                max-width: 450px;
+            }
+
+            .hero-meta {
+                grid-template-columns: 1fr 1.4fr 1fr;
+            }
+
+            .hero-meta-item {
+                font-size: 11px;
+            }
+
+            .hero-meta-item:nth-child(2) {
+                text-align: center;
+            }
+
+            .hero-meta-item:last-child {
+                text-align: right;
+            }
+
+            .slider-controls {
+                bottom: 25px;
+                gap: 12px;
+            }
+
+            .slide-rule {
+                width: 38px;
+            }
+
+            .metrics {
+                grid-template-columns: repeat(5, 1fr);
+            }
+
+            .metric {
+                padding-inline: 15px;
+            }
+
+            .metric-value {
+                font-size: clamp(35px, 5vw, 48px);
+            }
+
+            .metric-label {
+                font-size: 12px;
+            }
+
+            .metric-caption {
+                font-size: 11px;
+            }
+
+            .trust-details {
+                align-items: flex-start;
+            }
+
+            .calculator-layout {
+                grid-template-columns: 1fr;
+                gap: 50px;
+            }
+
+            .estimate {
+                position: static;
+                padding: 35px;
+            }
+
+            .estimate-top h3 {
+                font-size: 34px;
+            }
+
+            .price-grid {
+                grid-template-columns: 1.2fr 1fr 1fr;
+            }
+
+            .price-btn {
+                font-size: 16px;
+            }
+
+            .send-actions {
+                max-width: 450px;
+            }
+
+            .services-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+
+            .offer-inner {
+                grid-template-columns: auto 1fr;
+            }
+
+            .offer-inner > .btn {
+                grid-column: 2;
+                justify-self: start;
+            }
+
+            .faq-layout {
+                grid-template-columns: .75fr 1.25fr;
+                gap: 45px;
+            }
+
+            .contacts-layout {
+                grid-template-columns: 1fr 1fr;
+                gap: 35px;
+            }
+
+            .contact-phone {
+                font-size: 28px;
+            }
+
+            .map-panel {
+                min-height: 520px;
+            }
+        }
+
+        @media (min-width: 768px) and (max-width: 880px) {
+            .header-map {
+                display: none;
+            }
+
+            .main-nav {
+                gap: 13px;
+            }
+
+            .header-inner {
+                gap: 12px;
+            }
+
+            .main-nav a {
+                font-size: 11px;
+            }
+
+            .hero-actions {
+                gap: 22px;
+            }
+        }
+
+        /* =========================================================
+           14. MOBILE
+        ========================================================= */
+
+        @media (max-width: 767px) {
+            :root {
+                --gutter: 22px;
+                --section-space: 82px;
+                --header-height: 74px;
+            }
+
+            html {
+                scroll-padding-top: 22px;
+            }
+
+            body {
+                font-size: 14px;
+            }
+
+            h2 {
+                font-size: clamp(37px, 9.7vw, 55px);
+                line-height: 1.13;
+            }
+
+            h3 {
+                font-size: 27px;
+            }
+
+            .section-head {
+                display: block;
+                margin-bottom: 37px;
+            }
+
+            .section-head p {
+                margin-top: 20px;
+                font-size: 14px;
+            }
+
+            .eyebrow {
+                font-size: 9px;
+                letter-spacing: .17em;
+                margin-bottom: 19px;
+            }
+
+            .btn {
+                min-height: 52px;
+                font-size: 13px;
+                padding: 15px 20px;
+            }
+
+            .text-link,
+            .icon-btn {
+                min-height: 48px;
+            }
+
+            /* Шапка на телефонах намеренно не закрепляется. */
+
+            .header,
+            .header.scrolled {
+                position: static;
+                background: var(--bg);
+                backdrop-filter: none;
+                -webkit-backdrop-filter: none;
+            }
+
+            .header-inner {
+                min-height: 74px;
+                gap: 12px;
+            }
+
+            .logo-name {
+                font-size: 25px;
+            }
+
+            .logo-caption {
+                font-size: 7px;
+                letter-spacing: .28em;
+                margin-top: 7px;
+            }
+
+            .main-nav,
+            .header-map {
+                display: none;
+            }
+
+            .header-actions {
+                gap: 6px;
+                margin-left: auto;
+            }
+
+            .header-book {
+                min-height: 48px;
+                min-width: 84px;
+                padding: 10px 15px;
+                border-color: rgba(255,255,255,.2);
+                font-size: 12px;
+            }
+
+            .burger {
+                display: flex;
+                position: relative;
+                justify-content: center;
+                align-items: center;
+                width: 48px;
+                min-height: 48px;
+                margin-right: -10px;
+            }
+
+            .burger span {
+                position: absolute;
+                width: 23px;
+                height: 1px;
+                background: var(--text);
+                transition: transform .35s var(--ease);
+            }
+
+            .burger span:first-child {
+                transform: translateY(-4px);
+            }
+
+            .burger span:last-child {
+                transform: translateY(4px);
+            }
+
+            .burger[aria-expanded="true"] span:first-child {
+                transform: rotate(45deg);
+            }
+
+            .burger[aria-expanded="true"] span:last-child {
+                transform: rotate(-45deg);
+            }
+
+            .mobile-nav:not([hidden]) {
+                display: flex;
+                flex-direction: column;
+                padding-bottom: 25px;
+                animation: faqAppear .35s var(--ease);
+            }
+
+            .mobile-nav a {
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+                min-height: 58px;
+                border-top: 1px solid var(--border);
+                color: var(--text);
+                font-size: 16px;
+            }
+
+            .mobile-nav a:last-child {
+                color: var(--bronze-light);
+            }
+
+            .mobile-nav svg {
+                width: 16px;
+                height: 16px;
+            }
+
+            /* Hero */
+
+            .hero {
+                height: 100svh;
+                min-height: 760px;
+            }
+
+            .hero-body {
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                align-items: stretch;
+                padding-top: 55px;
+                padding-bottom: 24px;
+            }
+
+            .hero-visual img {
+                object-position: 65% center;
+            }
+
+            .hero-shade {
+                background:
+                    linear-gradient(90deg,
+                        rgba(7,8,11,.72),
+                        rgba(7,8,11,.21)),
+                    linear-gradient(0deg,
+                        rgba(7,8,11,.98) 0%,
+                        rgba(7,8,11,.54) 42%,
+                        rgba(7,8,11,.26) 78%,
+                        rgba(7,8,11,.16) 100%);
+            }
+
+            .hero-content {
+                width: 100%;
+                margin-block: auto;
+            }
+
+            .hero-rating {
+                gap: 6px;
+                margin-bottom: 24px;
+                font-size: 10px;
+                letter-spacing: .01em;
+                line-height: 1.6;
+            }
+
+            .hero-rating .star {
+                font-size: 14px;
+            }
+
+            .hero h1 {
+                font-size: clamp(39px, 10.7vw, 66px);
+                line-height: 1.1;
+                letter-spacing: -.045em;
+                text-wrap: initial;
+            }
+
+            .hero h1 span {
+                display: inline;
+            }
+
+            .hero h1 span:first-child::after {
+                content: " ";
+            }
+
+            .hero-description {
+                margin-top: 23px;
+                max-width: 420px;
+                font-size: 14px;
+                line-height: 1.75;
+            }
+
+            .hero-actions {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 8px;
+                margin-top: 30px;
+            }
+
+            .hero-actions .btn {
+                width: 100%;
+                max-width: 340px;
+                justify-content: space-between;
+                padding-inline: 24px;
+            }
+
+            .hero-actions .text-link {
+                min-height: 48px;
+                font-size: 12px;
+            }
+
+            .slider-controls {
+                position: static;
+                justify-content: space-between;
+                margin-top: 22px;
+                gap: 15px;
+            }
+
+            .slide-count {
+                font-size: 11px;
+            }
+
+            .slide-rule {
+                width: 55px;
+            }
+
+            .slide-buttons {
+                margin-left: auto;
+            }
+
+            .slide-buttons .icon-btn {
+                width: 48px;
+                height: 48px;
+            }
+
+            .slider-pause {
+                width: 36px;
+            }
+
+            .hero-meta {
+                grid-template-columns: 1fr;
+                min-height: 151px;
+                align-content: center;
+                padding-block: 20px 27px;
+                gap: 13px;
+            }
+
+            .hero-meta-item,
+            .hero-meta-item:nth-child(2),
+            .hero-meta-item:last-child {
+                justify-self: start;
+                text-align: left;
+                gap: 11px;
+                font-size: 11px;
+                line-height: 1.6;
+            }
+
+            .hero-meta-item svg {
+                width: 16px;
+                height: 16px;
+            }
+
+            /* Metrics */
+
+            .metrics {
+                grid-template-columns: 1fr 1fr;
+                padding-block: 25px;
+            }
+
+            .metric {
+                padding: 24px 15px 24px 0;
+                border-left: none;
+                border-bottom: 1px solid var(--border);
+            }
+
+            .metric:nth-child(even) {
+                border-left: 1px solid var(--border);
+                padding-left: 22px;
+                padding-right: 0;
+            }
+
+            .metric:last-child {
+                grid-column: 1 / -1;
+                display: grid;
+                grid-template-columns: 1fr 1fr;
+                align-items: center;
+                border-bottom: none;
+                padding-right: 0;
+            }
+
+            .metric:last-child .metric-value {
+                grid-row: 1 / 3;
+                margin-bottom: 0;
+            }
+
+            .metric:last-child .metric-label,
+            .metric:last-child .metric-caption {
+                padding-left: 22px;
+            }
+
+            .metric-value {
+                font-size: clamp(41px, 11vw, 58px);
+                margin-bottom: 12px;
+            }
+
+            .metric-label {
+                font-size: 12px;
+            }
+
+            .metric-caption {
+                font-size: 11px;
+            }
+
+            .trust-details {
+                flex-direction: column;
+                padding-block: 22px;
+                gap: 12px;
+            }
+
+            .trust-details > div {
+                display: grid;
+                gap: 8px;
+            }
+
+            .trust-details .text-link {
+                min-height: 48px;
+            }
+
+            /* Calculator */
+
+            .category-tabs {
+                gap: 10px;
+            }
+
+            .category-tab {
+                flex: 1;
+                padding-bottom: 17px;
+                min-height: 75px;
+                align-self: stretch;
+            }
+
+            .category-tab strong {
+                font-size: 13px;
+                line-height: 1.5;
+                margin-bottom: 6px;
+            }
+
+            .category-tab span {
+                font-size: 10px;
+                line-height: 1.5;
+            }
+
+            .category-description {
+                margin-block: 19px 28px;
+                min-height: 45px;
+                font-size: 12px;
+            }
+
+            .price-heading {
+                display: none;
+            }
+
+            .price-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+                column-gap: 19px;
+                row-gap: 12px;
+            }
+
+            .price-row {
+                min-height: 0;
+                padding-block: 23px;
+            }
+
+            .price-row:first-child {
+                border-top: 1px solid var(--border);
+            }
+
+            .price-row .service-name {
+                grid-column: 1 / -1;
+                font-size: 16px;
+            }
+
+            .price-row .service-name small {
+                display: inline;
+                margin-left: 4px;
+            }
+
+            .price-cell {
+                min-width: 0;
+            }
+
+            .mobile-coating {
+                display: block;
+                color: var(--muted);
+                font-size: 10px;
+                line-height: 1.5;
+                min-height: 18px;
+            }
+
+            .price-btn {
+                min-height: 48px;
+                justify-content: space-between;
+                font-size: 16px;
+                gap: 5px;
+            }
+
+            .price-btn .selection-mark {
+                width: 24px;
+                height: 24px;
+                font-size: 19px;
+            }
+
+            .price-btn.unknown {
+                font-size: 12px;
+            }
+
+            .price-note {
+                font-size: 11px;
+            }
+
+            .extras {
+                margin-top: 42px;
+            }
+
+            .extra-row {
+                min-height: 66px;
+                gap: 15px;
+            }
+
+            .extra-row .service-name {
+                font-size: 13px;
+                line-height: 1.65;
+            }
+
+            .extra-row .price-btn {
+                gap: 7px;
+                font-size: 13px;
+            }
+
+            .extra-row .price-btn.unknown {
+                font-size: 11px;
+            }
+
+            .calculator-layout {
+                gap: 43px;
+            }
+
+            .estimate {
+                position: static;
+                padding: 26px 20px;
+                scroll-margin-top: 22px;
+            }
+
+            .estimate-top {
+                margin-bottom: 25px;
+            }
+
+            .estimate-top h3 {
+                font-size: 29px;
+            }
+
+            .clear-estimate {
+                min-height: 48px;
+            }
+
+            .estimate-entry {
+                grid-template-columns: 1fr auto 30px;
+                gap: 7px;
+            }
+
+            .remove-entry {
+                min-height: 48px;
+            }
+
+            .visit-toggle {
+                min-height: 48px;
+                margin-block: 15px;
+            }
+
+            .total-value {
+                font-size: 39px;
+            }
+
+            .model-field input {
+                font-size: 16px;
+            }
+
+            .send-actions .btn {
+                min-height: 50px;
+                padding-inline: 7px;
+                gap: 5px;
+            }
+
+            /* Services */
+
+            .services-grid {
+                grid-template-columns: 1fr;
+                gap: 30px;
+            }
+
+            .service-image {
+                aspect-ratio: 1.3;
+            }
+
+            .service-info {
+                padding: 20px 0 23px;
+            }
+
+            .service-title {
+                font-size: 26px;
+            }
+
+            .service-action {
+                width: 48px;
+                height: 48px;
+            }
+
+            .service-number {
+                top: 18px;
+                left: 18px;
+            }
+
+            /* Lounge */
+
+            .lounge {
+                min-height: 680px;
+                align-items: end;
+            }
+
+            .lounge-photo img {
+                object-position: 62% center;
+            }
+
+            .lounge::after {
+                background:
+                    linear-gradient(0deg,
+                        rgba(7,8,11,.97) 0%,
+                        rgba(7,8,11,.72) 51%,
+                        rgba(7,8,11,.15) 100%);
+            }
+
+            .lounge-content {
+                padding: 110px 0 70px;
+            }
+
+            .lounge h2 {
+                font-size: clamp(43px, 11vw, 66px);
+            }
+
+            .lounge-copy {
+                font-size: 14px;
+                margin-top: 26px;
+            }
+
+            .lounge-facts {
+                margin-top: 40px;
+                gap: 22px;
+            }
+
+            .lounge-fact {
+                flex: 1;
+                font-size: 11px;
+            }
+
+            .lounge-fact + .lounge-fact {
+                padding-left: 22px;
+            }
+
+            .lounge-fact strong {
+                font-size: 34px;
+            }
+
+            /* Offer */
+
+            .offer-inner {
+                grid-template-columns: 1fr;
+                gap: 23px;
+                padding-block: 65px;
+            }
+
+            .offer-value {
+                font-size: 90px;
+            }
+
+            .offer-copy h2 {
+                font-size: 33px;
+            }
+
+            .offer-copy p {
+                font-size: 14px;
+            }
+
+            .offer-inner > .btn {
+                grid-column: auto;
+                margin-top: 8px;
+            }
+
+            /* Gallery */
+
+            .gallery .section-head .text-link {
+                margin-top: 17px;
+            }
+
+            .gallery-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+                grid-auto-rows: clamp(130px, 37vw, 220px);
+                gap: 7px;
+            }
+
+            .gallery-item:nth-child(1) {
+                grid-column: 1 / -1;
+                grid-row: span 2;
+            }
+
+            .gallery-item:nth-child(n+2) {
+                grid-column: span 1;
+            }
+
+            .gallery-zoom {
+                opacity: 1;
+                transform: none;
+                width: 31px;
+                height: 31px;
+                bottom: 10px;
+                right: 10px;
+            }
+
+            .gallery-zoom svg {
+                width: 15px;
+                height: 15px;
+            }
+
+            .gallery-caption {
+                font-size: 11px;
+            }
+
+            .lightbox {
+                padding: 12px;
+            }
+
+            .lightbox[open] {
+                grid-template-columns: 50px 1fr 50px;
+                grid-template-rows: 55px minmax(0, 1fr) 60px 55px;
+                gap: 5px;
+            }
+
+            .lightbox-image {
+                grid-column: 1 / -1;
+            }
+
+            .lightbox-prev {
+                grid-column: 1;
+                grid-row: 3;
+            }
+
+            .lightbox-next {
+                grid-column: 3;
+                grid-row: 3;
+            }
+
+            .lightbox-caption {
+                grid-row: 4;
+            }
+
+            /* FAQ */
+
+            .faq-layout {
+                grid-template-columns: 1fr;
+                gap: 35px;
+            }
+
+            .faq-intro p {
+                margin-top: 20px;
+            }
+
+            .faq-item summary {
+                gap: 20px;
+                padding-block: 23px;
+                font-size: 15px;
+            }
+
+            .faq-answer {
+                padding-right: 12px;
+                font-size: 14px;
+            }
+
+            /* Contacts */
+
+            .contacts-layout {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+
+            .contact-address {
+                margin-bottom: 28px;
+            }
+
+            .contact-address h3 {
+                font-size: 29px;
+            }
+
+            .metro-line {
+                font-size: 13px;
+                gap: 8px;
+            }
+
+            .contact-phone {
+                font-size: clamp(26px, 7.2vw, 34px);
+            }
+
+            .contact-messengers .text-link {
+                min-height: 48px;
+            }
+
+            .work-hours {
+                font-size: 14px;
+                gap: 9px 23px;
+            }
+
+            .contact-actions {
+                gap: 8px;
+                flex-direction: column;
+                align-items: start;
+            }
+
+            .contact-actions .btn {
+                width: 100%;
+                justify-content: space-between;
+            }
+
+            .map-panel {
+                min-height: 390px;
+            }
+
+            .footer-inner {
+                display: grid;
+                grid-template-columns: 1fr auto;
+                min-height: 0;
+                gap: 28px;
+                padding-block: 37px;
+            }
+
+            .footer-copy {
+                grid-column: 1 / -1;
+                grid-row: 2;
+                text-align: left;
+                line-height: 1.8;
+            }
+
+            .back-top {
+                gap: 9px;
+                font-size: 12px;
+            }
+        }
+
+        @media (max-width: 365px) {
+            :root {
+                --gutter: 17px;
+            }
+
+            .hero h1 {
+                font-size: 37px;
+            }
+
+            .hero-rating {
+                font-size: 9px;
+                gap: 5px;
+            }
+
+            .hero-description {
+                font-size: 13px;
+            }
+
+            .hero-meta-item,
+            .hero-meta-item:nth-child(2),
+            .hero-meta-item:last-child {
+                font-size: 10px;
+            }
+
+            .category-tab strong {
+                font-size: 12px;
+            }
+
+            .category-tab span {
+                font-size: 10px;
+            }
+
+            .price-grid {
+                column-gap: 15px;
+            }
+
+            .mobile-coating {
+                font-size: 9px;
+            }
+
+            .estimate {
+                padding-inline: 16px;
+            }
+
+            .send-actions {
+                grid-template-columns: 1fr;
+            }
+
+            .extra-row .price-btn {
+                font-size: 12px;
+            }
+        }
+
+        /* =========================================================
+           15. REDUCED MOTION
+        ========================================================= */
+
+        @media (prefers-reduced-motion: reduce) {
+            *,
+            *::before,
+            *::after {
+                animation-duration: .01ms !important;
+                animation-iteration-count: 1 !important;
+                transition-duration: .01ms !important;
+                scroll-behavior: auto !important;
+            }
+
+            html {
+                scroll-behavior: auto;
+            }
+
+            .js .reveal {
+                opacity: 1;
+                transform: none;
+            }
+
+            .hero-slide img,
+            .hero-slide.active img,
+            .photo:hover img {
+                transform: none;
+            }
+        }
+    </style>
+</head>
+
+<body id="top">
+
+    <a class="skip-link" href="#main">Перейти к содержанию</a>
+
+    <!-- Встроенная библиотека SVG. Внешние иконки не требуются. -->
+    <svg xmlns="http://www.w3.org/2000/svg"
+         aria-hidden="true"
+         style="position:absolute;width:0;height:0;overflow:hidden">
+        <symbol id="i-arrow" viewBox="0 0 24 24">
+            <path d="M4 12h16M14 6l6 6-6 6"/>
+        </symbol>
+        <symbol id="i-left" viewBox="0 0 24 24">
+            <path d="M20 12H4m6-6-6 6 6 6"/>
+        </symbol>
+        <symbol id="i-up-right" viewBox="0 0 24 24">
+            <path d="M5 19 19 5M6 5h13v13"/>
+        </symbol>
+        <symbol id="i-down" viewBox="0 0 24 24">
+            <path d="M12 4v16m-6-6 6 6 6-6"/>
+        </symbol>
+        <symbol id="i-up" viewBox="0 0 24 24">
+            <path d="M12 20V4m-6 6 6-6 6 6"/>
+        </symbol>
+        <symbol id="i-pin" viewBox="0 0 24 24">
+            <path d="M20 10c0 5.4-8 12-8 12S4 15.4 4 10a8 8 0 1 1 16 0Z"/>
+            <circle cx="12" cy="10" r="2.7"/>
+        </symbol>
+        <symbol id="i-clock" viewBox="0 0 24 24">
+            <circle cx="12" cy="12" r="9"/>
+            <path d="M12 7v5l3.5 2"/>
+        </symbol>
+        <symbol id="i-diamond" viewBox="0 0 24 24">
+            <path d="m12 2 9 10-9 10L3 12 12 2Z"/>
+            <path d="M3 12h18M12 2l3.5 10L12 22 8.5 12 12 2Z"/>
+        </symbol>
+        <symbol id="i-close" viewBox="0 0 24 24">
+            <path d="m5 5 14 14M19 5 5 19"/>
+        </symbol>
+        <symbol id="i-chevron" viewBox="0 0 24 24">
+            <path d="m5 9 7 7 7-7"/>
+        </symbol>
+        <symbol id="i-expand" viewBox="0 0 24 24">
+            <path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/>
+        </symbol>
+        <symbol id="i-copy" viewBox="0 0 24 24">
+            <rect x="8" y="8" width="12" height="13" rx="1"/>
+            <path d="M16 5V3H4v13h2"/>
+        </symbol>
+        <symbol id="i-pause" viewBox="0 0 24 24">
+            <path d="M8 5v14M16 5v14"/>
+        </symbol>
+        <symbol id="i-play" viewBox="0 0 24 24">
+            <path d="m7 4 13 8-13 8V4Z"/>
+        </symbol>
+        <symbol id="i-send" viewBox="0 0 24 24">
+            <path d="m21 3-6 18-4-8-8-4 18-6ZM11 13 21 3"/>
+        </symbol>
+        <symbol id="i-chat" viewBox="0 0 24 24">
+            <path d="M20 12a8 8 0 0 1-8 8 9 9 0 0 1-4-.9L3 21l1.9-5A8 8 0 1 1 20 12Z"/>
+            <path d="M8 10h8m-8 4h5"/>
+        </symbol>
+    </svg>
+
+    <!-- =========================================================
+         HEADER
+    ========================================================== -->
+
+    <header class="header" id="header">
+        <div class="container header-inner">
+            <a href="#top" class="logo" aria-label="MEGVIT detailing — на главную">
+                <span class="logo-name">MEGVIT</span>
+                <span class="logo-caption">DETAILING · MOSCOW</span>
+            </a>
+
+            <nav class="main-nav" aria-label="Основная навигация">
+                <a href="#price">Прайс</a>
+                <a href="#detailing">Детейлинг</a>
+                <a href="#lounge">Лаунж</a>
+                <a href="#reviews">Отзывы</a>
+                <a href="#contacts">Контакты</a>
+            </nav>
+
+            <div class="header-actions">
+                <a href="#price" class="btn btn-outline header-book">Запись</a>
+
+                <a class="icon-btn header-map"
+                   data-contact="maps"
+                   href="https://yandex.ru/maps/org/megvit/237212378406/"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   aria-label="Открыть MEGVIT в Яндекс Картах">
+                    <svg aria-hidden="true"><use href="#i-pin"/></svg>
+                </a>
+
+                <button class="burger"
+                        id="burger"
+                        type="button"
+                        aria-label="Открыть меню"
+                        aria-controls="mobile-nav"
+                        aria-expanded="false">
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+
+        <nav class="mobile-nav container"
+             id="mobile-nav"
+             aria-label="Мобильная навигация"
+             hidden>
+            <a href="#price">Прайс <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            <a href="#detailing">Детейлинг <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            <a href="#lounge">Лаунж <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            <a href="#reviews">Отзывы <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            <a href="#contacts">Контакты <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            <a data-contact="maps"
+               href="https://yandex.ru/maps/org/megvit/237212378406/"
+               target="_blank"
+               rel="noopener noreferrer">
+                Яндекс Карты
+                <svg aria-hidden="true"><use href="#i-up-right"/></svg>
+            </a>
+        </nav>
+    </header>
+
+    <main id="main">
+
+        <!-- =====================================================
+             HERO
+        ====================================================== -->
+
+        <section class="hero"
+                 id="hero"
+                 aria-label="MEGVIT detailing"
+                 aria-roledescription="Карусель">
+
+            <div class="hero-visual" aria-hidden="true">
+                <div class="hero-slide active">
+                    <img
+                        src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=2400&q=88"
+                        alt=""
+                        fetchpriority="high"
+                        decoding="async">
+                </div>
+                <div class="hero-slide">
+                    <img
+                        src="https://images.pexels.com/photos/6873186/pexels-photo-6873186.jpeg?auto=compress&cs=tinysrgb&w=2200"
+                        alt=""
+                        decoding="async">
+                </div>
+                <div class="hero-slide">
+                    <img
+                        src="https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?auto=format&fit=crop&w=2400&q=87"
+                        alt=""
+                        decoding="async">
+                </div>
+            </div>
+
+            <div class="hero-shade"></div>
+
+            <div class="container hero-body">
+                <div class="hero-content">
+                    <a class="hero-rating"
+                       href="https://yandex.ru/maps/org/megvit/237212378406/reviews/"
+                       data-contact="reviews"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        <span class="star" aria-hidden="true">★</span>
+                        <span>5,0</span>
+                        <span class="dot">·</span>
+                        <span>227 оценок</span>
+                        <span class="dot">·</span>
+                        <span>Хорошее место 2026</span>
+                    </a>
+
+                    <h1>
+                        <span>Глянец, защита</span>
+                        <span>и&nbsp;приватный сервис</span>
+                    </h1>
+
+                    <p class="hero-description">
+                        3-фазный и&nbsp;нано-уход, детейлинг и&nbsp;своя кофейня
+                        на&nbsp;ул.&nbsp;Удальцова у&nbsp;м.&nbsp;Мичуринский проспект.
+                    </p>
+
+                    <div class="hero-actions">
+                        <a class="btn btn-primary" href="#price">
+                            Рассчитать уход
+                            <svg aria-hidden="true"><use href="#i-up-right"/></svg>
+                        </a>
+
+                        <a class="text-link" href="#categories">
+                            Прайс по категориям
+                            <svg aria-hidden="true"><use href="#i-down"/></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="slider-controls" aria-label="Управление слайдами">
+                    <div class="slide-count" aria-live="off">
+                        <span id="slide-current">01</span>
+                        <span class="slide-rule" aria-hidden="true">
+                            <i id="slide-progress"></i>
+                        </span>
+                        <span class="total">03</span>
+                    </div>
+
+                    <div class="slide-buttons">
+                        <button type="button" class="icon-btn" id="slide-prev" aria-label="Предыдущий слайд">
+                            <svg aria-hidden="true"><use href="#i-left"/></svg>
+                        </button>
+                        <button type="button" class="icon-btn" id="slide-next" aria-label="Следующий слайд">
+                            <svg aria-hidden="true"><use href="#i-arrow"/></svg>
+                        </button>
+                    </div>
+
+                    <button class="icon-btn slider-pause"
+                            type="button"
+                            id="slide-pause"
+                            aria-label="Приостановить слайдер"
+                            aria-pressed="false">
+                        <svg aria-hidden="true">
+                            <use href="#i-pause" id="pause-icon"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+            <div class="container hero-meta">
+                <a class="hero-meta-item"
+                   href="https://yandex.ru/maps/org/megvit/237212378406/"
+                   data-contact="maps"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    <svg aria-hidden="true"><use href="#i-pin"/></svg>
+                    <span>ул. Удальцова, вл50с1</span>
+                </a>
+
+                <div class="hero-meta-item">
+                    <svg aria-hidden="true"><use href="#i-clock"/></svg>
+                    <span>Пн–Пт 08:00–21:00 &nbsp;·&nbsp; Сб–Вс 09:00–22:00</span>
+                </div>
+
+                <a class="hero-meta-item" href="#first-visit">
+                    <svg aria-hidden="true"><use href="#i-diamond"/></svg>
+                    <span>Скидка 20% на&nbsp;первый визит</span>
+                </a>
+            </div>
+        </section>
+
+        <!-- =====================================================
+             TRUST / REVIEWS
+        ====================================================== -->
+
+        <section class="trust" id="reviews" aria-labelledby="trust-heading">
+            <div class="container">
+                <h2 class="sr-only" id="trust-heading">Оценки и отзывы гостей</h2>
+
+                <div class="metrics reveal">
+                    <div class="metric">
+                        <span class="metric-value">5,0</span>
+                        <span class="metric-label">Яндекс Карты</span>
+                        <span class="metric-caption">227 оценок · 133 отзыва</span>
+                    </div>
+
+                    <div class="metric">
+                        <span class="metric-value">97%</span>
+                        <span class="metric-label">Хвалят персонал</span>
+                        <span class="metric-caption">84 отзыва</span>
+                    </div>
+
+                    <div class="metric">
+                        <span class="metric-value">95%</span>
+                        <span class="metric-label">Хвалят мойку</span>
+                        <span class="metric-caption">85 отзывов</span>
+                    </div>
+
+                    <div class="metric">
+                        <span class="metric-value">100%</span>
+                        <span class="metric-label">Комфорт и&nbsp;ожидание</span>
+                        <span class="metric-caption">Комфорт · 17 отзывов</span>
+                    </div>
+
+                    <div class="metric">
+                        <span class="metric-value">−20%</span>
+                        <span class="metric-label">Первое посещение</span>
+                        <span class="metric-caption">Для новых гостей</span>
+                    </div>
+                </div>
+
+                <div class="trust-details reveal">
+                    <div>
+                        <span>Комната ожидания — 100% · 14 отзывов</span>
+                        <span>Время ожидания — 92% · 25 отзывов</span>
+                    </div>
+
+                    <a class="text-link"
+                       href="https://yandex.ru/maps/org/megvit/237212378406/reviews/"
+                       data-contact="reviews"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        Отзывы на Яндекс Картах
+                        <svg aria-hidden="true"><use href="#i-up-right"/></svg>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- =====================================================
+             PRICING / CALCULATOR
+        ====================================================== -->
+
+        <section class="pricing section" id="price" aria-labelledby="pricing-title">
+            <div class="container">
+                <div class="section-head reveal">
+                    <div>
+                        <div class="eyebrow">01 / Услуги и стоимость</div>
+                        <h2 id="pricing-title">Рассчитайте<br>свой уход</h2>
+                    </div>
+
+                    <p>
+                        Выберите категорию автомобиля, программу мойки
+                        и&nbsp;защитное покрытие. Стоимость выбранных услуг
+                        появится в&nbsp;вашей смете.
+                    </p>
+                </div>
+
+                <div class="calculator-layout">
+                    <div class="price-main" id="categories">
+                        <div class="category-tabs"
+                             role="tablist"
+                             aria-label="Категория автомобиля"
+                             id="category-tabs">
+                            <button type="button"
+                                    class="category-tab"
+                                    role="tab"
+                                    id="tab-1"
+                                    aria-controls="price-panel"
+                                    aria-selected="true"
+                                    tabindex="0"
+                                    data-category="1">
+                                <strong>1 категория</strong>
+                                <span>A-класс</span>
+                            </button>
+
+                            <button type="button"
+                                    class="category-tab"
+                                    role="tab"
+                                    id="tab-2"
+                                    aria-controls="price-panel"
+                                    aria-selected="false"
+                                    tabindex="-1"
+                                    data-category="2">
+                                <strong>2 категория</strong>
+                                <span>C/E-класс</span>
+                            </button>
+
+                            <button type="button"
+                                    class="category-tab"
+                                    role="tab"
+                                    id="tab-3"
+                                    aria-controls="price-panel"
+                                    aria-selected="false"
+                                    tabindex="-1"
+                                    data-category="3">
+                                <strong>3 категория</strong>
+                                <span>Кроссоверы и&nbsp;бизнес</span>
+                            </button>
+                        </div>
+
+                        <div role="tabpanel" id="price-panel" aria-labelledby="tab-1">
+                            <p class="category-description" id="category-description">
+                                Небольшие седаны A-класса, универсалы и&nbsp;хэтчбеки.
+                            </p>
+
+                            <div class="price-grid price-heading" aria-hidden="true">
+                                <span>Программа ухода</span>
+                                <span>Полимерный воск</span>
+                                <span>Кварцевое покрытие</span>
+                            </div>
+
+                            <div id="price-rows"></div>
+
+                            <p class="price-note">
+                                Нажмите на&nbsp;цену, чтобы выбрать программу.
+                                Одновременно можно выбрать одну основную программу
+                                и&nbsp;несколько дополнительных услуг.
+                            </p>
+                        </div>
+
+                        <div class="extras">
+                            <h3>Дополнительные услуги</h3>
+                            <div id="extra-rows"></div>
+                        </div>
+
+                        <noscript>
+                            <p style="margin-top:30px;color:var(--bronze-light)">
+                                Для интерактивного расчёта включите JavaScript
+                                или позвоните по номеру
+                                <a href="tel:+79169861164">+7 (916) 986-11-64</a>.
+                            </p>
+                        </noscript>
+                    </div>
+
+                    <aside class="estimate" id="estimate" aria-labelledby="estimate-heading">
+                        <div class="estimate-top">
+                            <h3 id="estimate-heading">Ваша смета</h3>
+                            <button class="clear-estimate" type="button" id="clear-estimate" hidden>
+                                Очистить
+                            </button>
+                        </div>
+
+                        <div class="estimate-category" id="estimate-category">
+                            1 категория
+                        </div>
+
+                        <div class="empty-estimate" id="empty-estimate">
+                            <p>Выберите программу ухода</p>
+
+                            <div class="preset-title">Готовые варианты</div>
+
+                            <button type="button" class="preset" data-preset="quick">
+                                <span>
+                                    Быстрый блеск
+                                    <small>3-фазная мойка · полимерный воск</small>
+                                </span>
+                                <svg aria-hidden="true"><use href="#i-arrow"/></svg>
+                            </button>
+
+                            <button type="button" class="preset" data-preset="protect">
+                                <span>
+                                    Максимум защиты
+                                    <small>Нано-комплекс · кварц и&nbsp;антидождь</small>
+                                </span>
+                                <svg aria-hidden="true"><use href="#i-arrow"/></svg>
+                            </button>
+
+                            <button type="button" class="preset" data-preset="quartz">
+                                <span>
+                                    Кварцевый комплекс
+                                    <small>3-фазный комплекс · кварц</small>
+                                </span>
+                                <svg aria-hidden="true"><use href="#i-arrow"/></svg>
+                            </button>
+                        </div>
+
+                        <div id="filled-estimate" hidden>
+                            <div id="estimate-items"></div>
+
+                            <label class="visit-toggle">
+                                <span>Первый визит (−20%)</span>
+                                <input type="checkbox" id="first-visit-toggle" checked>
+                                <span class="switch" aria-hidden="true"></span>
+                            </label>
+
+                            <div class="estimate-total" aria-live="polite" aria-atomic="true">
+                                <div class="total-label">
+                                    <span id="total-label">Ориентировочная стоимость</span>
+                                    <span class="total-old" id="total-old"></span>
+                                </div>
+
+                                <div class="total-value" id="total-value"></div>
+                                <p class="total-caption" id="total-caption"></p>
+                            </div>
+
+                            <label class="model-field">
+                                <span>Модель авто</span>
+                                <input type="text"
+                                       id="car-model"
+                                       placeholder="Марка и модель"
+                                       maxlength="100"
+                                       autocomplete="off">
+                            </label>
+
+                            <div class="send-actions">
+                                <a class="btn btn-primary"
+                                   id="send-telegram"
+                                   href="https://t.me/+79169861164"
+                                   target="_blank"
+                                   rel="noopener noreferrer">
+                                    <svg aria-hidden="true"><use href="#i-send"/></svg>
+                                    Telegram
+                                </a>
+
+                                <a class="btn btn-outline"
+                                   id="send-whatsapp"
+                                   href="https://wa.me/79169861164"
+                                   target="_blank"
+                                   rel="noopener noreferrer">
+                                    <svg aria-hidden="true"><use href="#i-chat"/></svg>
+                                    WhatsApp
+                                </a>
+
+                                <button type="button" class="copy-btn" id="copy-estimate">
+                                    <svg aria-hidden="true"><use href="#i-copy"/></svg>
+                                    <span>Скопировать запрос</span>
+                                </button>
+                            </div>
+
+                            <p class="copy-feedback" id="copy-feedback" role="status"></p>
+
+                            <textarea class="copy-fallback"
+                                      id="copy-fallback"
+                                      aria-label="Текст запроса для копирования"
+                                      readonly
+                                      hidden></textarea>
+                        </div>
+
+                        <p class="estimate-disclaimer">
+                            Расчёт предварительный. Итоговую стоимость, категорию
+                            автомобиля, условия скидки и&nbsp;время визита
+                            подтвердит администратор.
+                        </p>
+                    </aside>
+                </div>
+            </div>
+        </section>
+
+        <!-- =====================================================
+             DETAILING
+        ====================================================== -->
+
+        <section class="detailing section" id="detailing" aria-labelledby="detailing-title">
+            <div class="container">
+                <div class="section-head reveal">
+                    <div>
+                        <div class="eyebrow">02 / Детейлинг</div>
+                        <h2 id="detailing-title">Внимание<br>к&nbsp;каждой детали</h2>
+                    </div>
+
+                    <p>
+                        Подбираем уход с&nbsp;учётом состояния автомобиля.
+                        Выберите интересующее направление, чтобы добавить
+                        его в&nbsp;запрос администратору.
+                    </p>
+                </div>
+
+                <div class="services-grid">
+                    <button type="button"
+                            class="service-card reveal"
+                            data-direction="polish"
+                            aria-label="Добавить полировку кузова в запрос">
+                        <span class="photo service-image" style="display:block">
+                            <img src="https://images.pexels.com/photos/14231684/pexels-photo-14231684.jpeg?auto=compress&cs=tinysrgb&w=1000"
+                                 alt="Полировка лакокрасочного покрытия полировальной машинкой"
+                                 loading="lazy"
+                                 decoding="async">
+                            <span class="service-number">01</span>
+                            <span class="service-action">
+                                <svg aria-hidden="true"><use href="#i-up-right"/></svg>
+                            </span>
+                        </span>
+                        <span class="service-info">
+                            <span class="service-title">Полировка кузова</span>
+                            <span class="service-description">
+                                Косметическая и&nbsp;восстановительная полировка
+                                с&nbsp;учётом состояния лакокрасочного покрытия.
+                            </span>
+                            <span class="service-rate">По осмотру</span>
+                        </span>
+                    </button>
+
+                    <button type="button"
+                            class="service-card reveal"
+                            style="--delay:80ms"
+                            data-direction="ceramic"
+                            aria-label="Добавить керамическое покрытие в запрос">
+                        <span class="photo service-image" style="display:block">
+                            <img src="https://images.pexels.com/photos/6873128/pexels-photo-6873128.jpeg?auto=compress&cs=tinysrgb&w=1000"
+                                 alt="Зеркальный блеск чёрного автомобиля в детейлинг-студии"
+                                 style="object-position:center 62%"
+                                 loading="lazy"
+                                 decoding="async">
+                            <span class="service-number">02</span>
+                            <span class="service-action">
+                                <svg aria-hidden="true"><use href="#i-up-right"/></svg>
+                            </span>
+                        </span>
+                        <span class="service-info">
+                            <span class="service-title">Керамическое покрытие</span>
+                            <span class="service-description">
+                                Защитное покрытие кузова для&nbsp;выраженного
+                                блеска и&nbsp;гидрофобного эффекта.
+                            </span>
+                            <span class="service-rate">По осмотру</span>
+                        </span>
+                    </button>
+
+                    <button type="button"
+                            class="service-card reveal"
+                            style="--delay:160ms"
+                            data-direction="interior"
+                            aria-label="Добавить комплексную химчистку салона в запрос">
+                        <span class="photo service-image" style="display:block">
+                            <img src="https://images.pexels.com/photos/6873103/pexels-photo-6873103.jpeg?auto=compress&cs=tinysrgb&w=1000"
+                                 alt="Детейлинг и очистка тёмного кожаного салона"
+                                 loading="lazy"
+                                 decoding="async">
+                            <span class="service-number">03</span>
+                            <span class="service-action">
+                                <svg aria-hidden="true"><use href="#i-up-right"/></svg>
+                            </span>
+                        </span>
+                        <span class="service-info">
+                            <span class="service-title">Химчистка салона</span>
+                            <span class="service-description">
+                                Комплексная очистка интерьера с&nbsp;учётом
+                                особенностей материалов и&nbsp;характера загрязнений.
+                            </span>
+                            <span class="service-rate">По осмотру</span>
+                        </span>
+                    </button>
+
+                    <button type="button"
+                            class="service-card reveal"
+                            data-direction="wash"
+                            aria-label="Выбрать программу нано- или трёхфазного ухода">
+                        <span class="photo service-image" style="display:block">
+                            <img src="https://images.pexels.com/photos/6873098/pexels-photo-6873098.jpeg?auto=compress&cs=tinysrgb&w=1000"
+                                 alt="Процесс мойки автомобиля"
+                                 loading="lazy"
+                                 decoding="async">
+                            <span class="service-number">04</span>
+                            <span class="service-action">
+                                <svg aria-hidden="true"><use href="#i-up-right"/></svg>
+                            </span>
+                        </span>
+                        <span class="service-info">
+                            <span class="service-title">Нано- и&nbsp;3-фазный уход</span>
+                            <span class="service-description">
+                                Мойка кузова и&nbsp;комплексные программы
+                                с&nbsp;полимерным воском или&nbsp;кварцевым покрытием.
+                            </span>
+                            <span class="service-rate">От 1 870 ₽</span>
+                        </span>
+                    </button>
+
+                    <button type="button"
+                            class="service-card reveal"
+                            style="--delay:80ms"
+                            data-direction="engine"
+                            aria-label="Добавить мойку двигателя и запрос на консервацию">
+                        <span class="photo service-image" style="display:block">
+                            <img src="https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=1000&q=85"
+                                 alt="Подкапотное пространство автомобиля"
+                                 loading="lazy"
+                                 decoding="async">
+                            <span class="service-number">05</span>
+                            <span class="service-action">
+                                <svg aria-hidden="true"><use href="#i-up-right"/></svg>
+                            </span>
+                        </span>
+                        <span class="service-info">
+                            <span class="service-title">Мойка двигателя и&nbsp;консервация</span>
+                            <span class="service-description">
+                                Очистка подкапотного пространства.
+                                Возможность консервации уточняется при&nbsp;записи.
+                            </span>
+                            <span class="service-rate">Мойка — от 5 500 ₽</span>
+                        </span>
+                    </button>
+
+                    <button type="button"
+                            class="service-card reveal"
+                            style="--delay:160ms"
+                            data-direction="tires"
+                            aria-label="Добавить шиномонтаж и антидождь в запрос">
+                        <span class="photo service-image" style="display:block">
+                            <img src="https://images.unsplash.com/photo-1578844251758-2f71da64c96f?auto=format&fit=crop&w=1000&q=85"
+                                 alt="Комплект автомобильных шин в тёмной студии"
+                                 loading="lazy"
+                                 decoding="async">
+                            <span class="service-number">06</span>
+                            <span class="service-action">
+                                <svg aria-hidden="true"><use href="#i-up-right"/></svg>
+                            </span>
+                        </span>
+                        <span class="service-info">
+                            <span class="service-title">Шиномонтаж и&nbsp;антидождь</span>
+                            <span class="service-description">
+                                Шиномонтаж и&nbsp;гидрофобная обработка
+                                стёкол передней полусферы. В&nbsp;смету добавляются
+                                обе услуги — лишнюю можно убрать.
+                            </span>
+                            <span class="service-rate">Шиномонтаж — по запросу · Антидождь — 3 300 ₽</span>
+                        </span>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- =====================================================
+             LOUNGE
+        ====================================================== -->
+
+        <section class="lounge" id="lounge" aria-labelledby="lounge-title">
+            <div class="lounge-photo">
+                <img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=2200&q=87"
+                     alt="Кофейный бар с профессиональной эспрессо-машиной"
+                     loading="lazy"
+                     decoding="async">
+            </div>
+
+            <div class="container">
+                <div class="lounge-content reveal">
+                    <div class="eyebrow">03 / Пространство для гостей</div>
+                    <h2 id="lounge-title">
+                        MEGVIT
+                        <span>Coffee &amp; Lounge</span>
+                    </h2>
+
+                    <div class="lounge-copy">
+                        <p>
+                            Пока технолог-администратор контролирует каждую
+                            фазу работы, бариста готовит ваш напиток.
+                        </p>
+                        <p>
+                            Уютная комната ожидания и&nbsp;собственная кофейная
+                            зона «Мегвит кофе» — чтобы время, посвящённое
+                            автомобилю, оставалось вашим.
+                        </p>
+                    </div>
+
+                    <div class="lounge-facts">
+                        <div class="lounge-fact">
+                            <strong>100%</strong>
+                            <span>Положительных отзывов<br>о&nbsp;комфорте · 17 отзывов</span>
+                        </div>
+                        <div class="lounge-fact">
+                            <strong>100%</strong>
+                            <span>О&nbsp;комнате ожидания<br>14 отзывов</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =====================================================
+             FIRST VISIT
+        ====================================================== -->
+
+        <section class="offer" id="first-visit" aria-labelledby="offer-title">
+            <div class="container offer-inner reveal">
+                <div class="offer-value" aria-hidden="true">−20%</div>
+
+                <div class="offer-copy">
+                    <h2 id="offer-title">
+                        <span class="sr-only">Скидка 20% </span>
+                        На первое посещение
+                    </h2>
+                    <p>
+                        Познакомьтесь с&nbsp;MEGVIT. Выберите программу ухода
+                        и&nbsp;посмотрите ориентировочную стоимость
+                        с&nbsp;учётом скидки для новых гостей.
+                    </p>
+                </div>
+
+                <a href="#price" class="btn btn-outline" id="activate-offer">
+                    Рассчитать со скидкой
+                    <svg aria-hidden="true"><use href="#i-up-right"/></svg>
+                </a>
+            </div>
+        </section>
+
+        <!-- =====================================================
+             GALLERY
+        ====================================================== -->
+
+        <section class="gallery section" id="gallery" aria-labelledby="gallery-title">
+            <div class="container">
+                <div class="section-head reveal">
+                    <div>
+                        <div class="eyebrow">04 / Галерея</div>
+                        <h2 id="gallery-title">В свете деталей</h2>
+                    </div>
+
+                    <a class="text-link"
+                       href="https://yandex.ru/maps/org/megvit/237212378406/gallery/"
+                       data-contact="gallery"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        71 фото студии на Яндекс Картах
+                        <svg aria-hidden="true"><use href="#i-up-right"/></svg>
+                    </a>
+                </div>
+
+                <div class="gallery-grid reveal">
+                    <button type="button"
+                            class="gallery-item photo"
+                            aria-label="Открыть фотографию 1">
+                        <img src="https://images.unsplash.com/photo-1611859266238-4b98091d9d9b?auto=format&fit=crop&w=1800&q=87"
+                             alt="Силуэт и линии кузова спортивного автомобиля"
+                             loading="lazy"
+                             decoding="async">
+                        <span class="gallery-zoom">
+                            <svg aria-hidden="true"><use href="#i-expand"/></svg>
+                        </span>
+                    </button>
+
+                    <button type="button"
+                            class="gallery-item photo"
+                            aria-label="Открыть фотографию 2">
+                        <img src="https://images.pexels.com/photos/6873084/pexels-photo-6873084.jpeg?auto=compress&cs=tinysrgb&w=1500"
+                             alt="Автомобиль в тёмном боксе детейлинг-студии"
+                             loading="lazy"
+                             decoding="async">
+                        <span class="gallery-zoom">
+                            <svg aria-hidden="true"><use href="#i-expand"/></svg>
+                        </span>
+                    </button>
+
+                    <button type="button"
+                            class="gallery-item photo"
+                            aria-label="Открыть фотографию 3">
+                        <img src="https://images.unsplash.com/photo-1502161254066-6c74afbf07aa?auto=format&fit=crop&w=1500&q=85"
+                             alt="Передняя часть и оптика спортивного купе в сумерках"
+                             loading="lazy"
+                             decoding="async">
+                        <span class="gallery-zoom">
+                            <svg aria-hidden="true"><use href="#i-expand"/></svg>
+                        </span>
+                    </button>
+
+                    <button type="button"
+                            class="gallery-item photo"
+                            aria-label="Открыть фотографию 4">
+                        <img src="https://images.pexels.com/photos/6873121/pexels-photo-6873121.jpeg?auto=compress&cs=tinysrgb&w=1500"
+                             alt="Уход за поверхностью автомобиля"
+                             loading="lazy"
+                             decoding="async">
+                        <span class="gallery-zoom">
+                            <svg aria-hidden="true"><use href="#i-expand"/></svg>
+                        </span>
+                    </button>
+
+                    <button type="button"
+                            class="gallery-item photo"
+                            aria-label="Открыть фотографию 5">
+                        <img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1800&q=87"
+                             alt="Отражение мягкого света на кузове автомобиля"
+                             loading="lazy"
+                             decoding="async">
+                        <span class="gallery-zoom">
+                            <svg aria-hidden="true"><use href="#i-expand"/></svg>
+                        </span>
+                    </button>
+                </div>
+
+                <p class="gallery-caption">
+                    Иллюстративные фотографии. Реальные работы и&nbsp;интерьер
+                    MEGVIT представлены в&nbsp;галерее Яндекс Карт.
+                </p>
+            </div>
+        </section>
+
+        <!-- =====================================================
+             FAQ
+        ====================================================== -->
+
+        <section class="faq section" id="faq" aria-labelledby="faq-title">
+            <div class="container faq-layout">
+                <div class="faq-intro reveal">
+                    <div class="eyebrow">05 / Вопросы и ответы</div>
+                    <h2 id="faq-title">Перед<br>визитом</h2>
+
+                    <p>
+                        Если необходима индивидуальная рекомендация,
+                        свяжитесь с&nbsp;администратором студии.
+                    </p>
+
+                    <a class="text-link"
+                       href="https://t.me/+79169861164"
+                       data-contact="telegram"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        Написать в Telegram
+                        <svg aria-hidden="true"><use href="#i-up-right"/></svg>
+                    </a>
+                </div>
+
+                <div class="faq-list reveal">
+                    <details class="faq-item">
+                        <summary>
+                            <span>Чем полимерный воск отличается от&nbsp;кварцевого покрытия?</span>
+                            <span class="faq-plus" aria-hidden="true"></span>
+                        </summary>
+                        <div class="faq-answer">
+                            Полимерный воск придаёт кузову блеск и&nbsp;создаёт
+                            водоотталкивающий слой. Кварцевое покрытие обычно
+                            выбирают для более выраженного гидрофобного эффекта
+                            и&nbsp;более стойкой защиты. Результат зависит от&nbsp;состава,
+                            состояния кузова и&nbsp;условий эксплуатации автомобиля.
+                        </div>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary>
+                            <span>Как определить категорию моего автомобиля?</span>
+                            <span class="faq-plus" aria-hidden="true"></span>
+                        </summary>
+                        <div class="faq-answer">
+                            К&nbsp;первой категории относятся небольшие седаны A-класса,
+                            универсалы и&nbsp;хэтчбеки. Ко&nbsp;второй — седаны C/E-класса,
+                            универсалы, хэтчбеки и&nbsp;лифтбеки. К&nbsp;третьей — небольшие
+                            кроссоверы и&nbsp;представительские седаны. Если есть сомнения,
+                            укажите марку и&nbsp;модель в&nbsp;смете: администратор
+                            подтвердит категорию при&nbsp;записи.
+                        </div>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary>
+                            <span>Сколько времени занимает комплексный уход?</span>
+                            <span class="faq-plus" aria-hidden="true"></span>
+                        </summary>
+                        <div class="faq-answer">
+                            Продолжительность зависит от&nbsp;размера автомобиля,
+                            степени загрязнения, выбранной программы
+                            и&nbsp;дополнительных услуг. Уточните ориентировочное
+                            время у&nbsp;администратора при&nbsp;согласовании визита.
+                            Во&nbsp;время ожидания можно расположиться в&nbsp;кофейной
+                            зоне студии.
+                        </div>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary>
+                            <span>Чем 3-фазная мойка отличается от&nbsp;экспресс-мойки?</span>
+                            <span class="faq-plus" aria-hidden="true"></span>
+                        </summary>
+                        <div class="faq-answer">
+                            Экспресс-мойка ориентирована на&nbsp;быстрое удаление
+                            поверхностных загрязнений. Трёхфазный уход предполагает
+                            последовательную очистку кузова и&nbsp;финишную обработку
+                            выбранным защитным составом — полимерным воском
+                            или&nbsp;кварцевым покрытием.
+                        </div>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary>
+                            <span>Как получить скидку 20% и&nbsp;записаться?</span>
+                            <span class="faq-plus" aria-hidden="true"></span>
+                        </summary>
+                        <div class="faq-answer">
+                            Скидка предусмотрена для первого посещения.
+                            В&nbsp;калькуляторе включите переключатель
+                            «Первый визит», укажите модель автомобиля
+                            и&nbsp;отправьте запрос в&nbsp;Telegram или&nbsp;WhatsApp.
+                            Также можно позвонить по&nbsp;номеру
+                            <a data-contact="phone" href="tel:+79169861164">
+                                +7 (916) 986-11-64
+                            </a>.
+                            Администратор подтвердит применимость скидки
+                            к&nbsp;выбранным услугам, итоговую стоимость и&nbsp;время записи.
+                        </div>
+                    </details>
+                </div>
+            </div>
+        </section>
+
+        <!-- =====================================================
+             CONTACTS
+        ====================================================== -->
+
+        <section class="contacts section" id="contacts" aria-labelledby="contacts-title">
+            <div class="container">
+                <div class="section-head reveal">
+                    <div>
+                        <div class="eyebrow">06 / Контакты</div>
+                        <h2 id="contacts-title">Ждём вас<br>в&nbsp;MEGVIT</h2>
+                    </div>
+
+                    <p>
+                        Москва, рядом с&nbsp;метро «Мичуринский проспект».
+                        Детейлинг, премиальная автомойка, шиномонтаж
+                        и&nbsp;кофейная зона.
+                    </p>
+                </div>
+
+                <div class="contacts-layout">
+                    <div class="contact-info reveal">
+                        <div class="contact-address">
+                            <h3>Москва,<br>ул.&nbsp;Удальцова, вл50с1</h3>
+
+                            <div class="metro-line">
+                                <span class="metro-symbol">М</span>
+                                <span>Мичуринский проспект</span>
+                                <small>480 м</small>
+                            </div>
+
+                            <div class="metro-line">
+                                <span class="metro-symbol">М</span>
+                                <span>Проспект Вернадского</span>
+                                <small>1,31 км</small>
+                            </div>
+                        </div>
+
+                        <div class="contact-block">
+                            <span class="contact-label">Время работы</span>
+                            <div class="work-hours">
+                                <span>Пн–Пт &nbsp;08:00–21:00</span>
+                                <span>Сб–Вс &nbsp;09:00–22:00</span>
+                            </div>
+                        </div>
+
+                        <div class="contact-block">
+                            <span class="contact-label">Запись и консультация</span>
+
+                            <a class="contact-phone"
+                               href="tel:+79169861164"
+                               data-contact="phone">
+                                +7 (916) 986-11-64
+                            </a>
+
+                            <div class="contact-messengers">
+                                <a class="text-link"
+                                   href="https://t.me/+79169861164"
+                                   data-contact="telegram"
+                                   target="_blank"
+                                   rel="noopener noreferrer">
+                                    Telegram
+                                    <svg aria-hidden="true"><use href="#i-up-right"/></svg>
+                                </a>
+
+                                <a class="text-link"
+                                   href="https://wa.me/79169861164"
+                                   data-contact="whatsapp"
+                                   target="_blank"
+                                   rel="noopener noreferrer">
+                                    WhatsApp
+                                    <svg aria-hidden="true"><use href="#i-up-right"/></svg>
+                                </a>
+                            </div>
+                        </div>
+
+                        <details class="stops">
+                            <summary>
+                                Остановки общественного транспорта
+                                <svg aria-hidden="true"><use href="#i-chevron"/></svg>
+                            </summary>
+                            <ul>
+                                <li>
+                                    <span>Метро Мичуринский проспект</span>
+                                    <span>350 м</span>
+                                </li>
+                                <li>
+                                    <span>Улица Удальцова, 85</span>
+                                    <span>450 м</span>
+                                </li>
+                                <li>
+                                    <span>Улица Раменки, 16</span>
+                                    <span>710 м</span>
+                                </li>
+                                <li>
+                                    <span>Улица Коштоянца</span>
+                                    <span>780 м</span>
+                                </li>
+                                <li>
+                                    <span>Мичуринский проспект, 58</span>
+                                    <span>880 м</span>
+                                </li>
+                            </ul>
+                        </details>
+
+                        <div class="contact-actions">
+                            <a class="btn btn-primary"
+                               href="https://yandex.ru/maps/org/megvit/237212378406/"
+                               data-contact="maps"
+                               target="_blank"
+                               rel="noopener noreferrer">
+                                Открыть в Яндекс Картах
+                                <svg aria-hidden="true"><use href="#i-up-right"/></svg>
+                            </a>
+
+                            <a class="text-link"
+                               href="https://yandex.ru/maps/?rtext=~55.685710,37.491503"
+                               data-contact="route"
+                               target="_blank"
+                               rel="noopener noreferrer">
+                                Построить маршрут
+                                <svg aria-hidden="true"><use href="#i-arrow"/></svg>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="map-panel reveal">
+                        <div class="map-fallback">
+                            <a class="map-pin"
+                               href="https://yandex.ru/maps/org/megvit/237212378406/"
+                               data-contact="maps"
+                               target="_blank"
+                               rel="noopener noreferrer">
+                                <svg aria-hidden="true"><use href="#i-pin"/></svg>
+                                <strong>MEGVIT · ул. Удальцова, вл50с1</strong>
+                                <small>55.685710, 37.491503</small>
+                                <small>Открыть в Яндекс Картах ↗</small>
+                            </a>
+                        </div>
+
+                        <iframe id="yandex-map"
+                                title="MEGVIT detailing на улице Удальцова в Москве"
+                                loading="lazy"
+                                allowfullscreen
+                                referrerpolicy="strict-origin-when-cross-origin"
+                                hidden></iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- =========================================================
+         FOOTER
+    ========================================================== -->
+
+    <footer class="footer">
+        <div class="container footer-inner">
+            <a class="logo" href="#top" aria-label="MEGVIT detailing — наверх">
+                <span class="logo-name">MEGVIT</span>
+                <span class="logo-caption">DETAILING · MOSCOW</span>
+            </a>
+
+            <div class="footer-copy">
+                <span>© <span id="year"></span> MEGVIT detailing · Москва</span>
+                <br>
+                <span>Детейлинг · Автомойка · Шиномонтаж</span>
+            </div>
+
+            <a class="back-top" href="#top">
+                Наверх
+                <svg aria-hidden="true"><use href="#i-up"/></svg>
+            </a>
+        </div>
+    </footer>
+
+    <!-- =========================================================
+         LIGHTBOX
+    ========================================================== -->
+
+    <dialog class="lightbox" id="lightbox" aria-label="Просмотр фотографий">
+        <span class="lightbox-count" id="lightbox-count" aria-live="polite"></span>
+
+        <button type="button" class="icon-btn lightbox-close" id="lightbox-close" aria-label="Закрыть галерею">
+            <svg aria-hidden="true"><use href="#i-close"/></svg>
+        </button>
+
+        <button type="button" class="icon-btn lightbox-prev" id="lightbox-prev" aria-label="Предыдущая фотография">
+            <svg aria-hidden="true"><use href="#i-left"/></svg>
+        </button>
+
+        <img class="lightbox-image" id="lightbox-image" alt="">
+
+        <button type="button" class="icon-btn lightbox-next" id="lightbox-next" aria-label="Следующая фотография">
+            <svg aria-hidden="true"><use href="#i-arrow"/></svg>
+        </button>
+
+        <p class="lightbox-caption" id="lightbox-caption"></p>
+    </dialog>
+
+    <div class="sr-only" id="notification" role="status" aria-live="polite"></div>
+
+    <script>
+        /* =========================================================
+           MEGVIT DETAILING — ЕДИНЫЙ ОБЪЕКТ ДАННЫХ
+
+           Все цены указаны в рублях.
+           null = стоимость уточняется.
+           Массив программы: [полимерный воск, кварцевое покрытие].
+        ========================================================= */
+
+        const STUDIO_DATA = {
+            name: "MEGVIT detailing",
+
+            contacts: {
+                phone: "+7 (916) 986-11-64",
+                tel: "tel:+79169861164",
+                telegram: "https://t.me/+79169861164",
+                whatsapp: "https://wa.me/79169861164",
+                website: "https://megvitdetailing.ru",
+                address: "Москва, ул. Удальцова, вл50с1",
+
+                maps: "https://yandex.ru/maps/org/megvit/237212378406/",
+                reviews: "https://yandex.ru/maps/org/megvit/237212378406/reviews/",
+                gallery: "https://yandex.ru/maps/org/megvit/237212378406/gallery/",
+
+                coordinates: {
+                    latitude: "55.685710",
+                    longitude: "37.491503"
+                },
+
+                hours: {
+                    weekdays: "08:00–21:00",
+                    weekends: "09:00–22:00"
+                },
+
+                metro: [
+                    { name: "Мичуринский проспект", distance: "480 м" },
+                    { name: "Проспект Вернадского", distance: "1,31 км" }
+                ],
+
+                stops: [
+                    { name: "Метро Мичуринский проспект", distance: "350 м" },
+                    { name: "Улица Удальцова, 85", distance: "450 м" },
+                    { name: "Улица Раменки, 16", distance: "710 м" },
+                    { name: "Улица Коштоянца", distance: "780 м" },
+                    { name: "Мичуринский проспект, 58", distance: "880 м" }
+                ]
+            },
+
+            rating: {
+                score: "5,0",
+                ratings: 227,
+                reviews: 133,
+                photos: 71,
+                award: "Хорошее место 2026",
+                indicators: {
+                    wash: { percent: 95, reviews: 85 },
+                    staff: { percent: 97, reviews: 84 },
+                    waitingTime: { percent: 92, reviews: 25 },
+                    comfort: { percent: 100, reviews: 17 },
+                    waitingRoom: { percent: 100, reviews: 14 }
+                }
+            },
+
+            firstVisitDiscount: 20,
+
+            coatings: [
+                "Полимерный воск",
+                "Кварцевое покрытие"
+            ],
+
+            programs: [
+                {
+                    id: "threeWash",
+                    name: "3-фазная мойка",
+                    fullName: "3-фазная мойка кузова",
+                    note: "Кузов"
+                },
+                {
+                    id: "nanoWash",
+                    name: "Нано-мойка",
+                    fullName: "Нано-мойка кузова",
+                    note: "Кузов"
+                },
+                {
+                    id: "threeComplex",
+                    name: "3-фазный комплекс",
+                    fullName: "3-фазный комплекс",
+                    note: ""
+                },
+                {
+                    id: "nanoComplex",
+                    name: "Нано-комплекс",
+                    fullName: "Нано-комплекс",
+                    note: ""
+                }
+            ],
+
+            categories: {
+                1: {
+                    name: "1 категория",
+                    subtitle: "A-класс",
+                    description: "Небольшие седаны A-класса, универсалы и хэтчбеки.",
+
+                    prices: {
+                        threeWash:    [1870, 2860],
+                        nanoWash:     [2420, 3410],
+                        threeComplex: [2970, 3960],
+                        nanoComplex:  [3970, 5060]
+                    }
+                },
+
+                2: {
+                    name: "2 категория",
+                    subtitle: "C/E-класс",
+                    description: "Седаны C/E-класса, универсалы, хэтчбеки и лифтбеки.",
+
+                    prices: {
+                        threeWash:    [2090, 3060],
+                        nanoWash:     [2640, 3630],
+                        threeComplex: [3190, 4180],
+                        nanoComplex:  [4620, 5610]
+                    }
+                },
+
+                3: {
+                    name: "3 категория",
+                    subtitle: "Кроссоверы и бизнес",
+                    description: "Небольшие кроссоверы и представительские седаны.",
+
+                    // Замените null на стоимость, когда она будет подтверждена.
+                    prices: {
+                        threeWash:    [2310, null],
+                        nanoWash:     [null, null],
+                        threeComplex: [null, null],
+                        nanoComplex:  [null, null]
+                    }
+                }
+            },
+
+            extras: [
+                {
+                    id: "express",
+                    name: "Экспресс-мойка",
+                    price: 1000,
+                    type: "fixed"
+                },
+                {
+                    id: "underbody",
+                    name: "Мойка днища автомобиля",
+                    price: 1100,
+                    type: "from"
+                },
+                {
+                    id: "ozone",
+                    name: "Озонация салона",
+                    price: 1500,
+                    type: "fixed"
+                },
+                {
+                    id: "rain",
+                    name: "Антидождь (передняя полусфера)",
+                    price: 3300,
+                    type: "fixed"
+                },
+                {
+                    id: "seat",
+                    name: "Химчистка сиденья",
+                    price: 4000,
+                    type: "fixed"
+                },
+                {
+                    id: "engineWash",
+                    name: "Мойка подкапотного пространства",
+                    price: 5500,
+                    type: "from"
+                },
+                {
+                    id: "ac",
+                    name: "Антибактериальная обработка системы кондиционирования",
+                    price: null,
+                    type: "inspection"
+                }
+            ],
+
+            detailing: [
+                {
+                    id: "polish",
+                    name: "Полировка кузова",
+                    note: "Косметическая или восстановительная",
+                    price: null,
+                    type: "inspection"
+                },
+                {
+                    id: "ceramic",
+                    name: "Керамическое покрытие кузова",
+                    price: null,
+                    type: "inspection"
+                },
+                {
+                    id: "interior",
+                    name: "Комплексная химчистка салона",
+                    price: null,
+                    type: "inspection"
+                },
+                {
+                    id: "washConsultation",
+                    name: "Подбор программы нано- или 3-фазного ухода",
+                    price: null,
+                    type: "request"
+                },
+                {
+                    id: "conservation",
+                    name: "Консервация подкапотного пространства",
+                    note: "Уточнить возможность выполнения",
+                    price: null,
+                    type: "request"
+                },
+                {
+                    id: "tires",
+                    name: "Шиномонтаж",
+                    price: null,
+                    type: "request"
+                }
+            ],
+
+            presets: {
+                quick: {
+                    program: "threeWash",
+                    coating: 0,
+                    extras: []
+                },
+                protect: {
+                    program: "nanoComplex",
+                    coating: 1,
+                    extras: ["rain"]
+                },
+                quartz: {
+                    program: "threeComplex",
+                    coating: 1,
+                    extras: []
+                }
+            }
+        };
+
+        /* =========================================================
+           01. ОСНОВНЫЕ УТИЛИТЫ
+        ========================================================= */
+
+        (() => {
+            "use strict";
+
+            const $ = (selector, root = document) => root.querySelector(selector);
+            const $$ = (selector, root = document) => Array.from(root.querySelectorAll(selector));
+
+            const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+            const mobile = window.matchMedia("(max-width: 767px)");
+
+            const numberFormat = new Intl.NumberFormat("ru-RU", {
+                maximumFractionDigits: 0
+            });
+
+            function money(value) {
+                return numberFormat.format(value) + "\u00A0₽";
+            }
+
+            function twoDigits(value) {
+                return String(value).padStart(2, "0");
+            }
+
+            function announce(message) {
+                $("#notification").textContent = message;
+            }
+
+            function scrollToElement(element) {
+                element.scrollIntoView({
+                    behavior: reducedMotion.matches ? "auto" : "smooth",
+                    block: "start"
+                });
+            }
+
+            function createElement(tag, className, text) {
+                const element = document.createElement(tag);
+
+                if (className) {
+                    element.className = className;
+                }
+
+                if (text !== undefined) {
+                    element.textContent = text;
+                }
+
+                return element;
+            }
+
+            $("#year").textContent = new Date().getFullYear();
+
+            /* =====================================================
+               02. КОНТАКТЫ И КАРТА
+            ====================================================== */
+
+            const contacts = STUDIO_DATA.contacts;
+            const { latitude, longitude } = contacts.coordinates;
+
+            const routeUrl =
+                `https://yandex.ru/maps/?rtext=~${latitude},${longitude}`;
+
+            const contactLinks = {
+                phone: contacts.tel,
+                telegram: contacts.telegram,
+                whatsapp: contacts.whatsapp,
+                maps: contacts.maps,
+                reviews: contacts.reviews,
+                gallery: contacts.gallery,
+                route: routeUrl
+            };
+
+            $$("[data-contact]").forEach(link => {
+                const key = link.dataset.contact;
+
+                if (contactLinks[key]) {
+                    link.href = contactLinks[key];
+                }
+
+                if (key === "phone") {
+                    link.textContent = contacts.phone;
+                }
+            });
+
+            const mapFrame = $("#yandex-map");
+            const mapCenter = `${longitude},${latitude}`;
+
+            const mapUrl =
+                "https://yandex.ru/map-widget/v1/" +
+                `?ll=${mapCenter}` +
+                `&pt=${mapCenter},pm2rdm` +
+                "&z=17&l=map&theme=dark";
+
+            function loadMap() {
+                if (mapFrame.dataset.loaded) return;
+
+                mapFrame.dataset.loaded = "true";
+                mapFrame.src = mapUrl;
+                mapFrame.hidden = false;
+            }
+
+            if ("IntersectionObserver" in window) {
+                const mapObserver = new IntersectionObserver(entries => {
+                    if (entries.some(entry => entry.isIntersecting)) {
+                        loadMap();
+                        mapObserver.disconnect();
+                    }
+                }, {
+                    rootMargin: "450px"
+                });
+
+                mapObserver.observe($(".map-panel"));
+            } else {
+                loadMap();
+            }
+
+            /* =====================================================
+               03. HEADER И МОБИЛЬНОЕ МЕНЮ
+            ====================================================== */
+
+            const header = $("#header");
+            const burger = $("#burger");
+            const mobileNav = $("#mobile-nav");
+
+            function updateHeader() {
+                header.classList.toggle(
+                    "scrolled",
+                    !mobile.matches && window.scrollY > 30
+                );
+
+                if (window.scrollY < 260) {
+                    $$(".main-nav a").forEach(link => {
+                        link.classList.remove("active");
+                        link.removeAttribute("aria-current");
+                    });
+                }
+            }
+
+            function setMobileMenu(open) {
+                burger.setAttribute("aria-expanded", String(open));
+                burger.setAttribute(
+                    "aria-label",
+                    open ? "Закрыть меню" : "Открыть меню"
+                );
+
+                mobileNav.hidden = !open;
+            }
+
+            burger.addEventListener("click", () => {
+                setMobileMenu(burger.getAttribute("aria-expanded") !== "true");
+            });
+
+            $$(".mobile-nav a").forEach(link => {
+                link.addEventListener("click", () => setMobileMenu(false));
+            });
+
+            document.addEventListener("keydown", event => {
+                if (event.key === "Escape" && !mobileNav.hidden) {
+                    setMobileMenu(false);
+                    burger.focus();
+                }
+            });
+
+            window.addEventListener("scroll", updateHeader, { passive: true });
+
+            mobile.addEventListener("change", () => {
+                updateHeader();
+                setMobileMenu(false);
+            });
+
+            updateHeader();
+
+            const navLinks = $$(".main-nav a");
+
+            if ("IntersectionObserver" in window) {
+                const navObserver = new IntersectionObserver(entries => {
+                    entries.forEach(entry => {
+                        if (!entry.isIntersecting) return;
+
+                        navLinks.forEach(link => {
+                            const active =
+                                link.getAttribute("href") === "#" + entry.target.id;
+
+                            link.classList.toggle("active", active);
+
+                            if (active) {
+                                link.setAttribute("aria-current", "location");
+                            } else {
+                                link.removeAttribute("aria-current");
+                            }
+                        });
+                    });
+                }, {
+                    rootMargin: "-20% 0px -65% 0px"
+                });
+
+                navLinks.forEach(link => {
+                    const section = $(link.getAttribute("href"));
+                    if (section) navObserver.observe(section);
+                });
+            }
+
+            /* =====================================================
+               04. ОБРАБОТКА ЗАГРУЗКИ ФОТО
+            ====================================================== */
+
+            $$(".hero-slide img, .photo img, .lounge-photo img").forEach(img => {
+                function markFailed() {
+                    img.classList.add("failed");
+                    img.style.visibility = "hidden";
+                }
+
+                if (img.complete && img.naturalWidth === 0) {
+                    markFailed();
+                } else {
+                    img.addEventListener("error", markFailed, { once: true });
+                }
+            });
+
+            /* =====================================================
+               05. HERO SLIDER
+            ====================================================== */
+
+            const hero = $("#hero");
+            const slides = $$(".hero-slide");
+            const pauseBtn = $("#slide-pause");
+            const pauseIcon = $("#pause-icon");
+
+            let slideIndex = 0;
+            let slideTimer = null;
+            let manuallyPaused = reducedMotion.matches;
+            let heroVisible = true;
+            let sliderFocused = false;
+
+            function showSlide(index) {
+                slideIndex = (index + slides.length) % slides.length;
+
+                slides.forEach((slide, current) => {
+                    slide.classList.toggle("active", current === slideIndex);
+                });
+
+                $("#slide-current").textContent = twoDigits(slideIndex + 1);
+                $("#slide-progress").style.width =
+                    `${((slideIndex + 1) / slides.length) * 100}%`;
+            }
+
+            function updatePauseButton() {
+                pauseBtn.setAttribute("aria-pressed", String(manuallyPaused));
+
+                pauseBtn.setAttribute(
+                    "aria-label",
+                    manuallyPaused ? "Запустить слайдер" : "Приостановить слайдер"
+                );
+
+                pauseIcon.setAttribute(
+                    "href",
+                    manuallyPaused ? "#i-play" : "#i-pause"
+                );
+            }
+
+            function scheduleSlides() {
+                window.clearInterval(slideTimer);
+
+                if (
+                    manuallyPaused ||
+                    document.hidden ||
+                    !heroVisible ||
+                    sliderFocused
+                ) {
+                    return;
+                }
+
+                slideTimer = window.setInterval(() => {
+                    showSlide(slideIndex + 1);
+                }, 7600);
+            }
+
+            function manualSlide(delta) {
+                showSlide(slideIndex + delta);
+                scheduleSlides();
+            }
+
+            $("#slide-prev").addEventListener("click", () => manualSlide(-1));
+            $("#slide-next").addEventListener("click", () => manualSlide(1));
+
+            pauseBtn.addEventListener("click", () => {
+                manuallyPaused = !manuallyPaused;
+                updatePauseButton();
+                scheduleSlides();
+            });
+
+            const sliderControls = $(".slider-controls");
+
+            sliderControls.addEventListener("focusin", () => {
+                sliderFocused = true;
+                scheduleSlides();
+            });
+
+            sliderControls.addEventListener("focusout", event => {
+                if (!sliderControls.contains(event.relatedTarget)) {
+                    sliderFocused = false;
+                    scheduleSlides();
+                }
+            });
+
+            document.addEventListener("visibilitychange", scheduleSlides);
+
+            reducedMotion.addEventListener("change", event => {
+                if (event.matches) {
+                    manuallyPaused = true;
+                    updatePauseButton();
+                    scheduleSlides();
+                }
+            });
+
+            if ("IntersectionObserver" in window) {
+                const heroObserver = new IntersectionObserver(entries => {
+                    heroVisible = entries[0].isIntersecting;
+                    scheduleSlides();
+                }, {
+                    threshold: .1
+                });
+
+                heroObserver.observe(hero);
+            }
+
+            function enableSwipe(element, onSwipe) {
+                let startX = 0;
+                let startY = 0;
+                let tracking = false;
+
+                element.addEventListener("touchstart", event => {
+                    if (
+                        event.touches.length !== 1 ||
+                        event.target.closest("a, button, input, textarea")
+                    ) {
+                        tracking = false;
+                        return;
+                    }
+
+                    startX = event.touches[0].clientX;
+                    startY = event.touches[0].clientY;
+                    tracking = true;
+                }, { passive: true });
+
+                element.addEventListener("touchend", event => {
+                    if (!tracking || !event.changedTouches.length) return;
+
+                    tracking = false;
+
+                    const deltaX = event.changedTouches[0].clientX - startX;
+                    const deltaY = event.changedTouches[0].clientY - startY;
+
+                    if (
+                        Math.abs(deltaX) > 55 &&
+                        Math.abs(deltaX) > Math.abs(deltaY) * 1.5
+                    ) {
+                        onSwipe(deltaX < 0 ? 1 : -1);
+                    }
+                }, { passive: true });
+
+                element.addEventListener("touchcancel", () => {
+                    tracking = false;
+                }, { passive: true });
+            }
+
+            enableSwipe(hero, manualSlide);
+
+            updatePauseButton();
+            scheduleSlides();
+
+            /* =====================================================
+               06. КАЛЬКУЛЯТОР
+            ====================================================== */
+
+            const state = {
+                category: 1,
+                program: null,
+                extras: new Set(),
+                directions: new Set(),
+                firstVisit: true
+            };
+
+            const priceRows = $("#price-rows");
+            const extraRows = $("#extra-rows");
+            const categoryTabs = $$(".category-tab");
+            const modelInput = $("#car-model");
+            const visitToggle = $("#first-visit-toggle");
+            const estimateItems = $("#estimate-items");
+            const estimatePanel = $("#estimate");
+            const copyFeedback = $("#copy-feedback");
+            const copyFallback = $("#copy-fallback");
+
+            const extrasById = new Map(
+                STUDIO_DATA.extras.map(item => [item.id, item])
+            );
+
+            const directionsById = new Map(
+                STUDIO_DATA.detailing.map(item => [item.id, item])
+            );
+
+            function itemPrice(item) {
+                if (item.price === null) {
+                    if (item.type === "inspection") return "по осмотру";
+                    if (item.type === "request") return "по запросу";
+                    return "уточняется";
+                }
+
+                return (item.type === "from" ? "от " : "") + money(item.price);
+            }
+
+            function getSelectedItems() {
+                const items = [];
+
+                if (state.program) {
+                    const program = STUDIO_DATA.programs.find(
+                        item => item.id === state.program.id
+                    );
+
+                    const prices =
+                        STUDIO_DATA.categories[state.category].prices[program.id];
+
+                    items.push({
+                        id: program.id,
+                        name: program.fullName,
+                        note: STUDIO_DATA.coatings[state.program.coating],
+                        price: prices[state.program.coating],
+                        type: "fixed",
+                        group: "program"
+                    });
+                }
+
+                STUDIO_DATA.extras.forEach(item => {
+                    if (state.extras.has(item.id)) {
+                        items.push({
+                            ...item,
+                            group: "extra"
+                        });
+                    }
+                });
+
+                STUDIO_DATA.detailing.forEach(item => {
+                    if (state.directions.has(item.id)) {
+                        items.push({
+                            ...item,
+                            group: "direction"
+                        });
+                    }
+                });
+
+                return items;
+            }
+
+            function calculate(items) {
+                const pricedItems = items.filter(
+                    item => typeof item.price === "number"
+                );
+
+                const base = pricedItems.reduce(
+                    (sum, item) => sum + item.price,
+                    0
+                );
+
+                const discount = state.firstVisit
+                    ? Math.round(base * STUDIO_DATA.firstVisitDiscount / 100)
+                    : 0;
+
+                return {
+                    base,
+                    discount,
+                    total: base - discount,
+                    hasKnownPrices: pricedItems.length > 0,
+                    hasUnknown: items.some(item => item.price === null),
+                    hasFrom: items.some(item => item.type === "from")
+                };
+            }
+
+            function amountLabel(amount, calculated) {
+                if (!calculated.hasKnownPrices) {
+                    return "По запросу";
+                }
+
+                const prefix = calculated.hasFrom ? "от " : "";
+                return prefix + money(amount);
+            }
+
+            function makePriceButton({ item, group, coating = null }) {
+                const button = createElement("button", "price-btn");
+                button.type = "button";
+
+                button.dataset.group = group;
+                button.dataset.id = item.id;
+
+                if (coating !== null) {
+                    button.dataset.coating = String(coating);
+                }
+
+                const amount = itemPrice(item);
+
+                if (item.price === null) {
+                    button.classList.add("unknown");
+                }
+
+                const label = createElement("span", "", amount);
+                const mark = createElement("span", "selection-mark", "+");
+
+                mark.setAttribute("aria-hidden", "true");
+
+                button.append(label, mark);
+
+                const coatingName = coating !== null
+                    ? ", " + STUDIO_DATA.coatings[coating]
+                    : "";
+
+                button.setAttribute(
+                    "aria-label",
+                    `${item.fullName || item.name}${coatingName}, ${amount}`
+                );
+
+                button.setAttribute("aria-pressed", "false");
+
+                return button;
+            }
+
+            function renderPrices() {
+                const category = STUDIO_DATA.categories[state.category];
+
+                $("#category-description").textContent = category.description;
+                $("#estimate-category").textContent =
+                    `${category.name} · ${category.subtitle}`;
+
+                $("#price-panel").setAttribute(
+                    "aria-labelledby",
+                    "tab-" + state.category
+                );
+
+                categoryTabs.forEach(tab => {
+                    const selected = Number(tab.dataset.category) === state.category;
+
+                    tab.setAttribute("aria-selected", String(selected));
+                    tab.tabIndex = selected ? 0 : -1;
+                });
+
+                const fragment = document.createDocumentFragment();
+
+                STUDIO_DATA.programs.forEach(program => {
+                    const row = createElement("div", "price-row price-grid");
+                    const name = createElement("div", "service-name", program.name);
+
+                    if (program.note) {
+                        name.append(
+                            createElement("small", "", program.note)
+                        );
+                    }
+
+                    row.append(name);
+
+                    STUDIO_DATA.coatings.forEach((coatingName, coatingIndex) => {
+                        const cell = createElement("div", "price-cell");
+
+                        cell.append(
+                            createElement("span", "mobile-coating", coatingName)
+                        );
+
+                        const item = {
+                            ...program,
+                            price: category.prices[program.id][coatingIndex],
+                            type: "fixed"
+                        };
+
+                        cell.append(
+                            makePriceButton({
+                                item,
+                                group: "program",
+                                coating: coatingIndex
+                            })
+                        );
+
+                        row.append(cell);
+                    });
+
+                    fragment.append(row);
+                });
+
+                priceRows.replaceChildren(fragment);
+            }
+
+            function renderExtras() {
+                const fragment = document.createDocumentFragment();
+
+                STUDIO_DATA.extras.forEach(item => {
+                    const row = createElement("div", "extra-row");
+                    const title = createElement("span", "service-name", item.name);
+
+                    row.append(
+                        title,
+                        makePriceButton({
+                            item,
+                            group: "extra"
+                        })
+                    );
+
+                    fragment.append(row);
+                });
+
+                extraRows.replaceChildren(fragment);
+            }
+
+            function updatePriceButtons() {
+                $$(".price-btn").forEach(button => {
+                    let selected = false;
+
+                    if (button.dataset.group === "program") {
+                        selected = Boolean(
+                            state.program &&
+                            state.program.id === button.dataset.id &&
+                            state.program.coating === Number(button.dataset.coating)
+                        );
+                    } else {
+                        selected = state.extras.has(button.dataset.id);
+                    }
+
+                    button.classList.toggle("selected", selected);
+                    button.setAttribute("aria-pressed", String(selected));
+
+                    $(".selection-mark", button).textContent = selected ? "✓" : "+";
+                });
+
+                $$(".service-card").forEach(card => {
+                    const id = card.dataset.direction;
+
+                    let selected = state.directions.has(id);
+
+                    if (id === "engine") {
+                        selected =
+                            state.extras.has("engineWash") &&
+                            state.directions.has("conservation");
+                    }
+
+                    if (id === "wash") {
+                        selected = Boolean(
+                            state.program ||
+                            state.directions.has("washConsultation")
+                        );
+                    }
+
+                    if (id === "tires") {
+                        selected =
+                            state.directions.has("tires") &&
+                            state.extras.has("rain");
+                    }
+
+                    card.classList.toggle("chosen", selected);
+                });
+            }
+
+            function renderEstimateItems(items) {
+                const fragment = document.createDocumentFragment();
+
+                items.forEach(item => {
+                    const row = createElement("div", "estimate-entry");
+
+                    const name = createElement("div", "", item.name);
+
+                    if (item.note) {
+                        name.append(
+                            createElement("small", "", item.note)
+                        );
+                    }
+
+                    const amount = createElement(
+                        "span",
+                        "entry-price",
+                        itemPrice(item)
+                    );
+
+                    const remove = createElement("button", "remove-entry", "×");
+                    remove.type = "button";
+                    remove.dataset.id = item.id;
+                    remove.dataset.group = item.group;
+
+                    remove.setAttribute(
+                        "aria-label",
+                        `Удалить из сметы: ${item.name}`
+                    );
+
+                    row.append(name, amount, remove);
+                    fragment.append(row);
+                });
+
+                estimateItems.replaceChildren(fragment);
+            }
+
+            function renderTotal(items) {
+                const calculated = calculate(items);
+
+                const totalValue = $("#total-value");
+                const totalOld = $("#total-old");
+                const totalCaption = $("#total-caption");
+                const totalLabel = $("#total-label");
+
+                totalValue.classList.toggle(
+                    "by-request",
+                    !calculated.hasKnownPrices
+                );
+
+                totalOld.hidden = !(
+                    calculated.hasKnownPrices &&
+                    state.firstVisit
+                );
+
+                totalOld.textContent = amountLabel(calculated.base, calculated);
+
+                totalValue.textContent = amountLabel(
+                    calculated.total,
+                    calculated
+                );
+
+                const notes = [];
+
+                if (!calculated.hasKnownPrices) {
+                    totalLabel.textContent = "Стоимость услуг";
+                    notes.push(
+                        "Стоимость выбранных услуг подтвердит администратор."
+                    );
+                } else {
+                    totalLabel.textContent = state.firstVisit
+                        ? "Ориентировочно со скидкой"
+                        : "Ориентировочная стоимость";
+
+                    if (state.firstVisit) {
+                        notes.push(
+                            `Скидка 20% на первый визит — ${money(calculated.discount)}.`
+                        );
+                    }
+
+                    if (calculated.hasUnknown) {
+                        notes.push(
+                            "Услуги без подтверждённой цены не включены в сумму."
+                        );
+                    }
+
+                    if (calculated.hasFrom) {
+                        notes.push(
+                            "Для услуг с ценой «от» учтена минимальная стоимость."
+                        );
+                    }
+                }
+
+                totalCaption.textContent = notes.join(" ");
+                totalCaption.hidden = notes.length === 0;
+            }
+
+            function buildRequest() {
+                const items = getSelectedItems();
+                const calculated = calculate(items);
+                const category = STUDIO_DATA.categories[state.category];
+                const model = modelInput.value.trim();
+
+                const lines = [
+                    "Здравствуйте, MEGVIT detailing!",
+                    "",
+                    "Хочу согласовать запись на уход за автомобилем.",
+                    "",
+                    `Автомобиль: ${model || "уточню при записи"}`,
+                    `Категория: ${category.name} (${category.subtitle})`,
+                    "",
+                    "Выбранные услуги:"
+                ];
+
+                items.forEach(item => {
+                    const note = item.note ? ` (${item.note})` : "";
+
+                    lines.push(
+                        `• ${item.name}${note} — ${itemPrice(item)}`
+                    );
+                });
+
+                lines.push("");
+
+                if (calculated.hasKnownPrices) {
+                    lines.push(
+                        `Стоимость по прайсу: ${amountLabel(calculated.base, calculated)}`
+                    );
+
+                    if (state.firstVisit) {
+                        lines.push("Первое посещение: да, прошу учесть скидку 20%.");
+
+                        lines.push(
+                            `Ориентировочно со скидкой: ${amountLabel(calculated.total, calculated)}`
+                        );
+                    } else {
+                        lines.push(
+                            `Ориентировочный итог: ${amountLabel(calculated.total, calculated)}`
+                        );
+                    }
+                } else if (state.firstVisit) {
+                    lines.push(
+                        "Первое посещение: да, прошу уточнить условия скидки 20%."
+                    );
+                }
+
+                if (calculated.hasUnknown) {
+                    lines.push(
+                        "Прошу уточнить стоимость услуг без фиксированной цены."
+                    );
+                }
+
+                lines.push(
+                    "",
+                    "Подскажите, пожалуйста, итоговую стоимость и ближайшее доступное время для визита."
+                );
+
+                return lines.join("\n");
+            }
+
+            function updateMessengerLinks() {
+                const message = encodeURIComponent(buildRequest());
+
+                $("#send-telegram").href =
+                    `${contacts.telegram}?text=${message}`;
+
+                $("#send-whatsapp").href =
+                    `${contacts.whatsapp}?text=${message}`;
+
+                copyFallback.value = buildRequest();
+            }
+
+            function renderEstimate() {
+                const items = getSelectedItems();
+                const empty = items.length === 0;
+
+                $("#empty-estimate").hidden = !empty;
+                $("#filled-estimate").hidden = empty;
+                $("#clear-estimate").hidden = empty;
+
+                visitToggle.checked = state.firstVisit;
+
+                copyFeedback.textContent = "";
+                copyFallback.hidden = true;
+
+                if (!empty) {
+                    renderEstimateItems(items);
+                    renderTotal(items);
+                    updateMessengerLinks();
+                }
+
+                updatePriceButtons();
+
+                if (estimatePanel.offsetHeight > window.innerHeight - 140) {
+                    estimatePanel.style.position = "static";
+                } else {
+                    estimatePanel.style.removeProperty("position");
+                }
+            }
+
+            function chooseCategory(category) {
+                if (!STUDIO_DATA.categories[category]) return;
+
+                state.category = category;
+
+                renderPrices();
+                renderEstimate();
+
+                announce(
+                    `${STUDIO_DATA.categories[category].name}. Стоимость пересчитана.`
+                );
+            }
+
+            function chooseProgram(id, coating) {
+                const alreadySelected =
+                    state.program &&
+                    state.program.id === id &&
+                    state.program.coating === coating;
+
+                state.program = alreadySelected
+                    ? null
+                    : { id, coating };
+
+                if (state.program) {
+                    state.directions.delete("washConsultation");
+                }
+
+                renderEstimate();
+
+                announce(
+                    alreadySelected
+                        ? "Программа удалена из сметы."
+                        : "Программа добавлена в смету."
+                );
+            }
+
+            function toggleExtra(id) {
+                if (!extrasById.has(id)) return;
+
+                const selected = state.extras.has(id);
+
+                if (selected) {
+                    state.extras.delete(id);
+                } else {
+                    state.extras.add(id);
+                }
+
+                renderEstimate();
+
+                announce(
+                    selected
+                        ? "Услуга удалена из сметы."
+                        : "Услуга добавлена в смету."
+                );
+            }
+
+            categoryTabs.forEach((tab, index) => {
+                tab.addEventListener("click", () => {
+                    chooseCategory(Number(tab.dataset.category));
+                });
+
+                tab.addEventListener("keydown", event => {
+                    let nextIndex = index;
+
+                    if (event.key === "ArrowRight") {
+                        nextIndex = (index + 1) % categoryTabs.length;
+                    } else if (event.key === "ArrowLeft") {
+                        nextIndex = (index - 1 + categoryTabs.length) % categoryTabs.length;
+                    } else if (event.key === "Home") {
+                        nextIndex = 0;
+                    } else if (event.key === "End") {
+                        nextIndex = categoryTabs.length - 1;
+                    } else {
+                        return;
+                    }
+
+                    event.preventDefault();
+
+                    categoryTabs[nextIndex].focus();
+
+                    chooseCategory(
+                        Number(categoryTabs[nextIndex].dataset.category)
+                    );
+                });
+            });
+
+            priceRows.addEventListener("click", event => {
+                const button = event.target.closest(".price-btn");
+                if (!button) return;
+
+                chooseProgram(
+                    button.dataset.id,
+                    Number(button.dataset.coating)
+                );
+            });
+
+            extraRows.addEventListener("click", event => {
+                const button = event.target.closest(".price-btn");
+                if (!button) return;
+
+                toggleExtra(button.dataset.id);
+            });
+
+            estimateItems.addEventListener("click", event => {
+                const button = event.target.closest(".remove-entry");
+                if (!button) return;
+
+                const buttonsBefore = $$(".remove-entry", estimateItems);
+                const index = buttonsBefore.indexOf(button);
+
+                const { group, id } = button.dataset;
+
+                if (group === "program") {
+                    state.program = null;
+                } else if (group === "extra") {
+                    state.extras.delete(id);
+                } else if (group === "direction") {
+                    state.directions.delete(id);
+                }
+
+                renderEstimate();
+
+                const buttonsAfter = $$(".remove-entry", estimateItems);
+
+                if (buttonsAfter.length) {
+                    buttonsAfter[Math.min(index, buttonsAfter.length - 1)].focus();
+                } else {
+                    $(".preset").focus({ preventScroll: true });
+                }
+
+                announce("Позиция удалена из сметы.");
+            });
+
+            $("#clear-estimate").addEventListener("click", () => {
+                state.program = null;
+                state.extras.clear();
+                state.directions.clear();
+
+                renderEstimate();
+
+                $(".preset").focus({ preventScroll: true });
+                announce("Смета очищена.");
+            });
+
+            $$(".preset").forEach(button => {
+                button.addEventListener("click", () => {
+                    const preset = STUDIO_DATA.presets[button.dataset.preset];
+
+                    if (!preset) return;
+
+                    state.program = {
+                        id: preset.program,
+                        coating: preset.coating
+                    };
+
+                    state.extras = new Set(preset.extras);
+                    state.directions.clear();
+
+                    renderEstimate();
+
+                    visitToggle.focus({ preventScroll: true });
+                    announce("Готовая программа добавлена в смету.");
+                });
+            });
+
+            visitToggle.addEventListener("change", () => {
+                state.firstVisit = visitToggle.checked;
+                renderEstimate();
+            });
+
+            $("#activate-offer").addEventListener("click", () => {
+                state.firstVisit = true;
+                renderEstimate();
+            });
+
+            modelInput.addEventListener("input", () => {
+                updateMessengerLinks();
+                copyFeedback.textContent = "";
+                copyFallback.hidden = true;
+            });
+
+            /* =====================================================
+               07. КАРТОЧКИ ДЕТЕЙЛИНГА
+            ====================================================== */
+
+            $$(".service-card").forEach(card => {
+                card.addEventListener("click", () => {
+                    const id = card.dataset.direction;
+
+                    if (id === "engine") {
+                        state.extras.add("engineWash");
+                        state.directions.add("conservation");
+                    } else if (id === "tires") {
+                        state.directions.add("tires");
+                        state.extras.add("rain");
+                    } else if (id === "wash") {
+                        if (!state.program) {
+                            state.directions.add("washConsultation");
+                        }
+                    } else if (directionsById.has(id)) {
+                        state.directions.add(id);
+                    }
+
+                    renderEstimate();
+
+                    if (id === "wash") {
+                        scrollToElement($("#categories"));
+                    } else {
+                        scrollToElement(estimatePanel);
+                    }
+
+                    announce("Направление добавлено в запрос.");
+                });
+            });
+
+            /* =====================================================
+               08. КОПИРОВАНИЕ ЗАПРОСА
+            ====================================================== */
+
+            let feedbackTimer = null;
+
+            $("#copy-estimate").addEventListener("click", async () => {
+                const message = buildRequest();
+                let copied = false;
+
+                window.clearTimeout(feedbackTimer);
+
+                try {
+                    if (navigator.clipboard && window.isSecureContext) {
+                        await navigator.clipboard.writeText(message);
+                        copied = true;
+                    }
+                } catch (error) {
+                    copied = false;
+                }
+
+                if (!copied) {
+                    copyFallback.value = message;
+                    copyFallback.hidden = false;
+                    copyFallback.focus();
+                    copyFallback.select();
+
+                    try {
+                        copied = document.execCommand("copy");
+                    } catch (error) {
+                        copied = false;
+                    }
+                }
+
+                if (copied) {
+                    copyFallback.hidden = true;
+                    copyFeedback.textContent = "Запрос скопирован";
+                    $("#copy-estimate").focus({ preventScroll: true });
+                } else {
+                    copyFeedback.textContent =
+                        "Скопируйте выделенный текст вручную.";
+                }
+
+                feedbackTimer = window.setTimeout(() => {
+                    copyFeedback.textContent = "";
+                }, 4500);
+            });
+
+            /* Первый рендер калькулятора. */
+
+            renderPrices();
+            renderExtras();
+            renderEstimate();
+
+            let resizeTimer = null;
+
+            window.addEventListener("resize", () => {
+                window.clearTimeout(resizeTimer);
+
+                resizeTimer = window.setTimeout(() => {
+                    if (estimatePanel.offsetHeight > window.innerHeight - 140) {
+                        estimatePanel.style.position = "static";
+                    } else {
+                        estimatePanel.style.removeProperty("position");
+                    }
+                }, 150);
+            });
+
+            /* =====================================================
+               09. FAQ
+            ====================================================== */
+
+            const faqItems = $$(".faq-item");
+
+            faqItems.forEach(item => {
+                item.addEventListener("toggle", () => {
+                    if (!item.open) return;
+
+                    faqItems.forEach(other => {
+                        if (other !== item) other.open = false;
+                    });
+                });
+            });
+
+            /* =====================================================
+               10. LIGHTBOX
+            ====================================================== */
+
+            const galleryButtons = $$(".gallery-item");
+            const lightbox = $("#lightbox");
+            const lightboxImage = $("#lightbox-image");
+            const lightboxCaption = $("#lightbox-caption");
+            const lightboxCount = $("#lightbox-count");
+            const lightboxClose = $("#lightbox-close");
+
+            let imageIndex = 0;
+            let returnFocus = null;
+            let previousOverflowY = "";
+
+            function showImage(index) {
+                imageIndex =
+                    (index + galleryButtons.length) % galleryButtons.length;
+
+                const source = $("img", galleryButtons[imageIndex]);
+
+                lightboxImage.src = source.currentSrc || source.src;
+                lightboxImage.alt = source.alt;
+
+                lightboxCaption.textContent = source.alt;
+
+                lightboxCount.textContent =
+                    `${twoDigits(imageIndex + 1)} — ${twoDigits(galleryButtons.length)}`;
+            }
+
+            function openLightbox(index, trigger) {
+                returnFocus = trigger;
+
+                showImage(index);
+
+                previousOverflowY = document.documentElement.style.overflowY;
+                document.documentElement.style.overflowY = "hidden";
+
+                if (typeof lightbox.showModal === "function") {
+                    lightbox.showModal();
+                } else {
+                    lightbox.setAttribute("open", "");
+                }
+
+                lightboxClose.focus();
+            }
+
+            function restoreLightboxState() {
+                document.documentElement.style.overflowY = previousOverflowY;
+
+                if (returnFocus) {
+                    returnFocus.focus({ preventScroll: true });
+                    returnFocus = null;
+                }
+
+                lightboxImage.removeAttribute("src");
+            }
+
+            function closeLightbox() {
+                if (!lightbox.hasAttribute("open")) return;
+
+                if (typeof lightbox.close === "function") {
+                    lightbox.close();
+                } else {
+                    lightbox.removeAttribute("open");
+                    restoreLightboxState();
+                }
+            }
+
+            galleryButtons.forEach((button, index) => {
+                button.addEventListener("click", () => {
+                    openLightbox(index, button);
+                });
+            });
+
+            $("#lightbox-prev").addEventListener("click", () => {
+                showImage(imageIndex - 1);
+            });
+
+            $("#lightbox-next").addEventListener("click", () => {
+                showImage(imageIndex + 1);
+            });
+
+            lightboxClose.addEventListener("click", closeLightbox);
+            lightbox.addEventListener("close", restoreLightboxState);
+
+            lightbox.addEventListener("click", event => {
+                if (event.target === lightbox) {
+                    closeLightbox();
+                }
+            });
+
+            lightbox.addEventListener("keydown", event => {
+                if (event.key === "ArrowLeft") {
+                    event.preventDefault();
+                    showImage(imageIndex - 1);
+                }
+
+                if (event.key === "ArrowRight") {
+                    event.preventDefault();
+                    showImage(imageIndex + 1);
+                }
+
+                if (event.key === "Escape") {
+                    event.preventDefault();
+                    closeLightbox();
+                }
+
+                if (event.key === "Tab") {
+                    const focusable = $$("button", lightbox);
+                    const first = focusable[0];
+                    const last = focusable[focusable.length - 1];
+
+                    if (event.shiftKey && document.activeElement === first) {
+                        event.preventDefault();
+                        last.focus();
+                    } else if (!event.shiftKey && document.activeElement === last) {
+                        event.preventDefault();
+                        first.focus();
+                    }
+                }
+            });
+
+            enableSwipe(lightbox, delta => {
+                showImage(imageIndex + delta);
+            });
+
+            /* =====================================================
+               11. REVEAL ANIMATIONS
+            ====================================================== */
+
+            const revealElements = $$(".reveal");
+
+            if (
+                !reducedMotion.matches &&
+                "IntersectionObserver" in window
+            ) {
+                const revealObserver = new IntersectionObserver(entries => {
+                    entries.forEach(entry => {
+                        if (entry.isIntersecting) {
+                            entry.target.classList.add("visible");
+                            revealObserver.unobserve(entry.target);
+                        }
+                    });
+                }, {
+                    threshold: .07,
+                    rootMargin: "0px 0px -35px 0px"
+                });
+
+                document.documentElement.classList.add("js");
+
+                revealElements.forEach(element => {
+                    revealObserver.observe(element);
+                });
+            } else {
+                revealElements.forEach(element => {
+                    element.classList.add("visible");
+                });
+            }
+
+            /* =====================================================
+               12. СТРУКТУРИРОВАННЫЕ ДАННЫЕ
+            ====================================================== */
+
+            const structuredData = {
+                "@context": "https://schema.org",
+                "@type": "AutoWash",
+                "name": STUDIO_DATA.name,
+                "url": contacts.website,
+                "telephone": contacts.tel.replace("tel:", ""),
+                "description": "Детейлинг, премиальная автомойка и шиномонтаж в Москве.",
+                "address": {
+                    "@type": "PostalAddress",
+                    "streetAddress": "ул. Удальцова, вл50с1",
+                    "addressLocality": "Москва",
+                    "addressCountry": "RU"
+                },
+                "geo": {
+                    "@type": "GeoCoordinates",
+                    "latitude": Number(latitude),
+                    "longitude": Number(longitude)
+                },
+                "hasMap": contacts.maps,
+                "sameAs": [
+                    contacts.maps,
+                    contacts.telegram
+                ],
+                "openingHoursSpecification": [
+                    {
+                        "@type": "OpeningHoursSpecification",
+                        "dayOfWeek": [
+                            "Monday",
+                            "Tuesday",
+                            "Wednesday",
+                            "Thursday",
+                            "Friday"
+                        ],
+                        "opens": "08:00",
+                        "closes": "21:00"
+                    },
+                    {
+                        "@type": "OpeningHoursSpecification",
+                        "dayOfWeek": [
+                            "Saturday",
+                            "Sunday"
+                        ],
+                        "opens": "09:00",
+                        "closes": "22:00"
+                    }
+                ]
+            };
+
+            const schema = document.createElement("script");
+            schema.type = "application/ld+json";
+            schema.textContent = JSON.stringify(structuredData);
+            document.head.append(schema);
+
+        })();
+    </script>
+</body>
+</html>
