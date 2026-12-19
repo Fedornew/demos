@@ -1,0 +1,2241 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#fffaf5">
+<title>Дог Пойнт — груминг с любовью в Москве</title>
+<meta name="description" content="Груминг-салон Дог Пойнт в Москве. Стрижки собак, тримминг и экспресс-линька. Зелёный проспект, 66, корпус 1. Ежедневно с 11:00 до 20:00.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900;1000&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --cream:#fffaf5;
+  --paper:#fffefa;
+  --ink:#392d43;
+  --muted:#827583;
+  --pink:#ffdce5;
+  --pink-dark:#f28ca6;
+  --berry:#b94b70;
+  --mint:#d9f0e5;
+  --green:#357361;
+  --yellow:#ffedc2;
+  --purple:#eae3fa;
+  --line:#efe5e1;
+  --shadow:0 16px 50px #6b40500c;
+}
+
+* {
+  box-sizing:border-box;
+  margin:0;
+  padding:0;
+}
+
+html {
+  scroll-behavior:smooth;
+  scroll-padding-top:105px;
+}
+
+body {
+  background:var(--cream);
+  color:var(--ink);
+  font-family:'Nunito',sans-serif;
+  font-size:16px;
+  line-height:1.6;
+  overflow-x:hidden;
+}
+
+button,input {
+  font:inherit;
+}
+
+button,a {
+  -webkit-tap-highlight-color:transparent;
+}
+
+button {
+  cursor:pointer;
+}
+
+a {
+  color:inherit;
+  text-decoration:none;
+}
+
+svg {
+  display:block;
+}
+
+::selection {
+  background:var(--pink);
+}
+
+.container {
+  width:min(1180px,90%);
+  margin:auto;
+}
+
+.icon {
+  width:23px;
+  height:23px;
+  flex-shrink:0;
+}
+
+.section {
+  padding:100px 0;
+}
+
+.eyebrow {
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+  padding:8px 17px;
+  border-radius:100px;
+  background:var(--pink);
+  color:#a74665;
+  font-weight:800;
+  font-size:14px;
+}
+
+.eyebrow .icon {
+  width:17px;
+  height:17px;
+}
+
+h1,h2,h3 {
+  font-weight:1000;
+  line-height:1.12;
+  letter-spacing:-1.5px;
+}
+
+h2 {
+  font-size:clamp(35px,4.4vw,57px);
+  margin:18px 0;
+}
+
+h3 {
+  font-size:25px;
+  letter-spacing:-.6px;
+}
+
+.subtitle {
+  color:var(--muted);
+  font-size:18px;
+  font-weight:600;
+  max-width:570px;
+}
+
+.section-heading {
+  text-align:center;
+  margin-bottom:48px;
+}
+
+.section-heading .subtitle {
+  margin:auto;
+}
+
+.btn {
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:10px;
+  padding:17px 27px;
+  border:0;
+  border-radius:100px;
+  font-size:16px;
+  font-weight:900;
+  line-height:1.3;
+  transition:transform .25s,box-shadow .25s,background .25s;
+}
+
+.btn:hover {
+  transform:translateY(-4px);
+}
+
+.btn-dark {
+  color:white;
+  background:var(--ink);
+  box-shadow:0 8px 0 #e7d9e4;
+}
+
+.btn-dark:hover {
+  background:#51405f;
+  box-shadow:0 12px 0 #e7d9e4;
+}
+
+.btn-light {
+  background:white;
+  border:1.5px solid #eadfdf;
+}
+
+.btn-pink {
+  background:var(--pink);
+  color:var(--ink);
+}
+
+.btn .icon {
+  width:20px;
+  height:20px;
+}
+
+/* ШАПКА */
+
+header {
+  position:sticky;
+  top:0;
+  z-index:50;
+  background:#fffaf5ed;
+  backdrop-filter:blur(18px);
+  border-bottom:1px solid #efe5e180;
+}
+
+.navbar {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  height:87px;
+  gap:25px;
+}
+
+.logo {
+  display:flex;
+  align-items:center;
+  gap:11px;
+  flex-shrink:0;
+}
+
+.logo-icon {
+  width:50px;
+  height:50px;
+  background:var(--pink);
+  border-radius:18px;
+  display:grid;
+  place-items:center;
+  transform:rotate(-8deg);
+  color:#a94b6b;
+}
+
+.logo-icon svg {
+  width:32px;
+  height:32px;
+}
+
+.logo-text {
+  font-size:26px;
+  line-height:1;
+  font-weight:1000;
+  letter-spacing:-1.3px;
+}
+
+.logo-text small {
+  display:block;
+  margin-top:6px;
+  font-size:10px;
+  font-weight:800;
+  letter-spacing:1.5px;
+  color:var(--muted);
+  text-transform:uppercase;
+}
+
+nav {
+  display:flex;
+  align-items:center;
+  gap:32px;
+}
+
+nav a {
+  font-weight:800;
+  font-size:15px;
+  transition:color .2s;
+}
+
+nav a:hover {
+  color:var(--berry);
+}
+
+.header-phone {
+  display:flex;
+  align-items:center;
+  gap:9px;
+  font-weight:900;
+  font-size:16px;
+  white-space:nowrap;
+}
+
+.header-phone .icon {
+  color:var(--berry);
+  width:20px;
+}
+
+.menu-toggle {
+  display:none;
+  border:none;
+  background:var(--pink);
+  width:46px;
+  height:46px;
+  border-radius:15px;
+  align-items:center;
+  justify-content:center;
+  color:var(--ink);
+}
+
+/* ПЕРВЫЙ ЭКРАН */
+
+.hero {
+  padding:55px 0 75px;
+}
+
+.hero-grid {
+  display:grid;
+  grid-template-columns:1.04fr 1fr;
+  align-items:center;
+  gap:20px;
+}
+
+.hero h1 {
+  font-size:clamp(49px,5.9vw,82px);
+  letter-spacing:-3.4px;
+  margin:23px 0;
+  line-height:1.06;
+}
+
+.hero h1 em {
+  color:var(--berry);
+  font-style:normal;
+  position:relative;
+  display:inline-block;
+}
+
+.underline {
+  position:absolute;
+  width:100%;
+  bottom:-10px;
+  left:0;
+  height:17px;
+  overflow:visible;
+}
+
+.hero-copy p {
+  max-width:470px;
+  font-size:20px;
+  color:var(--muted);
+  font-weight:600;
+  margin-top:30px;
+}
+
+.hero-actions {
+  display:flex;
+  flex-wrap:wrap;
+  gap:15px;
+  margin-top:35px;
+}
+
+.hero-meta {
+  display:flex;
+  gap:22px;
+  align-items:center;
+  flex-wrap:wrap;
+  margin-top:36px;
+  font-size:14px;
+  font-weight:800;
+  color:var(--muted);
+}
+
+.hero-meta span {
+  display:flex;
+  align-items:center;
+  gap:7px;
+}
+
+.hero-meta .icon {
+  width:18px;
+  color:var(--berry);
+}
+
+.hero-art {
+  position:relative;
+  min-width:0;
+}
+
+.hero-art>svg {
+  width:100%;
+  height:auto;
+  overflow:visible;
+}
+
+.floating {
+  animation:float 4s ease-in-out infinite;
+}
+
+.bubble {
+  animation:bubble 4s ease-in-out infinite;
+  transform-box:fill-box;
+  transform-origin:center;
+}
+
+.bubble:nth-child(even) {
+  animation-delay:-1.7s;
+}
+
+@keyframes float {
+  0%,100% {transform:translateY(0)}
+  50% {transform:translateY(-10px)}
+}
+
+@keyframes bubble {
+  0%,100% {transform:translateY(0) scale(1)}
+  50% {transform:translateY(-12px) scale(1.08)}
+}
+
+.art-sticker {
+  position:absolute;
+  right:0;
+  bottom:12%;
+  background:white;
+  padding:15px 20px;
+  border-radius:24px;
+  display:flex;
+  align-items:center;
+  gap:12px;
+  box-shadow:0 15px 40px #603d5720;
+  transform:rotate(5deg);
+}
+
+.art-sticker strong {
+  display:block;
+  font-weight:1000;
+  line-height:1.2;
+  font-size:17px;
+}
+
+.art-sticker small {
+  font-size:13px;
+  color:var(--muted);
+  font-weight:700;
+}
+
+.art-sticker .sticker-heart {
+  border-radius:15px;
+  width:43px;
+  height:43px;
+  background:var(--pink);
+  display:grid;
+  place-items:center;
+  color:var(--berry);
+}
+
+/* ПОЛОСКА */
+
+.ribbon {
+  background:var(--mint);
+  overflow:hidden;
+  transform:rotate(-1deg) scale(1.01);
+  padding:20px 0;
+}
+
+.ribbon-track {
+  display:flex;
+  width:max-content;
+  animation:marquee 27s linear infinite;
+}
+
+.ribbon-group {
+  display:flex;
+  align-items:center;
+  justify-content:space-around;
+  gap:42px;
+  padding-right:42px;
+  white-space:nowrap;
+  font-size:19px;
+  font-weight:900;
+  color:var(--green);
+}
+
+.ribbon-group .icon {
+  width:24px;
+  transform:rotate(20deg);
+  opacity:.6;
+}
+
+@keyframes marquee {
+  to {transform:translateX(-50%)}
+}
+
+/* УСЛУГИ */
+
+.services-grid {
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:18px;
+}
+
+.service-card {
+  border:none;
+  text-align:left;
+  color:var(--ink);
+  border-radius:34px;
+  padding:29px;
+  min-height:320px;
+  display:flex;
+  flex-direction:column;
+  transition:transform .3s;
+}
+
+.service-card:hover {
+  transform:translateY(-9px) rotate(-1deg);
+}
+
+.service-card:nth-child(1) {background:var(--pink)}
+.service-card:nth-child(2) {background:var(--mint)}
+.service-card:nth-child(3) {background:var(--yellow)}
+.service-card:nth-child(4) {background:var(--purple)}
+
+.service-icon {
+  width:76px;
+  height:76px;
+  border-radius:25px;
+  background:#ffffffa6;
+  display:grid;
+  place-items:center;
+  margin-bottom:26px;
+  transform:rotate(-5deg);
+}
+
+.service-icon svg {
+  width:44px;
+  height:44px;
+}
+
+.service-card p {
+  font-size:15px;
+  font-weight:600;
+  color:#493b4ec9;
+  margin:12px 0 22px;
+}
+
+.service-bottom {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  margin-top:auto;
+  font-size:18px;
+  font-weight:1000;
+}
+
+.arrow-circle {
+  width:42px;
+  height:42px;
+  border-radius:50%;
+  background:#ffffffa8;
+  display:grid;
+  place-items:center;
+  transition:transform .25s;
+}
+
+.service-card:hover .arrow-circle {
+  transform:rotate(-35deg);
+}
+
+/* О САЛОНЕ */
+
+.about-box {
+  background:#fbe7ed;
+  border-radius:50px;
+  display:grid;
+  grid-template-columns:1fr 1.15fr;
+  align-items:center;
+  gap:60px;
+  padding:65px;
+  overflow:hidden;
+}
+
+.about-illustration {
+  position:relative;
+}
+
+.about-illustration svg {
+  width:100%;
+  max-height:390px;
+}
+
+.about-box .eyebrow {
+  background:white;
+}
+
+.about-box h2 {
+  font-size:clamp(35px,4vw,51px);
+}
+
+.features {
+  display:grid;
+  gap:21px;
+  margin-top:30px;
+}
+
+.feature {
+  display:flex;
+  align-items:flex-start;
+  gap:15px;
+}
+
+.feature-icon {
+  width:48px;
+  height:48px;
+  background:#fffaf5;
+  border-radius:17px;
+  flex-shrink:0;
+  display:grid;
+  place-items:center;
+  color:var(--berry);
+}
+
+.feature strong {
+  font-size:18px;
+  font-weight:900;
+}
+
+.feature p {
+  color:#786574;
+  font-size:15px;
+  font-weight:600;
+  line-height:1.5;
+  margin-top:3px;
+}
+
+/* ПРАЙС */
+
+.price-box {
+  max-width:960px;
+  margin:auto;
+  background:white;
+  border:1px solid var(--line);
+  padding:35px;
+  border-radius:37px;
+  box-shadow:var(--shadow);
+}
+
+.search {
+  display:flex;
+  align-items:center;
+  gap:12px;
+  border-radius:22px;
+  background:var(--cream);
+  padding:16px 21px;
+  border:1.5px solid #efe5e1;
+  transition:border-color .2s;
+}
+
+.search:focus-within {
+  border-color:var(--pink-dark);
+}
+
+.search input {
+  width:100%;
+  border:none;
+  outline:none;
+  background:transparent;
+  color:var(--ink);
+  font-weight:700;
+  min-width:0;
+}
+
+.search input::placeholder {
+  color:#a396a1;
+}
+
+.search .icon {
+  color:#b09eac;
+}
+
+.tabs {
+  display:flex;
+  flex-wrap:wrap;
+  gap:8px;
+  margin:24px 0;
+}
+
+.tab {
+  background:#faf6f6;
+  border:none;
+  color:#7a6b7b;
+  padding:11px 18px;
+  border-radius:100px;
+  font-size:14px;
+  font-weight:800;
+  transition:background .2s,color .2s;
+}
+
+.tab.active {
+  background:var(--ink);
+  color:white;
+}
+
+.tab:not(.active):hover {
+  background:var(--pink);
+}
+
+.price-group {
+  margin-top:15px;
+}
+
+.price-group summary {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:13px;
+  padding:18px 20px;
+  border-radius:18px;
+  background:#fff8f8;
+  list-style:none;
+  cursor:pointer;
+  font-weight:900;
+  font-size:17px;
+}
+
+.price-group summary::-webkit-details-marker {
+  display:none;
+}
+
+.price-group summary::after {
+  content:"+";
+  font-weight:800;
+  font-size:22px;
+  color:var(--berry);
+}
+
+.price-group[open] summary::after {
+  content:"−";
+}
+
+.price-row {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:15px;
+  padding:18px 20px;
+  border-bottom:1px dashed #e9dfe4;
+}
+
+.price-row:last-child {
+  border-bottom:0;
+}
+
+.price-name {
+  font-weight:700;
+  line-height:1.4;
+}
+
+.price-value {
+  font-weight:1000;
+  white-space:nowrap;
+  color:var(--berry);
+}
+
+.price-note {
+  text-align:center;
+  color:var(--muted);
+  margin:25px auto 0;
+  max-width:640px;
+  font-size:15px;
+  font-weight:600;
+}
+
+.no-results {
+  padding:40px 10px;
+  text-align:center;
+  color:var(--muted);
+  font-weight:700;
+}
+
+.no-results a {
+  color:var(--berry);
+  text-decoration:underline;
+}
+
+.price-cta {
+  text-align:center;
+  margin-top:35px;
+}
+
+/* ЗАПИСЬ */
+
+.booking {
+  background:var(--ink);
+  color:white;
+  padding:65px 55px;
+  border-radius:45px;
+  display:flex;
+  align-items:center;
+  gap:35px;
+  justify-content:space-between;
+  position:relative;
+  overflow:hidden;
+}
+
+.booking h2 {
+  font-size:clamp(34px,4vw,50px);
+  max-width:650px;
+  margin:0 0 15px;
+}
+
+.booking p {
+  color:#e2d6e9;
+  font-weight:600;
+  max-width:550px;
+  font-size:17px;
+}
+
+.booking-content,.booking-action {
+  position:relative;
+  z-index:1;
+}
+
+.booking-action {
+  flex-shrink:0;
+  text-align:center;
+}
+
+.booking-action .btn {
+  font-size:20px;
+  padding:20px 30px;
+}
+
+.booking-action small {
+  display:block;
+  color:#d6c7dc;
+  margin-top:14px;
+  font-weight:700;
+}
+
+.booking-paw {
+  position:absolute;
+  width:200px;
+  height:200px;
+  right:23%;
+  top:-40px;
+  color:white;
+  opacity:.045;
+  transform:rotate(30deg);
+}
+
+/* КОНТАКТЫ */
+
+.contacts-grid {
+  display:grid;
+  grid-template-columns:.8fr 1.2fr;
+  gap:35px;
+  align-items:stretch;
+}
+
+.contact-list {
+  display:flex;
+  flex-direction:column;
+  gap:24px;
+  margin:35px 0;
+}
+
+.contact {
+  display:flex;
+  align-items:center;
+  gap:17px;
+}
+
+.contact-icon {
+  display:grid;
+  place-items:center;
+  border-radius:20px;
+  height:57px;
+  width:57px;
+  flex-shrink:0;
+  background:var(--pink);
+  color:var(--berry);
+}
+
+.contact:nth-child(2) .contact-icon {
+  background:var(--mint);
+  color:var(--green);
+}
+
+.contact:nth-child(3) .contact-icon {
+  background:var(--yellow);
+  color:#976c37;
+}
+
+.contact small {
+  display:block;
+  color:var(--muted);
+  font-weight:700;
+  margin-bottom:3px;
+  font-size:14px;
+}
+
+.contact strong {
+  font-size:18px;
+  font-weight:900;
+  line-height:1.35;
+  display:block;
+}
+
+.contact a:hover {
+  color:var(--berry);
+}
+
+.map {
+  min-height:430px;
+  position:relative;
+  background:var(--mint);
+  border:8px solid white;
+  border-radius:36px;
+  overflow:hidden;
+  box-shadow:var(--shadow);
+}
+
+.map iframe {
+  width:100%;
+  height:100%;
+  position:absolute;
+  inset:0;
+  border:0;
+}
+
+.map-link {
+  display:inline-block;
+  margin-top:17px;
+  font-size:14px;
+  font-weight:800;
+  color:var(--berry);
+  text-decoration:underline;
+  text-underline-offset:4px;
+}
+
+footer {
+  background:#f7efed;
+  padding:35px 0;
+}
+
+.footer-inner {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:25px;
+  flex-wrap:wrap;
+}
+
+footer p {
+  font-size:14px;
+  color:var(--muted);
+  font-weight:700;
+}
+
+.footer-heart {
+  color:var(--berry);
+}
+
+.mobile-call {
+  display:none;
+}
+
+@media(max-width:1050px) {
+  nav {gap:20px}
+  .services-grid {grid-template-columns:repeat(2,1fr)}
+  .hero h1 {font-size:clamp(47px,6vw,65px)}
+  .hero-copy p {font-size:18px}
+  .about-box {padding:45px;gap:35px}
+  .booking {padding:45px 35px}
+  .header-phone {font-size:14px}
+}
+
+@media(max-width:850px) {
+  .menu-toggle {display:flex}
+  nav {
+    display:none;
+    position:absolute;
+    top:76px;
+    left:5%;
+    width:90%;
+    background:white;
+    border:1px solid var(--line);
+    border-radius:24px;
+    padding:25px;
+    flex-direction:column;
+    box-shadow:0 15px 40px #3a2d4315;
+  }
+  nav.open {display:flex}
+  .navbar {height:76px}
+  .header-phone {margin-left:auto}
+  .hero {padding-top:45px}
+  .hero-grid {grid-template-columns:1fr}
+  .hero-copy {text-align:center}
+  .hero h1 {font-size:clamp(48px,9vw,75px)}
+  .hero-copy p {margin:28px auto 0}
+  .hero-actions,.hero-meta {justify-content:center}
+  .hero-art {max-width:550px;margin:auto;width:100%}
+  .section {padding:75px 0}
+  .about-box {grid-template-columns:1fr}
+  .about-illustration {max-width:350px;margin:auto}
+  .booking {flex-direction:column;text-align:center}
+  .contacts-grid {grid-template-columns:1fr}
+  .map {min-height:380px}
+}
+
+@media(max-width:550px) {
+  .container {width:90%}
+  .navbar {gap:10px;height:72px}
+  .logo-text {font-size:22px}
+  .logo-text small {font-size:9px}
+  .logo-icon {width:43px;height:43px;border-radius:15px}
+  .logo-icon svg {width:28px;height:28px}
+  .header-phone {font-size:0;gap:0}
+  .header-phone .icon {width:24px;height:24px}
+  .menu-toggle {width:42px;height:42px}
+  .hero {padding:37px 0 45px}
+  .hero h1 {font-size:clamp(41px,11.5vw,59px);letter-spacing:-2px}
+  .hero-copy p {font-size:17px}
+  .hero-actions {gap:12px}
+  .hero-actions .btn {width:100%}
+  .hero-meta {font-size:13px;gap:13px;margin-top:27px}
+  .hero-art {margin-top:10px}
+  .art-sticker {padding:10px 13px;bottom:6%;border-radius:17px;gap:8px}
+  .art-sticker strong {font-size:14px}
+  .art-sticker small {font-size:11px}
+  .art-sticker .sticker-heart {width:33px;height:33px;border-radius:12px}
+  .ribbon {padding:15px 0}
+  .ribbon-group {font-size:16px;gap:25px;padding-right:25px}
+  .section {padding:60px 0}
+  .section-heading {margin-bottom:30px}
+  .subtitle {font-size:16px}
+  h2 {font-size:36px;letter-spacing:-1px}
+  .services-grid {grid-template-columns:1fr;gap:14px}
+  .service-card {min-height:0;padding:25px;border-radius:27px}
+  .service-icon {width:65px;height:65px;margin-bottom:20px}
+  .about-box {padding:28px 23px;border-radius:32px;gap:20px}
+  .about-box h2 {font-size:34px}
+  .feature {gap:12px}
+  .feature strong {font-size:16px}
+  .feature p {font-size:14px}
+  .price-box {padding:15px;border-radius:25px}
+  .search {padding:14px 12px;border-radius:17px}
+  .search input {font-size:15px}
+  .tabs {gap:7px;margin:17px 0}
+  .tab {padding:10px 13px;font-size:13px}
+  .price-group summary {font-size:15px;padding:14px}
+  .price-row {padding:15px 7px;gap:10px}
+  .price-name,.price-value {font-size:14px}
+  .booking {padding:35px 20px;border-radius:30px;gap:25px}
+  .booking h2 {font-size:32px}
+  .booking p {font-size:16px}
+  .booking-action .btn {font-size:18px;padding:17px 24px}
+  .contact strong {font-size:16px}
+  .map {min-height:320px;border-width:5px}
+  .footer-inner {flex-direction:column;text-align:center}
+  footer {padding-bottom:110px}
+  .mobile-call {
+    display:flex;
+    position:fixed;
+    bottom:15px;
+    left:5%;
+    width:90%;
+    z-index:40;
+    background:var(--ink);
+    color:white;
+    box-shadow:0 8px 30px #392d4340;
+    padding:17px;
+    padding-bottom:max(17px,env(safe-area-inset-bottom));
+  }
+}
+
+@media(prefers-reduced-motion:reduce) {
+  *,*::before,*::after {
+    animation:none!important;
+    transition:none!important;
+    scroll-behavior:auto!important;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- Библиотека иконок -->
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="0" height="0"
+     style="position:absolute;overflow:hidden">
+  <defs>
+    <symbol id="paw" viewBox="0 0 32 32">
+      <g fill="currentColor">
+        <ellipse cx="6" cy="12" rx="3.5" ry="4.8"
+          transform="rotate(-25 6 12)"/>
+        <ellipse cx="12" cy="6" rx="3.5" ry="4.8"
+          transform="rotate(-9 12 6)"/>
+        <ellipse cx="21" cy="6" rx="3.5" ry="4.8"
+          transform="rotate(10 21 6)"/>
+        <ellipse cx="27" cy="12" rx="3.5" ry="4.8"
+          transform="rotate(25 27 12)"/>
+        <path d="M16 13C11 13 5 20 5 25
+          C5 29 9 31 13 29Q16 27 19 29
+          C24 31 28 29 28 25C28 20 21 13 16 13Z"/>
+      </g>
+    </symbol>
+
+    <symbol id="phone" viewBox="0 0 24 24">
+      <path d="M7 3H4Q2 3 3 7Q6 19 17 21
+        Q21 22 21 19V16L16 14L14 16
+        Q10 14 8 10L10 8Z"
+        stroke="currentColor" fill="none" stroke-width="2"
+        stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+
+    <symbol id="pin" viewBox="0 0 24 24">
+      <g stroke="currentColor" stroke-width="2"
+         fill="none" stroke-linejoin="round">
+        <path d="M20 10C20 16 12 22 12 22
+          S4 16 4 10A8 8 0 1 1 20 10Z"/>
+        <circle cx="12" cy="10" r="2.7"/>
+      </g>
+    </symbol>
+
+    <symbol id="clock" viewBox="0 0 24 24">
+      <g fill="none" stroke="currentColor" stroke-width="2"
+         stroke-linecap="round">
+        <circle cx="12" cy="12" r="9"/>
+        <path d="M12 7V12L16 14"/>
+      </g>
+    </symbol>
+
+    <symbol id="heart" viewBox="0 0 24 24">
+      <path d="M12 21L4 13C-3 5 7 0 12 7
+        C17 0 27 5 20 13Z" fill="currentColor"/>
+    </symbol>
+
+    <symbol id="arrow" viewBox="0 0 24 24">
+      <path d="M4 12H20M13 5L20 12L13 19"
+        stroke="currentColor" stroke-width="2"
+        stroke-linecap="round" stroke-linejoin="round"
+        fill="none"/>
+    </symbol>
+
+    <symbol id="search" viewBox="0 0 24 24">
+      <g stroke="currentColor" stroke-width="2" fill="none"
+         stroke-linecap="round">
+        <circle cx="10" cy="10" r="7"/>
+        <path d="M15 15L21 21"/>
+      </g>
+    </symbol>
+
+    <symbol id="menu" viewBox="0 0 24 24">
+      <path d="M4 6H20M4 12H20M4 18H20"
+        stroke="currentColor" stroke-width="2.3"
+        stroke-linecap="round"/>
+    </symbol>
+
+    <symbol id="sparkle" viewBox="0 0 24 24">
+      <path d="M10 3Q10 12 2 13Q10 13 10 22
+        Q11 13 19 13Q11 12 10 3Z M19 2V8M16 5H22"
+        stroke="currentColor" stroke-width="1.8"
+        fill="none" stroke-linejoin="round"
+        stroke-linecap="round"/>
+    </symbol>
+  </defs>
+</svg>
+
+<!-- Шапка -->
+
+<header>
+  <div class="container navbar">
+
+    <a href="#home" class="logo">
+      <span class="logo-icon">
+        <svg><use href="#paw"/></svg>
+      </span>
+      <span class="logo-text">
+        Дог Пойнт
+        <small>Груминг-салон</small>
+      </span>
+    </a>
+
+    <nav id="navigation">
+      <a href="#services">Услуги</a>
+      <a href="#about">О нас</a>
+      <a href="#prices">Цены</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+
+    <a class="header-phone" href="tel:+79857486309"
+       aria-label="Позвонить +7 985 748-63-09">
+      <svg class="icon"><use href="#phone"/></svg>
+      +7 (985) 748-63-09
+    </a>
+
+    <button class="menu-toggle" id="menuButton"
+      aria-label="Открыть меню" aria-expanded="false"
+      aria-controls="navigation">
+      <svg class="icon"><use href="#menu"/></svg>
+    </button>
+
+  </div>
+</header>
+
+<main>
+
+<!-- Первый экран -->
+
+<section class="hero" id="home">
+  <div class="container hero-grid">
+
+    <div class="hero-copy">
+
+      <span class="eyebrow">
+        <svg class="icon"><use href="#paw"/></svg>
+        Груминг-салон в Москве
+      </span>
+
+      <h1>
+        Красота<br>
+        от носика<br>
+        <em>
+          до хвоста!
+          <svg class="underline" viewBox="0 0 340 18"
+               preserveAspectRatio="none">
+            <path d="M4 14Q150 -5 335 8"
+              fill="none" stroke="#f4b0c4"
+              stroke-width="7" stroke-linecap="round"/>
+          </svg>
+        </em>
+      </h1>
+
+      <p>
+        Стрижём, моем, вычёсываем и наводим красоту.
+        Всё, чтобы ваш любимый хвостик выглядел
+        и чувствовал себя прекрасно.
+      </p>
+
+      <div class="hero-actions">
+        <a href="tel:+79857486309" class="btn btn-dark">
+          <svg class="icon"><use href="#paw"/></svg>
+          Записать хвостика
+        </a>
+        <a href="#prices" class="btn btn-light">
+          Смотреть цены
+          <svg class="icon"><use href="#arrow"/></svg>
+        </a>
+      </div>
+
+      <div class="hero-meta">
+        <span>
+          <svg class="icon"><use href="#clock"/></svg>
+          Ежедневно 11:00–20:00
+        </span>
+        <span>
+          <svg class="icon"><use href="#pin"/></svg>
+          Зелёный проспект, 66
+        </span>
+      </div>
+
+    </div>
+
+    <!-- Авторская векторная иллюстрация -->
+
+    <div class="hero-art">
+      <svg viewBox="0 0 560 560"
+           xmlns="http://www.w3.org/2000/svg"
+           role="img"
+           aria-label="Милая собачка в мятной ванной с мыльными пузырями">
+
+        <defs>
+          <linearGradient id="tub" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#b9e9d9"/>
+            <stop offset="1" stop-color="#8cd4c1"/>
+          </linearGradient>
+          <linearGradient id="fur" x1="0" y1="0" x2="0.3" y2="1">
+            <stop offset="0" stop-color="#fffdf6"/>
+            <stop offset="1" stop-color="#ffedcf"/>
+          </linearGradient>
+        </defs>
+
+        <!-- Фоновое пятно -->
+        <path d="M85 155C115 53 243 19 353 47
+          C465 76 540 159 521 284
+          C510 395 453 500 321 507
+          C196 523 59 449 40 318
+          Q26 227 85 155Z" fill="#ffdfeb"/>
+
+        <circle cx="108" cy="118" r="21" fill="#ffecc2"/>
+        <circle cx="471" cy="398" r="31" fill="#ffedc2"/>
+
+        <g fill="#fff9f5" opacity=".9">
+          <circle cx="108" cy="260" r="10"/>
+          <circle cx="432" cy="181" r="7"/>
+          <circle cx="152" cy="399" r="16"/>
+        </g>
+
+        <!-- Звёздочки -->
+        <g fill="#efac55">
+          <path d="M86 157Q86 183 62 183
+            Q86 185 86 207Q88 184 110 183
+            Q88 182 86 157Z"/>
+          <path d="M465 95Q465 114 448 114
+            Q465 116 465 134Q467 116 484 114
+            Q467 112 465 95Z"/>
+          <path d="M499 268Q499 280 485 282
+            Q499 283 499 296Q501 283 514 282
+            Q501 280 499 268Z"/>
+        </g>
+
+        <!-- Пузырики -->
+        <g stroke="#fff" stroke-width="3" fill="#ffffff55">
+          <g class="bubble">
+            <circle cx="147" cy="84" r="28"/>
+            <path d="M130 81Q134 67 145 67"
+              stroke-linecap="round" fill="none"/>
+          </g>
+          <g class="bubble">
+            <circle cx="441" cy="211" r="31"/>
+            <path d="M424 203Q428 192 440 192"
+              fill="none" stroke-linecap="round"/>
+          </g>
+          <g class="bubble">
+            <circle cx="77" cy="298" r="21"/>
+            <path d="M65 294Q66 286 76 285"
+              fill="none" stroke-linecap="round"/>
+          </g>
+          <circle class="bubble" cx="400" cy="79" r="15"/>
+          <circle class="bubble" cx="106" cy="231" r="12"/>
+          <circle class="bubble" cx="474" cy="323" r="14"/>
+        </g>
+
+        <ellipse cx="284" cy="483" rx="180" ry="22"
+          fill="#cb879e" opacity=".15"/>
+
+        <!-- Ножки ванной -->
+        <g fill="#92c8ba" stroke="#568f80" stroke-width="4">
+          <rect x="158" y="444" width="41" height="40" rx="15"/>
+          <rect x="365" y="444" width="41" height="40" rx="15"/>
+        </g>
+
+        <!-- Ванна -->
+        <path d="M93 339L121 418
+          Q136 465 191 466H373
+          Q427 465 441 419L468 339Z"
+          fill="url(#tub)" stroke="#568f80"
+          stroke-width="5" stroke-linejoin="round"/>
+
+        <path d="M136 376Q144 431 196 434"
+          fill="none" stroke="#d7fff1"
+          stroke-width="10" stroke-linecap="round"/>
+
+        <g transform="translate(252 384) rotate(-12)"
+           color="#e2fff3" opacity=".9">
+          <use href="#paw" width="58" height="58"/>
+        </g>
+
+        <!-- Туловище -->
+        <path d="M172 351Q159 263 229 250H323
+          Q402 272 389 350Z"
+          fill="url(#fur)" stroke="#885d45" stroke-width="4"/>
+
+        <!-- Ушки -->
+        <path d="M209 145C164 101 134 124 117 172
+          C95 237 117 289 150 287
+          Q190 285 213 211Z"
+          fill="#c78a5d" stroke="#885d45" stroke-width="5"/>
+
+        <path d="M348 144C390 106 428 128 445 176
+          C467 238 445 293 410 288
+          Q370 285 345 210Z"
+          fill="#c78a5d" stroke="#885d45" stroke-width="5"/>
+
+        <path d="M149 164Q125 199 139 245M413 166Q438 200 423 248"
+          stroke="#ab6d49" stroke-width="8"
+          stroke-linecap="round" fill="none"/>
+
+        <!-- Голова -->
+        <path d="M178 181
+          C159 154 188 125 216 129
+          C222 98 255 88 276 109
+          C294 84 329 98 337 125
+          C373 115 395 149 381 174
+          C406 197 398 228 382 239
+          C400 273 366 303 339 301
+          C323 324 297 322 279 313
+          C255 330 225 317 214 300
+          C180 305 155 275 170 248
+          C147 228 153 195 178 181Z"
+          fill="url(#fur)" stroke="#885d45"
+          stroke-width="5" stroke-linejoin="round"/>
+
+        <!-- Глазки -->
+        <ellipse cx="224" cy="209" rx="14" ry="17" fill="#423143"/>
+        <ellipse cx="337" cy="209" rx="14" ry="17" fill="#423143"/>
+        <circle cx="229" cy="203" r="5" fill="white"/>
+        <circle cx="342" cy="203" r="5" fill="white"/>
+
+        <path d="M207 184Q221 173 236 182
+          M325 182Q338 173 353 184"
+          stroke="#b9815a" stroke-width="5"
+          fill="none" stroke-linecap="round"/>
+
+        <!-- Румянец -->
+        <ellipse cx="201" cy="242" rx="21" ry="11" fill="#f9b1ae" opacity=".8"/>
+        <ellipse cx="360" cy="242" rx="21" ry="11" fill="#f9b1ae" opacity=".8"/>
+
+        <!-- Мордочка -->
+        <ellipse cx="280" cy="254" rx="62" ry="42" fill="#fffaf0"/>
+
+        <!-- Язычок -->
+        <path d="M264 264V282Q264 304 280 304
+          Q296 304 296 282V264Z"
+          fill="#f58ea0" stroke="#694047" stroke-width="4"/>
+        <path d="M280 280V296" stroke="#d26b84"
+          stroke-width="3" stroke-linecap="round"/>
+
+        <!-- Нос -->
+        <path d="M260 233Q280 225 300 233
+          Q302 244 280 251Q258 244 260 233Z"
+          fill="#45313a"/>
+        <ellipse cx="271" cy="235" rx="6" ry="3" fill="#ffffff66"/>
+        <path d="M280 249V258Q265 278 246 260
+          M280 258Q297 278 315 260"
+          stroke="#573b3c" stroke-width="4"
+          stroke-linecap="round" fill="none"/>
+
+        <!-- Пена на голове -->
+        <g fill="#fff" stroke="#d5e8ed" stroke-width="3">
+          <path d="M219 136Q201 110 229 99
+            Q219 71 250 68Q268 44 290 67
+            Q327 58 329 90Q355 107 335 132
+            Q318 148 297 137
+            Q275 155 253 137Q231 145 219 136Z"/>
+          <circle cx="227" cy="65" r="13"/>
+          <circle cx="340" cy="62" r="9"/>
+        </g>
+        <path d="M239 111Q246 97 259 101M286 91Q302 87 305 101"
+          stroke="#c3e2ed" stroke-width="4"
+          stroke-linecap="round" fill="none"/>
+
+        <!-- Пена в ванной -->
+        <g fill="white" stroke="#c8e7e8" stroke-width="3">
+          <path d="M90 340Q64 313 99 298
+            Q93 268 122 270Q140 245 159 268
+            Q185 252 196 285Q223 282 232 304
+            Q250 288 272 307Q301 288 323 305
+            Q345 274 372 285Q386 255 412 269
+            Q444 252 451 284Q486 282 475 313
+            Q496 339 468 349Z"/>
+        </g>
+
+        <!-- Бортик -->
+        <rect x="80" y="328" width="399" height="38" rx="19"
+          fill="#d2f6e9" stroke="#568f80" stroke-width="5"/>
+        <path d="M104 341H451" stroke="#f4fffa"
+          stroke-width="5" stroke-linecap="round"/>
+
+        <!-- Лапки -->
+        <g fill="url(#fur)" stroke="#885d45" stroke-width="4">
+          <path d="M171 317Q177 295 200 303
+            Q223 292 232 317L229 344
+            Q223 362 204 355Q186 364 174 347Z"/>
+          <path d="M330 317Q336 295 359 303
+            Q382 292 391 317L388 344
+            Q382 362 363 355Q345 364 333 347Z"/>
+        </g>
+        <g fill="none" stroke="#c69b79" stroke-width="3"
+           stroke-linecap="round">
+          <path d="M191 336V351M211 336V351
+            M350 336V351M370 336V351"/>
+        </g>
+
+        <!-- Уточка -->
+        <g class="floating">
+          <path d="M408 309Q388 315 392 337
+            Q403 356 437 348
+            Q466 345 467 317Q451 326 441 318
+            Q434 303 408 309Z"
+            fill="#ffcf58" stroke="#d4933d" stroke-width="3"/>
+          <circle cx="413" cy="300" r="21"
+            fill="#ffdb69" stroke="#d4933d" stroke-width="3"/>
+          <path d="M395 298L379 303L395 310Z"
+            fill="#f29550" stroke="#d67b3b" stroke-width="2"/>
+          <circle cx="407" cy="295" r="3.8" fill="#4c3840"/>
+          <path d="M421 329Q438 320 446 330"
+            fill="none" stroke="#e8a641" stroke-width="3"
+            stroke-linecap="round"/>
+        </g>
+
+        <!-- Сердечки -->
+        <g fill="#eb8da9">
+          <path d="M386 95C368 81 371 65 386 72
+            Q401 63 402 77Q403 85 386 95Z"/>
+          <path d="M106 384C84 366 87 349 104 357
+            Q122 347 125 363Q126 373 106 384Z"/>
+        </g>
+
+      </svg>
+
+      <div class="art-sticker">
+        <span class="sticker-heart">
+          <svg class="icon"><use href="#heart"/></svg>
+        </span>
+        <span>
+          <strong>С любовью</strong>
+          <small>к каждому хвостику</small>
+        </span>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- Бегущая строка -->
+
+<div class="ribbon" aria-hidden="true">
+  <div class="ribbon-track">
+    <div class="ribbon-group" id="ribbonContent">
+      <span>Пушистые и счастливые</span>
+      <svg class="icon"><use href="#paw"/></svg>
+      <span>Красивые стрижки</span>
+      <svg class="icon"><use href="#paw"/></svg>
+      <span>Чистые лапки</span>
+      <svg class="icon"><use href="#paw"/></svg>
+      <span>Мокрые носики</span>
+      <svg class="icon"><use href="#paw"/></svg>
+      <span>Виляющие хвостики</span>
+      <svg class="icon"><use href="#paw"/></svg>
+    </div>
+  </div>
+</div>
+
+<!-- Услуги -->
+
+<section class="section" id="services">
+  <div class="container">
+
+    <div class="section-heading">
+      <span class="eyebrow">
+        <svg class="icon"><use href="#sparkle"/></svg>
+        Наши услуги
+      </span>
+      <h2>Что будем делать?</h2>
+      <p class="subtitle">
+        От аккуратной стрижки до полного преображения
+        вашего четвероногого друга.
+      </p>
+    </div>
+
+    <div class="services-grid">
+
+      <button class="service-card" data-category="cut">
+        <span class="service-icon">
+          <svg viewBox="0 0 48 48" fill="none" stroke="#a94b6b"
+            stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="35" r="7"/>
+            <circle cx="34" cy="35" r="7"/>
+            <path d="M17 30L39 6M29 30L8 6"/>
+            <circle cx="23" cy="23" r="2" fill="#a94b6b"/>
+          </svg>
+        </span>
+        <h3>Стрижка</h3>
+        <p>
+          Подберём красивую форму с учётом породы
+          и особенностей шерсти.
+        </p>
+        <span class="service-bottom">
+          от 2 500 ₽
+          <span class="arrow-circle">
+            <svg class="icon"><use href="#arrow"/></svg>
+          </span>
+        </span>
+      </button>
+
+      <button class="service-card" data-category="care">
+        <span class="service-icon">
+          <svg viewBox="0 0 48 48" fill="none" stroke="#357361"
+            stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M5 24H43L39 35Q38 39 32 39H16Q10 39 9 35Z"/>
+            <path d="M13 39V43M35 39V43M4 24H44"/>
+            <path d="M10 24V11Q10 5 16 5Q22 5 22 11"/>
+            <path d="M17 12H27"/>
+            <circle cx="32" cy="18" r="4"/>
+            <circle cx="40" cy="9" r="3"/>
+          </svg>
+        </span>
+        <h3>Комплексный уход</h3>
+        <p>
+          Уходовые процедуры для чистой шерсти
+          и ухоженного внешнего вида.
+        </p>
+        <span class="service-bottom">
+          от 2 400 ₽
+          <span class="arrow-circle">
+            <svg class="icon"><use href="#arrow"/></svg>
+          </span>
+        </span>
+      </button>
+
+      <button class="service-card" data-category="trim">
+        <span class="service-icon">
+          <svg viewBox="0 0 48 48" fill="none" stroke="#a87536"
+            stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+            <g transform="rotate(-35 24 24)">
+              <rect x="8" y="5" width="32" height="22" rx="6"/>
+              <path d="M14 10V21M21 10V21M28 10V21M35 10V21"/>
+              <rect x="20" y="27" width="8" height="17" rx="4"/>
+            </g>
+          </svg>
+        </span>
+        <h3>Тримминг</h3>
+        <p>
+          Специальный уход за жёсткой шерстью
+          терьеров и других пород.
+        </p>
+        <span class="service-bottom">
+          от 3 300 ₽
+          <span class="arrow-circle">
+            <svg class="icon"><use href="#arrow"/></svg>
+          </span>
+        </span>
+      </button>
+
+      <button class="service-card" data-category="shed">
+        <span class="service-icon">
+          <svg viewBox="0 0 48 48" fill="none" stroke="#8261ad"
+            stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M5 16H28Q38 16 35 9Q31 3 25 8"/>
+            <path d="M4 25H37Q46 25 42 18"/>
+            <path d="M10 34H27Q34 34 31 41Q27 46 22 40"/>
+            <path d="M12 5V11M9 8H15M38 32V40M34 36H42"/>
+          </svg>
+        </span>
+        <h3>Экспресс-линька</h3>
+        <p>
+          Помогаем избавиться от лишнего подшёрстка.
+          Меньше шерсти дома — больше обнимашек!
+        </p>
+        <span class="service-bottom">
+          от 4 000 ₽
+          <span class="arrow-circle">
+            <svg class="icon"><use href="#arrow"/></svg>
+          </span>
+        </span>
+      </button>
+
+    </div>
+  </div>
+</section>
+
+<!-- О нас -->
+
+<section id="about">
+  <div class="container">
+    <div class="about-box">
+
+      <div class="about-illustration">
+        <svg viewBox="0 0 400 400" role="img"
+          aria-label="Счастливый нарисованный щенок с бантиком">
+
+          <circle cx="200" cy="200" r="170" fill="#fffaf2"/>
+
+          <g transform="rotate(-7 200 200)">
+            <path d="M102 143Q48 103 41 178
+              Q29 248 81 263Q113 260 123 214Z"
+              fill="#bd7a55" stroke="#82523e" stroke-width="5"/>
+
+            <path d="M298 143Q352 103 359 178
+              Q371 248 319 263Q287 260 277 214Z"
+              fill="#bd7a55" stroke="#82523e" stroke-width="5"/>
+
+            <path d="M104 140Q120 85 174 88
+              Q200 63 230 89Q278 84 299 139
+              Q347 220 291 277
+              Q200 345 109 277Q53 221 104 140Z"
+              fill="#f6c991" stroke="#82523e" stroke-width="5"/>
+
+            <path d="M186 91Q164 133 179 167
+              Q164 203 145 225Q96 265 156 293
+              Q200 314 244 293Q303 262 255 225
+              Q225 194 221 163Q234 128 215 88Z"
+              fill="#fff4de"/>
+
+            <path d="M127 191Q147 163 166 191
+              M234 191Q253 163 273 191"
+              fill="none" stroke="#493039" stroke-width="9"
+              stroke-linecap="round"/>
+
+            <ellipse cx="123" cy="217" rx="20" ry="10" fill="#f09e9f"/>
+            <ellipse cx="277" cy="217" rx="20" ry="10" fill="#f09e9f"/>
+
+            <path d="M181 219Q200 210 219 219
+              Q221 232 200 240Q179 232 181 219Z"
+              fill="#493039"/>
+
+            <path d="M178 250Q200 259 222 250
+              V264Q222 286 200 286Q178 286 178 264Z"
+              fill="#ef92a4" stroke="#643b43" stroke-width="4"/>
+
+            <path d="M200 239V247Q181 265 165 247
+              M200 247Q219 265 235 247"
+              stroke="#493039" stroke-width="4"
+              stroke-linecap="round" fill="none"/>
+
+            <!-- Бантик -->
+            <path d="M198 316Q131 273 139 325
+              Q140 361 198 329Q266 367 263 320
+              Q259 284 198 316Z"
+              fill="#f498b5" stroke="#b8557b" stroke-width="4"/>
+            <rect x="185" y="307" width="33" height="33"
+              rx="12" fill="#ffd2df" stroke="#b8557b" stroke-width="4"/>
+          </g>
+
+          <g fill="#df779a">
+            <path d="M60 97C8 64 48 33 60 59
+              C76 31 113 68 60 97Z"/>
+            <path d="M323 92C283 65 312 41 323 62
+              C337 41 367 69 323 92Z"/>
+          </g>
+
+          <g fill="#efb657">
+            <path d="M65 284Q65 308 43 308
+              Q65 310 65 334Q67 310 89 308
+              Q67 306 65 284Z"/>
+            <path d="M332 278Q332 296 314 297
+              Q332 298 332 317Q334 298 352 297
+              Q334 296 332 278Z"/>
+          </g>
+        </svg>
+      </div>
+
+      <div>
+        <span class="eyebrow">
+          <svg class="icon"><use href="#heart"/></svg>
+          О Дог Пойнт
+        </span>
+
+        <h2>Здесь любят<br>мокрые носики</h2>
+
+        <p class="subtitle">
+          Для нас собака — это не просто питомец,
+          а полноценный член семьи. Поэтому в уходе
+          так важны внимание, терпение и забота.
+        </p>
+
+        <div class="features">
+
+          <div class="feature">
+            <div class="feature-icon">
+              <svg class="icon"><use href="#heart"/></svg>
+            </div>
+            <div>
+              <strong>Бережный подход</strong>
+              <p>Учитываем характер и настроение вашего любимца.</p>
+            </div>
+          </div>
+
+          <div class="feature">
+            <div class="feature-icon">
+              <svg class="icon"><use href="#sparkle"/></svg>
+            </div>
+            <div>
+              <strong>Красота в деталях</strong>
+              <p>Подбираем уход с учётом породы и типа шерсти.</p>
+            </div>
+          </div>
+
+          <div class="feature">
+            <div class="feature-icon">
+              <svg class="icon"><use href="#clock"/></svg>
+            </div>
+            <div>
+              <strong>Работаем каждый день</strong>
+              <p>Ждём вас с 11:00 до 20:00, в том числе в выходные.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Прайс-лист -->
+
+<section class="section" id="prices">
+  <div class="container">
+
+    <div class="section-heading">
+      <span class="eyebrow">
+        <svg class="icon"><use href="#paw"/></svg>
+        Прайс-лист
+      </span>
+      <h2>Сколько стоит красота?</h2>
+      <p class="subtitle">
+        Найдите породу своего хвостика или выберите
+        интересующую услугу.
+      </p>
+    </div>
+
+    <div class="price-box">
+
+      <label class="search">
+        <svg class="icon"><use href="#search"/></svg>
+        <input type="search" id="priceSearch"
+          placeholder="Например, йорк или бишон..."
+          aria-label="Поиск по породе и услуге">
+      </label>
+
+      <div class="tabs" id="priceTabs">
+        <button class="tab active" data-filter="all"
+          aria-pressed="true">Все услуги</button>
+        <button class="tab" data-filter="cut"
+          aria-pressed="false">Стрижка</button>
+        <button class="tab" data-filter="care"
+          aria-pressed="false">Комплексный уход</button>
+        <button class="tab" data-filter="trim"
+          aria-pressed="false">Тримминг</button>
+        <button class="tab" data-filter="shed"
+          aria-pressed="false">Экспресс-линька</button>
+      </div>
+
+      <div id="priceList" aria-live="polite"></div>
+
+    </div>
+
+    <p class="price-note">
+      Точную стоимость и состав процедур уточняйте при записи.
+      Не нашли свою породу? Позвоните нам — обсудим уход
+      для вашего питомца.
+    </p>
+
+    <div class="price-cta">
+      <a class="btn btn-dark" href="tel:+79857486309">
+        <svg class="icon"><use href="#phone"/></svg>
+        Уточнить стоимость
+      </a>
+    </div>
+
+  </div>
+</section>
+
+<!-- Призыв к записи -->
+
+<section>
+  <div class="container">
+    <div class="booking">
+
+      <svg class="booking-paw"><use href="#paw"/></svg>
+
+      <div class="booking-content">
+        <h2>Пора наводить красоту?</h2>
+        <p>
+          Позвоните нам, расскажите о своём хвостике
+          и выберите удобное время для визита.
+        </p>
+      </div>
+
+      <div class="booking-action">
+        <a class="btn btn-pink" href="tel:+79857486309">
+          <svg class="icon"><use href="#phone"/></svg>
+          +7 (985) 748-63-09
+        </a>
+        <small>Запись ежедневно с 11:00 до 20:00</small>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Контакты -->
+
+<section class="section" id="contacts">
+  <div class="container contacts-grid">
+
+    <div>
+      <span class="eyebrow">
+        <svg class="icon"><use href="#pin"/></svg>
+        Контакты
+      </span>
+
+      <h2>Ждём вас<br>в гости!</h2>
+
+      <div class="contact-list">
+
+        <div class="contact">
+          <span class="contact-icon">
+            <svg class="icon"><use href="#pin"/></svg>
+          </span>
+          <div>
+            <small>Наш адрес</small>
+            <strong>
+              Москва, Зелёный проспект,<br>
+              дом 66, корпус 1
+            </strong>
+          </div>
+        </div>
+
+        <div class="contact">
+          <span class="contact-icon">
+            <svg class="icon"><use href="#clock"/></svg>
+          </span>
+          <div>
+            <small>Режим работы</small>
+            <strong>Ежедневно, 11:00–20:00</strong>
+          </div>
+        </div>
+
+        <div class="contact">
+          <span class="contact-icon">
+            <svg class="icon"><use href="#phone"/></svg>
+          </span>
+          <div>
+            <small>Телефон для записи</small>
+            <strong>
+              <a href="tel:+79857486309">
+                +7 (985) 748-63-09
+              </a>
+            </strong>
+          </div>
+        </div>
+
+      </div>
+
+      <a class="btn btn-dark"
+         href="https://yandex.ru/maps/?rtext=~55.750103%2C37.823196&rtt=auto"
+         target="_blank" rel="noopener">
+        <svg class="icon"><use href="#pin"/></svg>
+        Построить маршрут
+      </a>
+
+      <br>
+
+      <a class="map-link"
+        href="https://yandex.ru/maps/org/dog_poynt/230516328353/"
+        target="_blank" rel="noopener">
+        Фотографии и отзывы на Яндекс Картах ↗
+      </a>
+    </div>
+
+    <div class="map">
+      <iframe
+        title="Дог Пойнт на Яндекс Картах"
+        loading="lazy"
+        src="https://yandex.ru/map-widget/v1/?ll=37.823196%2C55.750103&amp;z=17&amp;pt=37.823196%2C55.750103%2Cpm2rdm">
+      </iframe>
+    </div>
+
+  </div>
+</section>
+
+</main>
+
+<!-- Подвал -->
+
+<footer>
+  <div class="container footer-inner">
+
+    <a href="#home" class="logo">
+      <span class="logo-icon">
+        <svg><use href="#paw"/></svg>
+      </span>
+      <span class="logo-text">
+        Дог Пойнт
+        <small>Груминг-салон</small>
+      </span>
+    </a>
+
+    <p>
+      © <span id="year"></span> Дог Пойнт. Москва.
+    </p>
+
+    <p>
+      С любовью к вашим хвостикам
+      <span class="footer-heart">♥</span>
+    </p>
+
+  </div>
+</footer>
+
+<!-- Постоянная кнопка записи на мобильных -->
+
+<a href="tel:+79857486309" class="btn mobile-call">
+  <svg class="icon"><use href="#paw"/></svg>
+  Записать хвостика
+</a>
+
+<script>
+
+// Прайс-лист из карточки организации.
+// Цены и услуги можно менять прямо здесь.
+
+const prices = [
+  {
+    title:"Йоркширский терьер — полный комплекс",
+    category:"cut",
+    keywords:"йорк йорки йоркшир",
+    rows:[
+      ["До 3 кг","2 500 ₽"],
+      ["От 3 до 5 кг","2 700 ₽"],
+      ["От 5 до 7 кг","2 900 ₽"]
+    ]
+  },
+  {
+    title:"Мальтийская болонка — полный комплекс",
+    category:"cut",
+    keywords:"мальтезе мальтеза болонка",
+    rows:[
+      ["Мальтезе до 3 кг","2 700 ₽"],
+      ["Мальтезе 3–5 кг","2 800 ₽"],
+      ["Мальтезе 5–7 кг","от 2 900 ₽"]
+    ]
+  },
+  {
+    title:"Пекинес",
+    category:"cut",
+    keywords:"пекинес",
+    rows:[
+      ["До 3 кг","2 800 ₽"],
+      ["От 3 до 5 кг","2 900 ₽"],
+      ["От 5 до 7 кг","3 000 ₽"]
+    ]
+  },
+  {
+    title:"Ши-тцу — полный комплекс",
+    category:"cut",
+    keywords:"шитцу ши тцу",
+    rows:[
+      ["До 3 кг","2 900 ₽"],
+      ["От 3 до 5 кг","3 000 ₽"],
+      ["От 5 до 7 кг","от 3 100 ₽"]
+    ]
+  },
+  {
+    title:"Бишон фризе",
+    category:"cut",
+    keywords:"бишон фризе",
+    rows:[
+      ["Стрижка машинкой","3 500 ₽"],
+      ["Стрижка ножницами","5 000 ₽"]
+    ]
+  },
+  {
+    title:"Спаниели",
+    category:"cut",
+    keywords:"спаниель спаниеля",
+    rows:[
+      ["Английский спаниель","от 2 700 ₽"],
+      ["Американский спаниель","от 3 100 ₽"],
+      ["Спрингер-спаниель","от 3 700 ₽"],
+      ["Кавалер-кинг-чарльз-спаниель","2 700–3 700 ₽"]
+    ]
+  },
+  {
+    title:"Папильон и японский хин — полный комплекс",
+    category:"cut",
+    keywords:"папийон папильон хин",
+    rows:[
+      ["Папильон / японский хин","от 2 600 ₽"]
+    ]
+  },
+  {
+    title:"Комплексный уход",
+    category:"care",
+    keywords:"уход комплекс",
+    rows:[
+      ["Гладкошёрстный джек-рассел-терьер","2 400 ₽"],
+      ["Чихуахуа","2 500 ₽"],
+      ["Русский той","2 500 ₽"]
+    ]
+  },
+  {
+    title:"Тримминг",
+    category:"trim",
+    keywords:"тримминг триминг",
+    rows:[
+      ["Скотч-терьер","от 4 000 ₽"],
+      ["Джек-рассел-терьер","от 3 300 ₽"],
+      ["Вест-хайленд-уайт-терьер","3 900 ₽"],
+      ["Норвич-терьер","3 700–4 700 ₽"]
+    ]
+  },
+  {
+    title:"Экспресс-линька",
+    category:"shed",
+    keywords:"линька экспресс вычесывание",
+    rows:[
+      ["Голден-ретривер","от 4 700 ₽"],
+      ["Австралийский хилер","4 000 ₽"]
+    ]
+  }
+];
+
+const categoryNames = {
+  cut:"стрижка",
+  care:"комплексный уход",
+  trim:"тримминг",
+  shed:"экспресс линька"
+};
+
+let activeCategory = "all";
+
+const searchInput = document.getElementById("priceSearch");
+const priceList = document.getElementById("priceList");
+const tabs = document.querySelectorAll(".tab");
+
+function normalize(value) {
+  return value.toLowerCase()
+    .replace(/ё/g,"е")
+    .replace(/[^а-яa-z0-9]/gi,"");
+}
+
+function renderPrices() {
+  const query = normalize(searchInput.value);
+
+  priceList.replaceChildren();
+  let visibleGroups = 0;
+
+  prices.forEach(group => {
+    if (
+      activeCategory !== "all" &&
+      group.category !== activeCategory
+    ) return;
+
+    const groupText = normalize(
+      group.title + " " +
+      group.keywords + " " +
+      categoryNames[group.category]
+    );
+
+    const matchingRows = group.rows.filter(row =>
+      !query ||
+      groupText.includes(query) ||
+      normalize(row[0]).includes(query)
+    );
+
+    if (!matchingRows.length) return;
+
+    const details = document.createElement("details");
+    details.className = "price-group";
+
+    details.open =
+      Boolean(query) ||
+      activeCategory !== "all" ||
+      visibleGroups < 2;
+
+    const summary = document.createElement("summary");
+    summary.textContent = group.title;
+
+    details.appendChild(summary);
+
+    matchingRows.forEach(([name,price]) => {
+      const row = document.createElement("div");
+      row.className = "price-row";
+
+      const nameEl = document.createElement("span");
+      nameEl.className = "price-name";
+      nameEl.textContent = name;
+
+      const priceEl = document.createElement("span");
+      priceEl.className = "price-value";
+      priceEl.textContent = price;
+
+      row.append(nameEl,priceEl);
+      details.appendChild(row);
+    });
+
+    priceList.appendChild(details);
+    visibleGroups++;
+  });
+
+  if (!visibleGroups) {
+    priceList.innerHTML = `
+      <div class="no-results">
+        <div style="font-size:38px">🐾</div>
+        Такую породу пока не нашли.<br>
+        <a href="tel:+79857486309">
+          Позвоните нам, чтобы уточнить стоимость
+        </a>
+      </div>
+    `;
+  }
+}
+
+function selectCategory(category) {
+  activeCategory = category;
+
+  tabs.forEach(tab => {
+    const isActive = tab.dataset.filter === category;
+    tab.classList.toggle("active",isActive);
+    tab.setAttribute("aria-pressed",String(isActive));
+  });
+
+  renderPrices();
+}
+
+tabs.forEach(tab => {
+  tab.addEventListener("click",() => {
+    searchInput.value = "";
+    selectCategory(tab.dataset.filter);
+  });
+});
+
+searchInput.addEventListener("input",renderPrices);
+
+document.querySelectorAll(".service-card").forEach(card => {
+  card.addEventListener("click",() => {
+    searchInput.value = "";
+    selectCategory(card.dataset.category);
+
+    document.getElementById("prices")
+      .scrollIntoView({block:"start"});
+  });
+});
+
+renderPrices();
+
+// Мобильное меню
+
+const menuButton = document.getElementById("menuButton");
+const navigation = document.getElementById("navigation");
+
+function closeMenu() {
+  navigation.classList.remove("open");
+  menuButton.setAttribute("aria-expanded","false");
+}
+
+menuButton.addEventListener("click",() => {
+  const open = navigation.classList.toggle("open");
+  menuButton.setAttribute("aria-expanded",String(open));
+});
+
+navigation.querySelectorAll("a").forEach(link => {
+  link.addEventListener("click",closeMenu);
+});
+
+document.addEventListener("click",event => {
+  if (!navigation.contains(event.target) &&
+      !menuButton.contains(event.target)) {
+    closeMenu();
+  }
+});
+
+document.addEventListener("keydown",event => {
+  if (event.key === "Escape") closeMenu();
+});
+
+// Бесшовная бегущая строка
+
+const ribbon = document.getElementById("ribbonContent");
+const ribbonCopy = ribbon.cloneNode(true);
+ribbonCopy.removeAttribute("id");
+ribbon.parentElement.appendChild(ribbonCopy);
+
+// Автоматический год
+
+document.getElementById("year").textContent =
+  new Date().getFullYear();
+
+</script>
+
+</body>
+</html>
