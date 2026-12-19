@@ -1,0 +1,3765 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Dog Corleone — груминг-салон в Москве</title>
+
+<meta name="description"
+      content="Dog Corleone — груминг собак и кошек в Москве. Комплексный уход, стрижки, гигиенические процедуры. Плотников переулок, 2/8. Ежедневно с 10:00 до 22:00.">
+
+<meta name="theme-color" content="#f8f5ed">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;0,700;0,800;1,500;1,600;1,700&display=swap"
+      rel="stylesheet">
+
+<script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Dog Corleone",
+    "telephone": "+79802026444",
+    "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Плотников переулок, 2/8",
+        "addressLocality": "Москва",
+        "addressCountry": "RU"
+    },
+    "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 55.744089,
+        "longitude": 37.588766
+    },
+    "openingHours": "Mo-Su 10:00-22:00"
+}
+</script>
+
+<style>
+
+:root {
+    --bg: #f8f5ed;
+    --green: #233e32;
+    --green-light: #dbe2d5;
+    --red: #963e36;
+    --red-light: #efd8cf;
+    --gold: #c7a76d;
+    --cream: #f0e8d8;
+    --dark: #242b24;
+    --gray: #74766c;
+    --white: #ffffff;
+    --border: #243e3222;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 110px;
+}
+
+body {
+    font-family: 'Onest', sans-serif;
+    background: var(--bg);
+    color: var(--dark);
+    overflow-x: hidden;
+}
+
+::selection {
+    color: white;
+    background: var(--red);
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+button, input, select, textarea {
+    font: inherit;
+}
+
+button {
+    cursor: pointer;
+    border: 0;
+}
+
+img {
+    width: 100%;
+    display: block;
+    object-fit: cover;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+.container {
+    width: min(1320px, 89%);
+    margin: auto;
+}
+
+.section {
+    padding: 110px 0;
+}
+
+h1, h2 {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-weight: 600;
+    line-height: 1.06;
+    letter-spacing: -.045em;
+}
+
+h2 {
+    font-size: clamp(42px, 5vw, 75px);
+}
+
+h1 em, h2 em {
+    font-weight: 500;
+    color: var(--red);
+}
+
+h3 {
+    letter-spacing: -.6px;
+}
+
+p {
+    line-height: 1.7;
+}
+
+.eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    text-transform: uppercase;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 23px;
+}
+
+.eyebrow::before {
+    content: "";
+    width: 30px;
+    height: 1px;
+    background: var(--gold);
+}
+
+.section-head {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 40px;
+    margin-bottom: 50px;
+}
+
+.section-head p {
+    max-width: 390px;
+    color: var(--gray);
+    font-size: 17px;
+}
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 17px;
+    padding: 19px 28px;
+    border-radius: 100px;
+    background: var(--green);
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+    transition: .35s;
+}
+
+.btn:hover {
+    background: var(--red);
+    transform: translateY(-4px);
+    box-shadow: 0 12px 25px #963e3625;
+}
+
+.btn span {
+    font-size: 21px;
+    line-height: 1;
+    transition: transform .3s;
+}
+
+.btn:hover span {
+    transform: translate(3px, -3px);
+}
+
+.btn-outline {
+    color: var(--green);
+    border: 1px solid var(--green);
+    background: transparent;
+}
+
+.btn-outline:hover {
+    background: var(--green);
+    color: white;
+    box-shadow: none;
+}
+
+.btn-red {
+    background: var(--red);
+}
+
+.btn-red:hover {
+    background: #763029;
+}
+
+.btn-white {
+    background: var(--bg);
+    color: var(--green);
+}
+
+.btn-white:hover {
+    color: white;
+}
+
+/* HEADER */
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: #f8f5edef;
+    backdrop-filter: blur(20px);
+    border-bottom: 1px solid #233e3210;
+}
+
+.navbar {
+    height: 92px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 22px;
+}
+
+.logo {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    flex-shrink: 0;
+}
+
+.logo-mark {
+    width: 49px;
+    height: 49px;
+    border: 1px solid var(--gold);
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    color: var(--gold);
+    font-family: 'Playfair Display', serif;
+    font-size: 24px;
+    font-weight: 700;
+    font-style: italic;
+    transition: .4s;
+}
+
+.logo:hover .logo-mark {
+    transform: rotate(-12deg);
+    background: var(--green);
+}
+
+.logo-name {
+    font-family: 'Playfair Display', serif;
+    font-weight: 700;
+    font-size: 24px;
+    letter-spacing: -1px;
+    line-height: 1;
+}
+
+.logo-name small {
+    display: block;
+    font-family: 'Onest', sans-serif;
+    font-size: 9px;
+    letter-spacing: 3.5px;
+    margin-top: 7px;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+}
+
+.nav-links a {
+    position: relative;
+    font-size: 15px;
+    font-weight: 500;
+}
+
+.nav-links a::after {
+    content: "";
+    position: absolute;
+    bottom: -5px;
+    left: 0;
+    height: 1px;
+    width: 0;
+    background: var(--red);
+    transition: .3s;
+}
+
+.nav-links a:hover::after {
+    width: 100%;
+}
+
+.nav-right {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.nav-phone {
+    font-size: 14px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.nav-right .btn {
+    padding: 15px 23px;
+    font-size: 14px;
+}
+
+.menu-btn {
+    display: none;
+    background: var(--green);
+    color: white;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    font-size: 22px;
+}
+
+/* HERO */
+
+.hero {
+    padding: 50px 0 90px;
+}
+
+.hero-grid {
+    display: grid;
+    grid-template-columns: 1.03fr 1fr;
+    align-items: center;
+    gap: 60px;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    animation: appear 1s ease both;
+}
+
+.status {
+    padding: 11px 17px;
+    display: inline-flex;
+    gap: 10px;
+    align-items: center;
+    background: var(--green-light);
+    border-radius: 40px;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--green);
+    margin-bottom: 29px;
+}
+
+.status i {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #60875a;
+    animation: pulse 2s infinite;
+}
+
+.status.closed {
+    background: #eae5dd;
+}
+
+.status.closed i {
+    background: #89877f;
+    animation: none;
+}
+
+.hero h1 {
+    font-size: clamp(57px, 6.5vw, 96px);
+    color: var(--green);
+}
+
+.hero-description {
+    max-width: 490px;
+    margin: 30px 0;
+    color: var(--gray);
+    font-size: 19px;
+    line-height: 1.7;
+}
+
+.hero-actions {
+    display: flex;
+    gap: 13px;
+    flex-wrap: wrap;
+}
+
+.hero-location {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 35px;
+    font-size: 15px;
+}
+
+.hero-location svg {
+    color: var(--red);
+}
+
+.hero-location a {
+    border-bottom: 1px dashed #22222260;
+}
+
+.hero-visual {
+    position: relative;
+    padding: 22px;
+    animation: appear 1.2s ease .15s both;
+}
+
+.hero-image {
+    height: clamp(530px, 50vw, 710px);
+    border-radius: 300px 300px 28px 28px;
+    overflow: hidden;
+    position: relative;
+    background: var(--cream);
+    z-index: 2;
+}
+
+.hero-image img {
+    height: 100%;
+    transition: transform 1s;
+}
+
+.hero-image:hover img {
+    transform: scale(1.07);
+}
+
+.hero-border {
+    position: absolute;
+    inset: 0;
+    border: 1px solid var(--gold);
+    border-radius: 330px 330px 40px 40px;
+    transform: rotate(5deg);
+    transition: transform .5s;
+}
+
+.hero-seal {
+    width: 155px;
+    height: 155px;
+    border-radius: 50%;
+    background: var(--red);
+    color: var(--bg);
+    position: absolute;
+    right: -12px;
+    top: 85px;
+    z-index: 4;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    text-align: center;
+    animation: floatSeal 5s infinite ease-in-out;
+    box-shadow: 0 15px 35px #52201d25;
+}
+
+.hero-seal::before {
+    content: "";
+    position: absolute;
+    inset: 8px;
+    border: 1px dashed #f4e4c6aa;
+    border-radius: 50%;
+}
+
+.hero-seal strong {
+    font-family: 'Playfair Display', serif;
+    font-size: 29px;
+    font-style: italic;
+    margin-bottom: 5px;
+}
+
+.hero-seal small {
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+.hero-card {
+    position: absolute;
+    bottom: 65px;
+    left: -30px;
+    z-index: 4;
+    padding: 20px 24px;
+    border-radius: 20px;
+    background: #fffdf7ed;
+    backdrop-filter: blur(12px);
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    box-shadow: 0 15px 40px #233e3225;
+    animation: float 5s infinite ease-in-out;
+}
+
+.hero-card span {
+    font-size: 30px;
+    color: var(--red);
+}
+
+.hero-card strong {
+    font-family: 'Playfair Display', serif;
+    font-size: 20px;
+}
+
+.hero-card small {
+    display: block;
+    margin-top: 4px;
+    color: var(--gray);
+}
+
+.hero-star {
+    position: absolute;
+    top: 45px;
+    left: 45px;
+    color: var(--gold);
+    font-size: 68px;
+    z-index: 3;
+    animation: star 5s infinite ease;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes pulse {
+    0%, 100% {
+        box-shadow: 0 0 0 0 #60875a50;
+    }
+    50% {
+        box-shadow: 0 0 0 6px #60875a00;
+    }
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-13px); }
+}
+
+@keyframes floatSeal {
+    0%, 100% { transform: rotate(9deg) translateY(0); }
+    50% { transform: rotate(3deg) translateY(-13px); }
+}
+
+@keyframes star {
+    0%, 100% { transform: rotate(0deg); }
+    50% { transform: rotate(35deg) scale(1.15); }
+}
+
+/* MARQUEE */
+
+.marquee {
+    overflow: hidden;
+    background: var(--green);
+    color: var(--bg);
+    padding: 25px 0;
+}
+
+.marquee-track {
+    display: flex;
+    width: max-content;
+    animation: scrollText 35s linear infinite;
+}
+
+.marquee-group {
+    display: flex;
+    white-space: nowrap;
+    align-items: center;
+}
+
+.marquee span {
+    margin-right: 45px;
+    font-family: 'Playfair Display', serif;
+    font-size: 28px;
+    font-style: italic;
+}
+
+.marquee b {
+    color: var(--gold);
+    margin-right: 45px;
+    font-size: 21px;
+}
+
+@keyframes scrollText {
+    to { transform: translateX(-50%); }
+}
+
+/* SERVICES */
+
+.service-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.service {
+    padding: 29px;
+    min-height: 350px;
+    display: flex;
+    flex-direction: column;
+    border-radius: 27px;
+    transition: .4s;
+}
+
+.service:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px #233e3215;
+}
+
+.service:nth-child(1) {
+    background: var(--green-light);
+}
+
+.service:nth-child(2) {
+    background: var(--red-light);
+}
+
+.service:nth-child(3) {
+    background: #eee1c7;
+}
+
+.service:nth-child(4) {
+    background: #e5e2d9;
+}
+
+.service-number {
+    font-family: 'Playfair Display', serif;
+    font-size: 40px;
+    font-style: italic;
+    color: var(--green);
+    opacity: .6;
+    margin-bottom: 35px;
+}
+
+.service h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 28px;
+    line-height: 1.12;
+    margin-bottom: 16px;
+}
+
+.service p {
+    font-size: 15px;
+    color: #4e554c;
+    margin-bottom: 25px;
+}
+
+.service-bottom {
+    margin-top: auto;
+    border-top: 1px solid #233e3225;
+    padding-top: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.service-bottom strong {
+    font-size: 16px;
+}
+
+.round-btn {
+    width: 43px;
+    height: 43px;
+    border-radius: 50%;
+    flex-shrink: 0;
+    display: grid;
+    place-items: center;
+    color: white;
+    background: var(--green);
+    font-size: 21px;
+    transition: .35s;
+}
+
+.round-btn:hover {
+    transform: rotate(45deg);
+    background: var(--red);
+}
+
+/* PRICE */
+
+.price-section {
+    background: #f0ede4;
+    padding: 95px 0;
+    border-radius: 50px;
+}
+
+.price-controls {
+    position: relative;
+}
+
+.search-box {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    width: 100%;
+    border-radius: 20px;
+    border: 1px solid transparent;
+    padding: 20px 24px;
+    background: white;
+    transition: .3s;
+}
+
+.search-box:focus-within {
+    border-color: var(--green);
+}
+
+.search-box svg {
+    width: 25px;
+    color: var(--gray);
+    flex-shrink: 0;
+}
+
+.search-box input {
+    font-size: 17px;
+    width: 100%;
+    min-width: 0;
+    border: 0;
+    color: var(--dark);
+    outline: none;
+    background: transparent;
+}
+
+.clear-search {
+    background: #efeee9;
+    width: 31px;
+    height: 31px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    font-size: 17px;
+}
+
+.tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 9px;
+    margin: 23px 0;
+}
+
+.tab {
+    background: transparent;
+    border: 1px solid #233e3235;
+    padding: 13px 20px;
+    border-radius: 50px;
+    font-weight: 500;
+    font-size: 14px;
+    color: var(--green);
+    transition: .3s;
+}
+
+.tab:hover, .tab.active {
+    background: var(--green);
+    border-color: var(--green);
+    color: white;
+}
+
+.result-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: var(--gray);
+    margin: 24px 0 17px;
+    font-size: 14px;
+    gap: 15px;
+}
+
+.result-bar select {
+    border: 0;
+    background: transparent;
+    color: var(--green);
+    font-weight: 500;
+    max-width: 55%;
+}
+
+.price-list {
+    background: white;
+    border-radius: 25px;
+    overflow: hidden;
+    padding: 0 30px;
+}
+
+.price-list:empty {
+    display: none;
+}
+
+.price-row {
+    display: grid;
+    grid-template-columns: 1fr auto auto;
+    align-items: center;
+    gap: 30px;
+    padding: 23px 10px;
+    border-bottom: 1px solid var(--border);
+    transition: background .3s;
+    animation: fade .35s ease;
+}
+
+.price-row:last-child {
+    border-bottom: 0;
+}
+
+.price-row:hover {
+    background: #faf9f5;
+}
+
+.price-row h3 {
+    font-size: 17px;
+    font-weight: 600;
+    letter-spacing: -.2px;
+    margin-bottom: 5px;
+    overflow-wrap: anywhere;
+}
+
+.price-category {
+    display: block;
+    color: var(--gray);
+    font-size: 13px;
+}
+
+.price-value {
+    white-space: nowrap;
+    font-weight: 700;
+    font-size: 19px;
+    color: var(--green);
+}
+
+.price-book {
+    background: var(--green-light);
+    color: var(--green);
+    padding: 12px 19px;
+    border-radius: 50px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: .3s;
+}
+
+.price-book:hover {
+    color: white;
+    background: var(--green);
+}
+
+.price-footer {
+    text-align: center;
+    margin-top: 30px;
+}
+
+.price-footer p {
+    color: var(--gray);
+    font-size: 14px;
+    max-width: 700px;
+    margin: 25px auto;
+}
+
+.price-footer a {
+    color: var(--red);
+    font-weight: 600;
+    border-bottom: 1px solid;
+}
+
+.empty-state {
+    text-align: center;
+    padding: 50px 25px;
+    background: white;
+    border-radius: 24px;
+}
+
+.empty-state h3 {
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+
+.empty-state p {
+    color: var(--gray);
+    margin-bottom: 22px;
+}
+
+.empty-state .btn {
+    color: white;
+}
+
+@keyframes fade {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+/* ABOUT */
+
+.about {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 75px;
+    align-items: center;
+}
+
+.about-image {
+    position: relative;
+    height: 625px;
+}
+
+.about-image img {
+    height: 100%;
+    border-radius: 30px 180px 30px 30px;
+}
+
+.about-quote {
+    background: var(--green);
+    color: var(--bg);
+    padding: 27px 32px;
+    position: absolute;
+    right: -25px;
+    bottom: 35px;
+    font-family: 'Playfair Display', serif;
+    font-size: 25px;
+    font-style: italic;
+    border-radius: 20px;
+    max-width: 260px;
+    line-height: 1.3;
+}
+
+.about-content p {
+    color: var(--gray);
+    font-size: 17px;
+    margin: 25px 0 30px;
+}
+
+.benefit {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 17px 0;
+    border-bottom: 1px solid var(--border);
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.benefit span {
+    color: var(--gold);
+    font-size: 22px;
+}
+
+/* GALLERY */
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+}
+
+.gallery-item {
+    overflow: hidden;
+    border-radius: 25px;
+    height: 380px;
+    background: var(--green-light);
+}
+
+.gallery-item:nth-child(even) {
+    margin-top: 45px;
+}
+
+.gallery-item img {
+    height: 100%;
+    transition: transform .8s;
+}
+
+.gallery-item:hover img {
+    transform: scale(1.13);
+}
+
+.gallery-caption {
+    color: var(--gray);
+    text-align: center;
+    font-size: 13px;
+    margin-top: 23px;
+}
+
+/* REVIEWS */
+
+.reviews {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 35px;
+    border: 1px solid var(--border);
+    border-radius: 35px;
+    padding: 55px;
+    background: #f2ede2;
+}
+
+.reviews h2 {
+    font-size: clamp(36px, 4vw, 58px);
+}
+
+.reviews p {
+    max-width: 460px;
+    color: var(--gray);
+    margin-top: 17px;
+}
+
+.reviews .btn {
+    flex-shrink: 0;
+}
+
+/* FAQ */
+
+.faq {
+    display: grid;
+    grid-template-columns: .8fr 1.2fr;
+    gap: 80px;
+}
+
+.faq-description {
+    color: var(--gray);
+    margin-top: 23px;
+    font-size: 17px;
+}
+
+.faq-item {
+    border-bottom: 1px solid var(--border);
+    padding: 23px 0;
+}
+
+.faq-item summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 19px;
+    list-style: none;
+}
+
+.faq-item summary::-webkit-details-marker {
+    display: none;
+}
+
+.faq-item summary::after {
+    content: "+";
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+    width: 39px;
+    height: 39px;
+    background: var(--green-light);
+    color: var(--green);
+    border-radius: 50%;
+    font-weight: 400;
+    font-size: 24px;
+    transition: .3s;
+}
+
+.faq-item[open] summary::after {
+    transform: rotate(45deg);
+}
+
+.faq-item p {
+    color: var(--gray);
+    padding: 16px 45px 0 0;
+    animation: fade .35s;
+}
+
+/* BOOKING */
+
+.booking {
+    display: grid;
+    grid-template-columns: 1fr .85fr;
+    align-items: center;
+    gap: 75px;
+    padding: 75px;
+    border-radius: 45px;
+    background: var(--green);
+    color: var(--bg);
+    position: relative;
+    overflow: hidden;
+}
+
+.booking::before {
+    content: "DC";
+    position: absolute;
+    bottom: -110px;
+    left: 30px;
+    font-size: 360px;
+    color: #ffffff06;
+    font-style: italic;
+    font-family: 'Playfair Display', serif;
+    pointer-events: none;
+}
+
+.booking-info {
+    position: relative;
+}
+
+.booking h2 {
+    font-size: clamp(45px, 4.8vw, 70px);
+}
+
+.booking h2 em {
+    color: var(--gold);
+}
+
+.booking-info p {
+    color: #d0d6cd;
+    font-size: 17px;
+    max-width: 410px;
+    margin: 25px 0;
+}
+
+.booking-phone {
+    font-size: clamp(23px, 2.5vw, 33px);
+    font-weight: 600;
+}
+
+.booking-form {
+    position: relative;
+    background: var(--bg);
+    color: var(--dark);
+    padding: 32px;
+    border-radius: 27px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.booking-form h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 30px;
+    margin-bottom: 7px;
+}
+
+.field {
+    width: 100%;
+    padding: 16px 18px;
+    background: white;
+    border-radius: 13px;
+    border: 1px solid #233e3215;
+    outline: none;
+    color: var(--dark);
+    font-size: 15px;
+    transition: .3s;
+}
+
+.field:focus {
+    border-color: var(--green);
+}
+
+.booking-form textarea {
+    min-height: 90px;
+    resize: vertical;
+}
+
+.booking-form small {
+    font-size: 12px;
+    color: var(--gray);
+    line-height: 1.5;
+}
+
+.booking-form .btn {
+    width: 100%;
+}
+
+/* CONTACTS */
+
+.contacts {
+    display: grid;
+    grid-template-columns: .8fr 1.2fr;
+    gap: 60px;
+    align-items: center;
+}
+
+.contact-item {
+    margin-top: 28px;
+}
+
+.contact-item small {
+    display: block;
+    color: var(--gray);
+    margin-bottom: 7px;
+    font-size: 14px;
+}
+
+.contact-item strong, .contact-item a {
+    font-size: 21px;
+    line-height: 1.5;
+    font-weight: 600;
+}
+
+.contact-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 35px;
+}
+
+.map {
+    height: 520px;
+    border-radius: 32px;
+    overflow: hidden;
+    background: var(--cream);
+}
+
+.map iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+/* FOOTER */
+
+footer {
+    background: var(--green);
+    color: var(--bg);
+    padding: 65px 0 30px;
+    border-radius: 42px 42px 0 0;
+}
+
+.footer-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 35px;
+    flex-wrap: wrap;
+    margin-bottom: 45px;
+}
+
+.footer-links {
+    display: flex;
+    gap: 23px;
+    flex-wrap: wrap;
+    font-size: 15px;
+    color: #dddeda;
+}
+
+.footer-links a:hover {
+    color: var(--gold);
+}
+
+.footer-bottom {
+    padding-top: 25px;
+    border-top: 1px solid #ffffff20;
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    font-size: 14px;
+    color: #bdc5ba;
+}
+
+/* FLOATING BUTTON */
+
+.floating-contact {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    background: var(--red);
+    color: white;
+    width: 64px;
+    height: 64px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    box-shadow: 0 12px 30px #963e3640;
+    z-index: 500;
+    transition: .35s;
+}
+
+.floating-contact:hover {
+    transform: scale(1.1) rotate(-8deg);
+}
+
+.floating-contact svg {
+    width: 30px;
+    height: 30px;
+}
+
+/* PRICE EDITOR */
+
+.editor {
+    position: fixed;
+    inset: 0;
+    background: #18271fd9;
+    backdrop-filter: blur(10px);
+    z-index: 5000;
+    display: grid;
+    place-items: center;
+    padding: 20px;
+}
+
+.editor-panel {
+    width: min(850px, 100%);
+    max-height: 94vh;
+    overflow-y: auto;
+    border-radius: 25px;
+    background: var(--bg);
+    padding: 35px;
+}
+
+.editor-title {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+.editor-title h2 {
+    font-size: 35px;
+}
+
+.editor-close {
+    width: 40px;
+    height: 40px;
+    background: var(--green-light);
+    border-radius: 50%;
+    font-size: 22px;
+    flex-shrink: 0;
+}
+
+.editor-panel p {
+    color: var(--gray);
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.editor-panel code {
+    display: block;
+    padding: 15px;
+    background: #e8e5dc;
+    border-radius: 12px;
+    margin-bottom: 15px;
+    overflow-wrap: anywhere;
+}
+
+#editorText {
+    display: block;
+    width: 100%;
+    height: 390px;
+    padding: 20px;
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 15px;
+    font: 14px/1.8 monospace;
+    resize: vertical;
+}
+
+.editor-actions {
+    margin-top: 20px;
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.editor-message {
+    margin-top: 15px;
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--red);
+}
+
+/* SCROLL ANIMATION */
+
+.js .reveal {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: opacity .8s ease, transform .8s ease;
+}
+
+.js .reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* ADAPTIVE */
+
+@media (max-width: 1150px) {
+
+    .nav-phone {
+        display: none;
+    }
+
+    .hero-grid {
+        gap: 30px;
+    }
+
+    .service-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .service {
+        min-height: 310px;
+    }
+
+    .booking {
+        padding: 50px;
+        gap: 40px;
+    }
+
+    .about {
+        gap: 50px;
+    }
+}
+
+@media (max-width: 900px) {
+
+    .section {
+        padding: 75px 0;
+    }
+
+    .navbar {
+        height: 76px;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 76px;
+        left: 5%;
+        right: 5%;
+        background: white;
+        padding: 30px;
+        border-radius: 22px;
+        flex-direction: column;
+        align-items: start;
+        box-shadow: 0 20px 45px #22222215;
+    }
+
+    .nav-links.active {
+        display: flex;
+        animation: appear .3s;
+    }
+
+    .nav-links a {
+        font-size: 18px;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+
+    .nav-right {
+        margin-left: auto;
+        gap: 12px;
+    }
+
+    .hero-grid, .about, .faq,
+    .booking, .contacts {
+        grid-template-columns: 1fr;
+    }
+
+    .hero {
+        padding: 40px 0 70px;
+    }
+
+    .hero h1 {
+        font-size: clamp(55px, 10vw, 85px);
+    }
+
+    .hero-visual {
+        width: min(100%, 600px);
+        margin: 25px auto 0;
+    }
+
+    .hero-image {
+        height: 620px;
+    }
+
+    .section-head {
+        align-items: start;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .about-image {
+        height: 520px;
+    }
+
+    .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .reviews {
+        padding: 40px;
+        flex-direction: column;
+        align-items: start;
+    }
+
+    .faq {
+        gap: 30px;
+    }
+
+    .price-section {
+        padding: 70px 0;
+    }
+
+    .map {
+        height: 430px;
+    }
+}
+
+@media (max-width: 580px) {
+
+    .container {
+        width: 90%;
+    }
+
+    .navbar {
+        gap: 8px;
+        height: 70px;
+    }
+
+    .logo {
+        gap: 7px;
+    }
+
+    .logo-mark {
+        width: 37px;
+        height: 37px;
+        font-size: 18px;
+    }
+
+    .logo-name {
+        font-size: 19px;
+    }
+
+    .logo-name small {
+        font-size: 7px;
+        letter-spacing: 2.4px;
+    }
+
+    .nav-right {
+        gap: 7px;
+    }
+
+    .nav-right .btn {
+        font-size: 12px;
+        padding: 13px 14px;
+    }
+
+    .nav-right .btn span {
+        display: none;
+    }
+
+    .menu-btn {
+        width: 38px;
+        height: 38px;
+        font-size: 19px;
+    }
+
+    .hero h1 {
+        font-size: clamp(45px, 11.7vw, 65px);
+    }
+
+    h2 {
+        font-size: clamp(37px, 9vw, 50px);
+    }
+
+    .hero-description {
+        font-size: 17px;
+    }
+
+    .hero-actions {
+        gap: 9px;
+    }
+
+    .hero-actions .btn {
+        padding: 16px 19px;
+        font-size: 14px;
+        gap: 9px;
+    }
+
+    .hero-visual {
+        padding: 12px;
+    }
+
+    .hero-image {
+        height: 435px;
+    }
+
+    .hero-seal {
+        width: 110px;
+        height: 110px;
+        right: -2px;
+        top: 55px;
+    }
+
+    .hero-seal strong {
+        font-size: 23px;
+    }
+
+    .hero-seal small {
+        font-size: 8px;
+    }
+
+    .hero-card {
+        left: -4px;
+        bottom: 35px;
+        padding: 15px;
+    }
+
+    .hero-card strong {
+        font-size: 17px;
+    }
+
+    .hero-star {
+        font-size: 45px;
+        left: 28px;
+    }
+
+    .marquee {
+        padding: 17px 0;
+    }
+
+    .marquee span {
+        font-size: 22px;
+    }
+
+    .service-grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .service {
+        min-height: 290px;
+    }
+
+    .price-section {
+        border-radius: 30px;
+    }
+
+    .search-box {
+        padding: 17px;
+        gap: 10px;
+    }
+
+    .search-box input {
+        font-size: 15px;
+    }
+
+    .tab {
+        font-size: 13px;
+        padding: 12px 15px;
+    }
+
+    .price-list {
+        padding: 0 17px;
+        border-radius: 20px;
+    }
+
+    .price-row {
+        grid-template-columns: 1fr auto;
+        gap: 12px;
+        padding: 20px 0;
+    }
+
+    .price-row h3 {
+        font-size: 15px;
+    }
+
+    .price-value {
+        font-size: 16px;
+    }
+
+    .price-book {
+        grid-column: 1 / -1;
+        justify-self: start;
+        padding: 10px 15px;
+        font-size: 13px;
+    }
+
+    .result-bar {
+        font-size: 13px;
+    }
+
+    .about-image {
+        height: 420px;
+    }
+
+    .about-image img {
+        border-radius: 25px 110px 25px 25px;
+    }
+
+    .about-quote {
+        right: -5px;
+        padding: 22px;
+        font-size: 22px;
+        max-width: 230px;
+    }
+
+    .gallery-grid {
+        gap: 12px;
+    }
+
+    .gallery-item {
+        height: 245px;
+        border-radius: 18px;
+    }
+
+    .gallery-item:nth-child(even) {
+        margin-top: 25px;
+    }
+
+    .reviews {
+        padding: 29px 23px;
+        border-radius: 25px;
+    }
+
+    .faq-item summary {
+        font-size: 17px;
+    }
+
+    .booking {
+        padding: 32px 18px;
+        border-radius: 30px;
+        gap: 30px;
+    }
+
+    .booking h2 {
+        font-size: 43px;
+    }
+
+    .booking-form {
+        padding: 23px 17px;
+        border-radius: 20px;
+    }
+
+    .booking-form .btn {
+        font-size: 14px;
+        padding: 17px 12px;
+    }
+
+    .map {
+        height: 350px;
+        border-radius: 23px;
+    }
+
+    .contact-buttons .btn {
+        padding: 16px 19px;
+        font-size: 14px;
+    }
+
+    .footer-top, .footer-bottom {
+        flex-direction: column;
+        align-items: start;
+    }
+
+    .footer-links {
+        gap: 15px;
+        font-size: 14px;
+    }
+
+    .floating-contact {
+        bottom: 15px;
+        right: 15px;
+        width: 55px;
+        height: 55px;
+    }
+
+    .editor-panel {
+        padding: 20px;
+    }
+
+    .editor-title h2 {
+        font-size: 27px;
+    }
+
+    #editorText {
+        height: 300px;
+        padding: 12px;
+        font-size: 13px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+        scroll-behavior: auto !important;
+    }
+
+    .js .reveal {
+        opacity: 1;
+        transform: none;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- ШАПКА -->
+
+<header>
+    <div class="container navbar">
+
+        <a class="logo" href="#">
+            <div class="logo-mark">DC</div>
+
+            <div class="logo-name">
+                Dog Corleone
+                <small>Grooming Club</small>
+            </div>
+        </a>
+
+        <nav class="nav-links" id="navLinks">
+            <a href="#services">Услуги</a>
+            <a href="#prices">Прайс</a>
+            <a href="#about">О салоне</a>
+            <a href="#reviews">Отзывы</a>
+            <a href="#contacts">Контакты</a>
+        </nav>
+
+        <div class="nav-right">
+
+            <a href="tel:+79802026444" class="nav-phone">
+                +7 980 202-64-44
+            </a>
+
+            <a href="#booking" class="btn">
+                Записаться <span>↗</span>
+            </a>
+
+            <button class="menu-btn"
+                    id="menuBtn"
+                    aria-expanded="false"
+                    aria-controls="navLinks"
+                    aria-label="Открыть меню">
+                ☰
+            </button>
+
+        </div>
+
+    </div>
+</header>
+
+<main>
+
+<!-- ПЕРВЫЙ ЭКРАН -->
+
+<section class="hero">
+
+    <div class="container hero-grid">
+
+        <div class="hero-content">
+
+            <div class="status" id="status">
+                <i></i>
+                <span id="statusText">
+                    Ежедневно с 10:00 до 22:00
+                </span>
+            </div>
+
+            <h1>
+                Предложение,<br>
+                от которого<br>
+                невозможно<br>
+                <em>отказаться.</em>
+            </h1>
+
+            <p class="hero-description">
+                Особенно если ты хороший мальчик.
+                Груминг для собак и кошек в Москве —
+                с вниманием к деталям и любовью
+                к каждому хвостику.
+            </p>
+
+            <div class="hero-actions">
+
+                <a href="#booking" class="btn">
+                    Записать питомца <span>↗</span>
+                </a>
+
+                <a href="#prices" class="btn btn-outline">
+                    Узнать цену
+                </a>
+
+            </div>
+
+            <div class="hero-location">
+
+                <svg width="22"
+                     height="22"
+                     viewBox="0 0 24 24"
+                     fill="none"
+                     stroke="currentColor"
+                     stroke-width="1.8">
+                    <path d="M20 10C20 16 12 22 12 22S4 16 4 10a8 8 0 1 1 16 0Z"/>
+                    <circle cx="12" cy="10" r="3"/>
+                </svg>
+
+                <a href="#contacts">
+                    Москва, Плотников пер., 2/8
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="hero-visual">
+
+            <div class="hero-border"></div>
+
+            <div class="hero-image">
+                <img
+                    src="https://images.unsplash.com/photo-1552053831-71594a27632d?auto=format&fit=crop&w=1200&q=90"
+                    alt="Ухоженный золотистый ретривер"
+                    fetchpriority="high">
+            </div>
+
+            <div class="hero-seal">
+                <strong>Amore</strong>
+                <small>PER I CANI</small>
+            </div>
+
+            <div class="hero-star" aria-hidden="true">
+                ✦
+            </div>
+
+            <div class="hero-card">
+
+                <span>♡</span>
+
+                <div>
+                    <strong>La famiglia</strong>
+                    <small>Питомцы — это семья</small>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- БЕГУЩАЯ СТРОКА -->
+
+<div class="marquee" aria-hidden="true">
+
+    <div class="marquee-track">
+
+        <div class="marquee-group">
+            <span>Dog Corleone</span><b>✦</b>
+            <span>Grooming Club</span><b>✦</b>
+            <span>La Famiglia</span><b>✦</b>
+            <span>Amore per i cani</span><b>✦</b>
+            <span>Beauty & Care</span><b>✦</b>
+        </div>
+
+        <div class="marquee-group">
+            <span>Dog Corleone</span><b>✦</b>
+            <span>Grooming Club</span><b>✦</b>
+            <span>La Famiglia</span><b>✦</b>
+            <span>Amore per i cani</span><b>✦</b>
+            <span>Beauty & Care</span><b>✦</b>
+        </div>
+
+    </div>
+
+</div>
+
+<!-- УСЛУГИ -->
+
+<section class="section" id="services">
+
+    <div class="container">
+
+        <div class="section-head reveal">
+
+            <div>
+                <div class="eyebrow">Наши услуги</div>
+
+                <h2>
+                    Искусство<br>
+                    <em>быть красивым.</em>
+                </h2>
+            </div>
+
+            <p>
+                У каждого питомца свой характер,
+                своя шерсть и свои потребности.
+                Подберите уход, который подходит
+                именно вашему любимцу.
+            </p>
+
+        </div>
+
+        <div class="service-grid">
+
+            <article class="service">
+
+                <div class="service-number">01.</div>
+
+                <h3>Груминг собак</h3>
+
+                <p>
+                    Комплексный уход, купание и сушка
+                    с подбором средств по типу шерсти.
+                </p>
+
+                <div class="service-bottom">
+
+                    <strong>По породам</strong>
+
+                    <a href="#prices"
+                       class="round-btn"
+                       data-category="Груминг собак"
+                       aria-label="Цены на груминг собак">
+                        ↗
+                    </a>
+
+                </div>
+
+            </article>
+
+            <article class="service">
+
+                <div class="service-number">02.</div>
+
+                <h3>Стрижки собак</h3>
+
+                <p>
+                    Стрижки для триммингуемых пород
+                    и поддержание аккуратной формы шерсти.
+                </p>
+
+                <div class="service-bottom">
+
+                    <strong data-min="Стрижки">По прайсу</strong>
+
+                    <a href="#prices"
+                       class="round-btn"
+                       data-category="Стрижки"
+                       aria-label="Цены на стрижки">
+                        ↗
+                    </a>
+
+                </div>
+
+            </article>
+
+            <article class="service">
+
+                <div class="service-number">03.</div>
+
+                <h3>Уход за кошками</h3>
+
+                <p>
+                    Комплексы для разных типов шерсти,
+                    стрижки и процедуры для мейн-кунов.
+                </p>
+
+                <div class="service-bottom">
+
+                    <strong data-min="Груминг кошек">По прайсу</strong>
+
+                    <a href="#prices"
+                       class="round-btn"
+                       data-category="Груминг кошек"
+                       aria-label="Цены на груминг кошек">
+                        ↗
+                    </a>
+
+                </div>
+
+            </article>
+
+            <article class="service">
+
+                <div class="service-number">04.</div>
+
+                <h3>Особый уход</h3>
+
+                <p>
+                    Уход за лапками, шерстью,
+                    ушками и дополнительные
+                    гигиенические процедуры.
+                </p>
+
+                <div class="service-bottom">
+
+                    <strong data-min="Дополнительно">По прайсу</strong>
+
+                    <a href="#prices"
+                       class="round-btn"
+                       data-category="Дополнительно"
+                       aria-label="Дополнительные услуги">
+                        ↗
+                    </a>
+
+                </div>
+
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ПРАЙС -->
+
+<section class="price-section" id="prices">
+
+    <div class="container">
+
+        <div class="section-head reveal">
+
+            <div>
+                <div class="eyebrow">Стоимость услуг</div>
+
+                <h2>
+                    Найдите своего<br>
+                    <em>любимца.</em>
+                </h2>
+            </div>
+
+            <p>
+                Введите породу или название процедуры,
+                чтобы узнать стоимость.
+                Не нашли подходящую услугу?
+                Напишите нам — поможем подобрать уход.
+            </p>
+
+        </div>
+
+        <div class="price-controls">
+
+            <div class="search-box">
+
+                <svg viewBox="0 0 24 24"
+                     fill="none"
+                     stroke="currentColor"
+                     stroke-width="1.8"
+                     aria-hidden="true">
+
+                    <circle cx="10.5" cy="10.5" r="7.5"/>
+                    <path d="m16 16 5 5"/>
+
+                </svg>
+
+                <input id="searchInput"
+                       type="search"
+                       placeholder="Введите породу или услугу..."
+                       aria-label="Поиск по прайсу">
+
+                <button class="clear-search"
+                        id="clearSearch"
+                        aria-label="Очистить поиск"
+                        hidden>
+                    ×
+                </button>
+
+            </div>
+
+            <div class="tabs" id="tabs"></div>
+
+            <div class="result-bar">
+
+                <span id="resultCount" aria-live="polite"></span>
+
+                <select id="sortSelect"
+                        aria-label="Сортировка услуг">
+
+                    <option value="default">По умолчанию</option>
+                    <option value="alphabet">По алфавиту</option>
+                    <option value="asc">Сначала дешевле</option>
+                    <option value="desc">Сначала дороже</option>
+
+                </select>
+
+            </div>
+
+        </div>
+
+        <div class="price-list" id="priceList"></div>
+
+        <div class="empty-state" id="emptyState" hidden>
+
+            <h3>Не нашли своего питомца?</h3>
+
+            <p>
+                Возможно, нужной услуги пока нет
+                в электронной версии прайса.
+                Уточните стоимость у администратора.
+            </p>
+
+            <a href="#booking" class="btn">
+                Узнать стоимость <span>↗</span>
+            </a>
+
+        </div>
+
+        <div class="price-footer">
+
+            <button id="showMore" class="btn btn-outline">
+                Показать ещё
+            </button>
+
+            <p>
+                На сайте представлен неполный перечень услуг.
+                Стоимость и состав процедур рекомендуем
+                уточнить при записи.
+            </p>
+
+            <a href="https://yandex.ru/maps/org/dog_corleone/69479872896/prices/"
+               target="_blank"
+               rel="noopener">
+                Полный прайс в Яндекс Картах ↗
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- О САЛОНЕ -->
+
+<section class="section" id="about">
+
+    <div class="container about">
+
+        <div class="about-image reveal">
+
+            <img
+                src="https://images.unsplash.com/photo-1587300003388-59208cc962cb?auto=format&fit=crop&w=1000&q=88"
+                alt="Счастливая собака"
+                loading="lazy">
+
+            <div class="about-quote">
+                «К семье относятся с особой заботой».
+            </div>
+
+        </div>
+
+        <div class="about-content reveal">
+
+            <div class="eyebrow">Dog Corleone</div>
+
+            <h2>
+                Семья —<br>
+                <em>это главное.</em>
+            </h2>
+
+            <p>
+                Ваш питомец — часть семьи.
+                Именно поэтому уход за ним заслуживает
+                особого внимания. В Dog Corleone собраны
+                процедуры для собак и кошек разных пород,
+                размеров и типов шерсти.
+            </p>
+
+            <div class="benefit">
+                <span>✦</span>
+                Комплексы с учётом породы питомца
+            </div>
+
+            <div class="benefit">
+                <span>✦</span>
+                Подбор средств по типу шерсти
+            </div>
+
+            <div class="benefit">
+                <span>✦</span>
+                Отдельные процедуры для кошек
+            </div>
+
+            <div class="benefit">
+                <span>✦</span>
+                Гигиенический и дополнительный уход
+            </div>
+
+            <div class="benefit">
+                <span>✦</span>
+                Работаем каждый день до 22:00
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ГАЛЕРЕЯ -->
+
+<section class="section">
+
+    <div class="container">
+
+        <div class="section-head reveal">
+
+            <div>
+                <div class="eyebrow">La famiglia</div>
+
+                <h2>
+                    Красота<br>
+                    <em>в деталях.</em>
+                </h2>
+            </div>
+
+            <p>
+                Большие и маленькие, пушистые
+                и гладкошёрстные — каждый питомец
+                заслуживает особенного ухода.
+            </p>
+
+        </div>
+
+        <div class="gallery-grid reveal">
+
+            <div class="gallery-item">
+
+                <img
+                    src="https://images.unsplash.com/photo-1537151625747-768eb6cf92b2?auto=format&fit=crop&w=700&q=85"
+                    alt="Собака с ухоженной шерстью"
+                    loading="lazy">
+
+            </div>
+
+            <div class="gallery-item">
+
+                <img
+                    src="https://images.unsplash.com/photo-1543466835-00a7907e9de1?auto=format&fit=crop&w=700&q=85"
+                    alt="Портрет собаки"
+                    loading="lazy">
+
+            </div>
+
+            <div class="gallery-item">
+
+                <img
+                    src="https://images.unsplash.com/photo-1573865526739-10659fec78a5?auto=format&fit=crop&w=700&q=85"
+                    alt="Портрет кошки"
+                    loading="lazy">
+
+            </div>
+
+            <div class="gallery-item">
+
+                <img
+                    src="https://images.unsplash.com/photo-1558788353-f76d92427f16?auto=format&fit=crop&w=700&q=85"
+                    alt="Счастливый питомец"
+                    loading="lazy">
+
+            </div>
+
+        </div>
+
+        <p class="gallery-caption">
+            Иллюстративные фотографии питомцев
+        </p>
+
+    </div>
+
+</section>
+
+<!-- ОТЗЫВЫ -->
+
+<section class="container" id="reviews">
+
+    <div class="reviews reveal">
+
+        <div>
+
+            <div class="eyebrow">Отзывы клиентов</div>
+
+            <h2>
+                Слово<br>
+                <em>нашим гостям.</em>
+            </h2>
+
+            <p>
+                Узнайте, что рассказывают о Dog Corleone
+                владельцы питомцев. Фотографии и отзывы
+                доступны в карточке салона на Яндекс Картах.
+            </p>
+
+        </div>
+
+        <a class="btn"
+           href="https://yandex.ru/maps/org/dog_corleone/69479872896/reviews/"
+           target="_blank"
+           rel="noopener">
+            Читать отзывы <span>↗</span>
+        </a>
+
+    </div>
+
+</section>
+
+<!-- FAQ -->
+
+<section class="section" id="faq">
+
+    <div class="container faq">
+
+        <div class="reveal">
+
+            <div class="eyebrow">Частые вопросы</div>
+
+            <h2>
+                Давайте<br>
+                <em>поговорим.</em>
+            </h2>
+
+            <p class="faq-description">
+                Ответы на вопросы, которые могут
+                возникнуть перед первым посещением.
+            </p>
+
+        </div>
+
+        <div class="reveal">
+
+            <details class="faq-item">
+
+                <summary>
+                    Как узнать стоимость груминга?
+                </summary>
+
+                <p>
+                    Воспользуйтесь поиском по породам
+                    в разделе прайса. Если нужной породы
+                    нет в списке, напишите администратору
+                    и приложите фотографию питомца.
+                </p>
+
+            </details>
+
+            <details class="faq-item">
+
+                <summary>
+                    Что входит в комплекс?
+                </summary>
+
+                <p>
+                    В описаниях комплексов указаны купание
+                    с подбором уходовых средств и сушка.
+                    Полный состав зависит от выбранной услуги
+                    и уточняется перед посещением.
+                </p>
+
+            </details>
+
+            <details class="faq-item">
+
+                <summary>
+                    Вы работаете с кошками?
+                </summary>
+
+                <p>
+                    Да, в прайсе представлены комплексы
+                    для бесшёрстных, гладкошёрстных
+                    и длинношёрстных кошек, а также
+                    отдельный комплекс для мейн-кунов.
+                </p>
+
+            </details>
+
+            <details class="faq-item">
+
+                <summary>
+                    Можно записаться только на когтикюр?
+                </summary>
+
+                <p>
+                    Когтикюр представлен в прайсе
+                    как отдельная услуга.
+                    Доступное время и условия посещения
+                    уточните у администратора.
+                </p>
+
+            </details>
+
+            <details class="faq-item">
+
+                <summary>
+                    Как подготовить питомца?
+                </summary>
+
+                <p>
+                    Перед визитом сообщите администратору
+                    об особенностях поведения питомца,
+                    чувствительности кожи, аллергиях
+                    и других важных обстоятельствах.
+                </p>
+
+            </details>
+
+            <details class="faq-item">
+
+                <summary>
+                    Как записаться на процедуру?
+                </summary>
+
+                <p>
+                    Заполните форму на сайте,
+                    отправьте сообщение в WhatsApp
+                    или позвоните по телефону
+                    +7 (980) 202-64-44.
+                    Администратор поможет согласовать время.
+                </p>
+
+            </details>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ЗАПИСЬ -->
+
+<section class="container" id="booking">
+
+    <div class="booking reveal">
+
+        <div class="booking-info">
+
+            <div class="eyebrow">Запись в салон</div>
+
+            <h2>
+                Добро<br>
+                пожаловать<br>
+                <em>в семью.</em>
+            </h2>
+
+            <p>
+                Расскажите немного о своём питомце,
+                выберите процедуру и желаемую дату.
+                Согласуем удобное время в переписке.
+            </p>
+
+            <a href="tel:+79802026444"
+               class="booking-phone">
+                +7 980 202-64-44
+            </a>
+
+        </div>
+
+        <form class="booking-form" id="bookingForm">
+
+            <h3>Записать питомца</h3>
+
+            <input class="field"
+                   id="clientName"
+                   placeholder="Ваше имя"
+                   aria-label="Ваше имя"
+                   maxlength="80"
+                   autocomplete="name"
+                   required>
+
+            <input class="field"
+                   id="petInfo"
+                   placeholder="Кличка и порода питомца"
+                   aria-label="Кличка и порода питомца"
+                   maxlength="120"
+                   required>
+
+            <select class="field"
+                    id="bookingService"
+                    aria-label="Выберите услугу"
+                    required>
+
+                <option value="">Выберите услугу</option>
+
+            </select>
+
+            <input class="field"
+                   type="date"
+                   id="bookingDate"
+                   aria-label="Желаемая дата посещения">
+
+            <textarea class="field"
+                      id="bookingComment"
+                      placeholder="Пожелания или комментарий"
+                      aria-label="Комментарий"
+                      maxlength="500"></textarea>
+
+            <button class="btn btn-red" type="submit">
+                Написать в WhatsApp <span>↗</span>
+            </button>
+
+            <small>
+                Откроется WhatsApp с подготовленным сообщением.
+                Подтвердите его отправку.
+                Время посещения согласуется с администратором.
+            </small>
+
+        </form>
+
+    </div>
+
+</section>
+
+<!-- КОНТАКТЫ -->
+
+<section class="section" id="contacts">
+
+    <div class="container contacts">
+
+        <div class="reveal">
+
+            <div class="eyebrow">Контакты</div>
+
+            <h2>
+                До скорой<br>
+                <em>встречи.</em>
+            </h2>
+
+            <div class="contact-item">
+
+                <small>Адрес салона</small>
+
+                <strong>
+                    Москва,<br>
+                    Плотников переулок, 2/8
+                </strong>
+
+            </div>
+
+            <div class="contact-item">
+
+                <small>Телефон</small>
+
+                <a href="tel:+79802026444">
+                    +7 (980) 202-64-44
+                </a>
+
+            </div>
+
+            <div class="contact-item">
+
+                <small>Время работы</small>
+
+                <strong>
+                    Ежедневно<br>
+                    10:00 — 22:00
+                </strong>
+
+            </div>
+
+            <div class="contact-buttons">
+
+                <a href="https://yandex.ru/maps/?rtext=~55.744089%2C37.588766&rtt=auto"
+                   class="btn"
+                   target="_blank"
+                   rel="noopener">
+                    Маршрут <span>↗</span>
+                </a>
+
+                <a href="https://wa.me/79802026444"
+                   class="btn btn-outline"
+                   target="_blank"
+                   rel="noopener">
+                    WhatsApp
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="map reveal">
+
+            <iframe
+                src="https://yandex.ru/map-widget/v1/?ll=37.588766%2C55.744089&amp;z=17&amp;pt=37.588766%2C55.744089%2Cpm2gnm"
+                loading="lazy"
+                title="Dog Corleone на карте Москвы"
+                allowfullscreen>
+            </iframe>
+
+        </div>
+
+    </div>
+
+</section>
+
+</main>
+
+<!-- ПОДВАЛ -->
+
+<footer>
+
+    <div class="container">
+
+        <div class="footer-top">
+
+            <a href="#" class="logo">
+
+                <div class="logo-mark">DC</div>
+
+                <div class="logo-name">
+                    Dog Corleone
+                    <small>Grooming Club</small>
+                </div>
+
+            </a>
+
+            <div class="footer-links">
+
+                <a href="#services">Услуги</a>
+                <a href="#prices">Прайс</a>
+                <a href="#about">О салоне</a>
+                <a href="#reviews">Отзывы</a>
+                <a href="#contacts">Контакты</a>
+
+            </div>
+
+            <a href="tel:+79802026444"
+               class="btn btn-white">
+                Позвонить <span>↗</span>
+            </a>
+
+        </div>
+
+        <div class="footer-bottom">
+
+            <span>
+                © <span id="year"></span>
+                Dog Corleone Grooming Club
+            </span>
+
+            <a href="#">Наверх ↑</a>
+
+        </div>
+
+    </div>
+
+</footer>
+
+<!-- ПЛАВАЮЩАЯ КНОПКА -->
+
+<a class="floating-contact"
+   href="https://wa.me/79802026444?text=Здравствуйте!%20Хочу%20записать%20питомца%20на%20груминг."
+   target="_blank"
+   rel="noopener"
+   aria-label="Написать в WhatsApp">
+
+    <svg viewBox="0 0 24 24"
+         fill="none"
+         stroke="currentColor"
+         stroke-width="1.8"
+         stroke-linecap="round"
+         stroke-linejoin="round">
+
+        <path d="M21 11.5a9 9 0 0 1-9 9 9 9 0 0 1-4.5-1.2L3 21l1.5-4.5A9 9 0 1 1 21 11.5Z"/>
+
+        <path d="M8 7c-1 1-1 3 1 5s4 4 6 4c1 0 2-1 2-2l-3-1-1 1c-2-1-3-2-4-4l1-1-1-2Z"/>
+
+    </svg>
+
+</a>
+
+<!-- =============================================
+     РЕДАКТОР ПРАЙСА
+     Для открытия добавьте #edit в конец адреса
+============================================== -->
+
+<div class="editor" id="editor" hidden>
+
+    <div class="editor-panel"
+         role="dialog"
+         aria-modal="true"
+         aria-labelledby="editorTitle">
+
+        <div class="editor-title">
+
+            <h2 id="editorTitle">Редактор прайса</h2>
+
+            <button class="editor-close"
+                    id="closeEditor"
+                    aria-label="Закрыть редактор">
+                ×
+            </button>
+
+        </div>
+
+        <p>
+            Одна строка — одна услуга.
+            Разделяйте категорию, название
+            и стоимость символом |.
+        </p>
+
+        <code>
+            Груминг собак | Комплекс для пуделя | 6500
+        </code>
+
+        <p>
+            Для цены по запросу вместо суммы напишите:
+            по запросу. Новые категории создаются автоматически.
+        </p>
+
+        <textarea id="editorText"
+                  spellcheck="false"
+                  aria-label="Редактирование услуг"></textarea>
+
+        <div class="editor-actions">
+
+            <button class="btn"
+                    id="downloadSite"
+                    type="button">
+                Скачать обновлённый сайт
+            </button>
+
+            <button class="btn btn-outline"
+                    id="previewPrices"
+                    type="button">
+                Предпросмотр
+            </button>
+
+        </div>
+
+        <div class="editor-message"
+             id="editorMessage"
+             role="status">
+        </div>
+
+    </div>
+
+</div>
+
+<!-- =============================================
+     БАЗА УСЛУГ DOG CORLEONE
+
+     Можно редактировать непосредственно здесь.
+
+     Формат:
+     Категория | Название | Цена
+
+     Цена вводится без знака рубля.
+============================================== -->
+
+<div id="priceData" hidden>
+Груминг собак | Комплекс для лаготто романьоло | 8000
+Груминг собак | Комплекс для американского булли | 4500
+Груминг собак | Комплекс для американского кокер-спаниеля | 7000
+Груминг собак | Комплекс для английского бульдога | 5500
+Груминг собак | Комплекс для английского кокер-спаниеля | 7000
+Груминг собак | Комплекс для аусси (австралийской овчарки) | 6500
+Груминг собак | Комплекс для бассет-хаунда | 6000
+Груминг собак | Комплекс для бернского зенненхунда | 8000
+Груминг собак | Комплекс для бигля | 5000
+Груминг собак | Комплекс для бишона | 6500
+Груминг собак | Комплекс для боксёра | 6500
+Груминг собак | Комплекс для бордер-колли | 6500
+Груминг собак | Комплекс для бультерьера | 5500
+Груминг собак | Комплекс для гладкошёрстного веймаранера | 6500
+
+Стрижки | Стрижка вест-хайленд-уайт-терьера | 5500
+Стрижки | Стрижка жесткошёрстной таксы | 5000
+Стрижки | Стрижка скотч-терьера | 5500
+Стрижки | Стрижка цвергшнауцера | 5500
+
+Груминг кошек | Комплекс для бесшёрстных котиков | 3500
+Груминг кошек | Комплекс для гладкошёрстного котика | 4500
+Груминг кошек | Комплекс для длинношёрстного котика | 5500
+Груминг кошек | Комплекс для мейн-куна | 6500
+Груминг кошек | Стрижка и купание котика | 4500
+Груминг кошек | Стрижка котика | 3700
+
+Дополнительно | Восстановление цвета шерсти | 500
+Дополнительно | Гигиеническая чистка зубов пастой | 500
+Дополнительно | Когтикюр для котиков | 1000
+Дополнительно | Когтикюр для крупных пород | 1500
+Дополнительно | Когтикюр для маленьких пород | 1000
+Дополнительно | Когтикюр для средних пород | 1200
+Дополнительно | Колтуны шерсти | 500
+Дополнительно | Маска для восстановления шерсти | 500
+Дополнительно | Несоответствие стандарту | 500
+Дополнительно | Окантовка шерсти | 500
+Дополнительно | Полировка зубов для крупных пород | 3000
+Дополнительно | Полировка зубов для маленьких пород | 2000
+Дополнительно | Полировка зубов для средних пород | 2500
+Дополнительно | Ультразвуковая чистка зубов — крупные породы | 6000
+Дополнительно | Ультразвуковая чистка зубов — мелкие породы | 4000
+Дополнительно | Ультразвуковая чистка зубов — средние породы | 5000
+Дополнительно | Чистка параанальных желёз | 700
+Дополнительно | Чистка ушей | 500
+</div>
+
+<script>
+
+"use strict";
+
+// СОХРАНЯЕМ ЧИСТЫЙ ШАБЛОН ДЛЯ ЭКСПОРТА
+
+const originalTemplate =
+    document.documentElement.cloneNode(true);
+
+// НАСТРОЙКИ САЛОНА
+
+const config = {
+    name: 'Dog Corleone',
+    phone: '79802026444',
+    timezone: 'Europe/Moscow',
+    openHour: 10,
+    closeHour: 22,
+    pageSize: 10
+};
+
+// ВСПОМОГАТЕЛЬНЫЕ ФУНКЦИИ
+
+const get = id => document.getElementById(id);
+
+const formatPrice = value => {
+
+    if (value === null) {
+        return 'По запросу';
+    }
+
+    return new Intl.NumberFormat('ru-RU')
+        .format(value) + ' ₽';
+};
+
+const normalize = value => value
+    .toLowerCase()
+    .replace(/ё/g, 'е')
+    .replace(/[^а-яa-z0-9]+/g, ' ')
+    .trim();
+
+// ПАРСИНГ БАЗЫ ПРАЙСА
+
+function parsePrices(text) {
+
+    const rows = text.split(/\r?\n/);
+    const items = [];
+
+    rows.forEach((line, index) => {
+
+        line = line.trim();
+
+        if (!line) return;
+
+        const parts = line.split('|')
+            .map(item => item.trim());
+
+        if (parts.length !== 3 || !parts[0] || !parts[1]) {
+
+            throw new Error(
+                `Ошибка в строке ${index + 1}. ` +
+                'Используйте формат: Категория | Услуга | Цена'
+            );
+        }
+
+        const [category, name, rawPrice] = parts;
+
+        let price;
+
+        if (rawPrice.toLowerCase() === 'по запросу') {
+
+            price = null;
+
+        } else {
+
+            const cleaned = rawPrice
+                .replace(/\s/g, '')
+                .replace(/₽/g, '');
+
+            if (!/^\d+$/.test(cleaned)) {
+
+                throw new Error(
+                    `Некорректная цена в строке ${index + 1}`
+                );
+            }
+
+            price = Number(cleaned);
+
+            if (!Number.isSafeInteger(price)) {
+
+                throw new Error(
+                    `Слишком большая цена в строке ${index + 1}`
+                );
+            }
+        }
+
+        items.push({
+            category,
+            name,
+            price
+        });
+
+    });
+
+    if (!items.length) {
+        throw new Error('Добавьте хотя бы одну услугу.');
+    }
+
+    return items;
+}
+
+let currentData = get('priceData').textContent.trim();
+
+let services = parsePrices(currentData);
+
+let activeCategory = 'Все услуги';
+
+let visibleCount = config.pageSize;
+
+// УМНЫЙ ПОИСК
+
+function matchesSearch(service, phrase) {
+
+    const source = normalize(
+        service.name + ' ' + service.category
+    );
+
+    const query = normalize(phrase);
+
+    if (!query) return true;
+
+    const words = query.split(' ');
+
+    return words.every(word => {
+
+        if (source.includes(word)) return true;
+
+        if (word.length >= 4) {
+
+            const stem = word.slice(0, -1);
+
+            return source.split(' ')
+                .some(item => item.startsWith(stem));
+        }
+
+        return false;
+    });
+}
+
+// ФИЛЬТРЫ ПО КАТЕГОРИЯМ
+
+function renderTabs() {
+
+    const tabs = get('tabs');
+
+    tabs.replaceChildren();
+
+    const categories = [
+        'Все услуги',
+        ...new Set(
+            services.map(item => item.category)
+        )
+    ];
+
+    if (!categories.includes(activeCategory)) {
+
+        activeCategory = 'Все услуги';
+    }
+
+    categories.forEach(category => {
+
+        const button = document.createElement('button');
+
+        button.type = 'button';
+
+        button.className =
+            'tab' +
+            (category === activeCategory ? ' active' : '');
+
+        button.textContent = category;
+
+        button.setAttribute(
+            'aria-pressed',
+            String(category === activeCategory)
+        );
+
+        button.addEventListener('click', () => {
+
+            activeCategory = category;
+            visibleCount = config.pageSize;
+
+            renderTabs();
+            renderPrices();
+        });
+
+        tabs.appendChild(button);
+    });
+}
+
+// КАРТОЧКИ СТОИМОСТИ
+
+function renderPrices() {
+
+    const list = get('priceList');
+
+    const query = get('searchInput').value.trim();
+
+    const sorting = get('sortSelect').value;
+
+    let filtered = services.filter(item => {
+
+        const categoryMatches =
+            activeCategory === 'Все услуги' ||
+            item.category === activeCategory;
+
+        return categoryMatches &&
+            matchesSearch(item, query);
+    });
+
+    if (sorting === 'alphabet') {
+
+        filtered.sort((a, b) =>
+            a.name.localeCompare(b.name, 'ru')
+        );
+    }
+
+    if (sorting === 'asc' || sorting === 'desc') {
+
+        filtered.sort((a, b) => {
+
+            if (a.price === null && b.price === null) return 0;
+
+            if (a.price === null) return 1;
+
+            if (b.price === null) return -1;
+
+            return sorting === 'asc'
+                ? a.price - b.price
+                : b.price - a.price;
+        });
+    }
+
+    list.replaceChildren();
+
+    get('resultCount').textContent =
+        `Найдено услуг: ${filtered.length}`;
+
+    get('emptyState').hidden =
+        filtered.length !== 0;
+
+    get('clearSearch').hidden = !query;
+
+    filtered
+        .slice(0, visibleCount)
+        .forEach(service => {
+
+            const row = document.createElement('div');
+
+            row.className = 'price-row';
+
+            const left = document.createElement('div');
+
+            const title = document.createElement('h3');
+
+            title.textContent = service.name;
+
+            const category = document.createElement('span');
+
+            category.className = 'price-category';
+
+            category.textContent = service.category;
+
+            const value = document.createElement('div');
+
+            value.className = 'price-value';
+
+            value.textContent = formatPrice(service.price);
+
+            const button = document.createElement('button');
+
+            button.type = 'button';
+
+            button.className = 'price-book';
+
+            button.textContent = 'Записаться ↗';
+
+            button.addEventListener('click', () => {
+
+                chooseService(
+                    service.name + ' — ' +
+                    formatPrice(service.price)
+                );
+            });
+
+            left.append(title, category);
+
+            row.append(left, value, button);
+
+            list.appendChild(row);
+        });
+
+    const remaining = filtered.length - visibleCount;
+
+    get('showMore').hidden = remaining <= 0;
+
+    get('showMore').textContent =
+        `Показать ещё ${Math.min(
+            config.pageSize,
+            Math.max(remaining, 0)
+        )} ↓`;
+}
+
+// АВТОМАТИЧЕСКОЕ ОБНОВЛЕНИЕ МИНИМАЛЬНЫХ ЦЕН
+
+function updateMinimumPrices() {
+
+    document.querySelectorAll('[data-min]')
+        .forEach(element => {
+
+            const prices = services
+                .filter(item =>
+                    item.category === element.dataset.min &&
+                    item.price !== null
+                )
+                .map(item => item.price);
+
+            element.textContent = prices.length
+                ? 'от ' + formatPrice(Math.min(...prices))
+                : 'По запросу';
+        });
+}
+
+// СОБЫТИЯ ПОИСКА
+
+get('searchInput').addEventListener('input', () => {
+
+    visibleCount = config.pageSize;
+
+    renderPrices();
+});
+
+get('clearSearch').addEventListener('click', () => {
+
+    get('searchInput').value = '';
+
+    visibleCount = config.pageSize;
+
+    renderPrices();
+
+    get('searchInput').focus();
+});
+
+get('sortSelect').addEventListener('change', () => {
+
+    visibleCount = config.pageSize;
+
+    renderPrices();
+});
+
+get('showMore').addEventListener('click', () => {
+
+    visibleCount += config.pageSize;
+
+    renderPrices();
+});
+
+document.querySelectorAll('[data-category]')
+    .forEach(link => {
+
+        link.addEventListener('click', () => {
+
+            activeCategory = link.dataset.category;
+
+            get('searchInput').value = '';
+
+            visibleCount = config.pageSize;
+
+            renderTabs();
+            renderPrices();
+        });
+    });
+
+// ЗАПОЛНЕНИЕ ФОРМЫ УСЛУГАМИ
+
+function populateBooking() {
+
+    const select = get('bookingService');
+
+    select.replaceChildren();
+
+    select.add(
+        new Option('Выберите услугу', '')
+    );
+
+    select.add(
+        new Option(
+            'Нужна консультация',
+            'Нужна консультация'
+        )
+    );
+
+    const categories = [
+        ...new Set(
+            services.map(item => item.category)
+        )
+    ];
+
+    categories.forEach(category => {
+
+        const group = document.createElement('optgroup');
+
+        group.label = category;
+
+        services
+            .filter(item => item.category === category)
+            .forEach(service => {
+
+                const text =
+                    service.name + ' — ' +
+                    formatPrice(service.price);
+
+                group.appendChild(
+                    new Option(text, text)
+                );
+            });
+
+        select.appendChild(group);
+    });
+}
+
+function chooseService(service) {
+
+    get('bookingService').value = service;
+
+    get('booking').scrollIntoView({
+        behavior: 'smooth'
+    });
+}
+
+// ОТПРАВКА В WHATSAPP
+
+get('bookingForm').addEventListener('submit', event => {
+
+    event.preventDefault();
+
+    const name = get('clientName').value.trim();
+
+    const pet = get('petInfo').value.trim();
+
+    const service = get('bookingService').value;
+
+    const date = get('bookingDate').value;
+
+    const comment = get('bookingComment').value.trim();
+
+    if (!name || !pet || !service) {
+
+        alert('Пожалуйста, заполните обязательные поля.');
+
+        return;
+    }
+
+    const formattedDate = date
+        ? date.split('-').reverse().join('.')
+        : 'По согласованию';
+
+    const message = [
+
+        'Здравствуйте, Dog Corleone! 🐾',
+
+        '',
+
+        'Хочу записать питомца.',
+
+        '',
+
+        `Имя: ${name}`,
+
+        `Питомец: ${pet}`,
+
+        `Услуга: ${service}`,
+
+        `Желаемая дата: ${formattedDate}`,
+
+        comment ? `Комментарий: ${comment}` : '',
+
+        '',
+
+        'Подскажите, пожалуйста, свободное время и итоговую стоимость.'
+
+    ].join('\n');
+
+    const link =
+        `https://wa.me/${config.phone}?text=` +
+        encodeURIComponent(message);
+
+    window.open(link, '_blank', 'noopener,noreferrer');
+});
+
+// МОСКОВСКОЕ ВРЕМЯ
+
+function updateTime() {
+
+    const now = new Date();
+
+    const hour = Number(
+
+        new Intl.DateTimeFormat('en-GB', {
+
+            timeZone: config.timezone,
+
+            hour: '2-digit',
+
+            hourCycle: 'h23'
+
+        }).format(now)
+    );
+
+    const isOpen =
+        hour >= config.openHour &&
+        hour < config.closeHour;
+
+    get('status').classList.toggle('closed', !isOpen);
+
+    if (isOpen) {
+
+        get('statusText').textContent =
+            'Сейчас открыто · до 22:00';
+
+    } else if (hour < config.openHour) {
+
+        get('statusText').textContent =
+            'Откроемся сегодня в 10:00';
+
+    } else {
+
+        get('statusText').textContent =
+            'Откроемся завтра в 10:00';
+    }
+
+    const parts = new Intl.DateTimeFormat('en-GB', {
+
+        timeZone: config.timezone,
+
+        year: 'numeric',
+
+        month: '2-digit',
+
+        day: '2-digit'
+
+    }).formatToParts(now);
+
+    const values = {};
+
+    parts.forEach(part => {
+
+        values[part.type] = part.value;
+    });
+
+    get('bookingDate').min =
+        `${values.year}-${values.month}-${values.day}`;
+}
+
+updateTime();
+
+setInterval(updateTime, 60000);
+
+// МОБИЛЬНОЕ МЕНЮ
+
+function closeMenu() {
+
+    get('navLinks').classList.remove('active');
+
+    get('menuBtn').textContent = '☰';
+
+    get('menuBtn').setAttribute('aria-expanded', 'false');
+
+    get('menuBtn').setAttribute(
+        'aria-label',
+        'Открыть меню'
+    );
+}
+
+get('menuBtn').addEventListener('click', () => {
+
+    const open =
+        get('navLinks').classList.toggle('active');
+
+    get('menuBtn').textContent = open ? '×' : '☰';
+
+    get('menuBtn').setAttribute(
+        'aria-expanded',
+        String(open)
+    );
+
+    get('menuBtn').setAttribute(
+        'aria-label',
+        open ? 'Закрыть меню' : 'Открыть меню'
+    );
+});
+
+document.querySelectorAll('.nav-links a')
+    .forEach(link => {
+
+        link.addEventListener('click', closeMenu);
+    });
+
+document.addEventListener('click', event => {
+
+    if (!event.target.closest('.navbar')) {
+
+        closeMenu();
+    }
+});
+
+// АНИМАЦИИ ПРИ ПРОКРУТКЕ
+
+if ('IntersectionObserver' in window) {
+
+    document.documentElement.classList.add('js');
+
+    const observer = new IntersectionObserver(entries => {
+
+        entries.forEach(entry => {
+
+            if (entry.isIntersecting) {
+
+                entry.target.classList.add('visible');
+
+                observer.unobserve(entry.target);
+            }
+        });
+
+    }, {
+        threshold: .08
+    });
+
+    document.querySelectorAll('.reveal')
+        .forEach(element => {
+
+            observer.observe(element);
+        });
+}
+
+// ПАРАЛЛАКС НА ПЕРВОМ ЭКРАНЕ
+
+const hero = document.querySelector('.hero-visual');
+
+const border = document.querySelector('.hero-border');
+
+if (
+    matchMedia('(pointer: fine)').matches &&
+    !matchMedia('(prefers-reduced-motion: reduce)').matches
+) {
+
+    hero.addEventListener('mousemove', event => {
+
+        const rect = hero.getBoundingClientRect();
+
+        const x =
+            (event.clientX - rect.left) / rect.width - .5;
+
+        const y =
+            (event.clientY - rect.top) / rect.height - .5;
+
+        border.style.transform =
+            `rotate(${5 + x * 5}deg)
+             translate(${x * 18}px, ${y * 18}px)`;
+    });
+
+    hero.addEventListener('mouseleave', () => {
+
+        border.style.transform = 'rotate(5deg)';
+    });
+}
+
+// =========================================
+// РЕДАКТОР ПРАЙС-ЛИСТА
+// =========================================
+
+function openEditor() {
+
+    get('editorText').value = currentData;
+
+    get('editorMessage').textContent = '';
+
+    get('editor').hidden = false;
+
+    document.body.style.overflow = 'hidden';
+
+    get('editorText').focus();
+}
+
+function closeEditor() {
+
+    get('editor').hidden = true;
+
+    document.body.style.overflow = '';
+
+    if (location.hash === '#edit') {
+
+        location.hash = 'prices';
+    }
+}
+
+function checkEditor() {
+
+    if (location.hash === '#edit') {
+
+        openEditor();
+
+    } else {
+
+        get('editor').hidden = true;
+
+        document.body.style.overflow = '';
+    }
+}
+
+get('closeEditor').addEventListener('click', closeEditor);
+
+window.addEventListener('hashchange', checkEditor);
+
+document.addEventListener('keydown', event => {
+
+    if (event.key === 'Escape') {
+
+        closeMenu();
+
+        if (!get('editor').hidden) {
+
+            closeEditor();
+        }
+    }
+});
+
+// ПРОСМОТР ИЗМЕНЕНИЙ
+
+get('previewPrices').addEventListener('click', () => {
+
+    try {
+
+        const text = get('editorText').value.trim();
+
+        const updatedServices = parsePrices(text);
+
+        services = updatedServices;
+
+        currentData = text;
+
+        activeCategory = 'Все услуги';
+
+        visibleCount = config.pageSize;
+
+        get('searchInput').value = '';
+
+        renderTabs();
+
+        renderPrices();
+
+        updateMinimumPrices();
+
+        populateBooking();
+
+        closeEditor();
+
+        get('prices').scrollIntoView({
+            behavior: 'smooth'
+        });
+
+    } catch (error) {
+
+        get('editorMessage').textContent =
+            error.message;
+    }
+});
+
+// СКАЧИВАНИЕ ОБНОВЛЕННОГО HTML-ФАЙЛА
+
+get('downloadSite').addEventListener('click', () => {
+
+    try {
+
+        const text = get('editorText').value.trim();
+
+        const updatedServices = parsePrices(text);
+
+        const copy = originalTemplate.cloneNode(true);
+
+        const dataBlock = copy.querySelector('#priceData');
+
+        dataBlock.textContent = '\n' + text + '\n';
+
+        copy.querySelector('#editor').hidden = true;
+
+        const html =
+            '<!DOCTYPE html>\n' + copy.outerHTML;
+
+        const blob = new Blob([html], {
+
+            type: 'text/html;charset=utf-8'
+        });
+
+        const url = URL.createObjectURL(blob);
+
+        const link = document.createElement('a');
+
+        link.href = url;
+
+        link.download = 'index.html';
+
+        document.body.appendChild(link);
+
+        link.click();
+
+        link.remove();
+
+        setTimeout(() => {
+
+            URL.revokeObjectURL(url);
+
+        }, 5000);
+
+        get('editorMessage').style.color = '#346236';
+
+        get('editorMessage').textContent =
+            `Файл подготовлен. Услуг: ${updatedServices.length}. ` +
+            'Замените старый index.html скачанным файлом.';
+
+    } catch (error) {
+
+        get('editorMessage').style.color = '#963e36';
+
+        get('editorMessage').textContent =
+            error.message;
+    }
+});
+
+// ИНИЦИАЛИЗАЦИЯ
+
+renderTabs();
+
+renderPrices();
+
+updateMinimumPrices();
+
+populateBooking();
+
+checkEditor();
+
+get('year').textContent =
+    new Date().getFullYear();
+
+</script>
+
+</body>
+</html>
