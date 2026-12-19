@@ -1,0 +1,2273 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#ffda32">
+    <title>Красота Собачья — груминг-салон в Москве</title>
+    <meta name="description" content="Красота Собачья — груминг-салон в Москве. Красноказарменная улица, 3. Ежедневно с 10:00 до 20:00. Запись по телефону +7 (910) 407-90-40.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;500;600;700;800;900&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --yellow: #ffdb36;
+            --pink: #ff83bc;
+            --purple: #6743e8;
+            --ink: #251936;
+            --paper: #fffaf0;
+            --green: #cbf45d;
+            --white: #fff;
+            --line: 2.5px solid var(--ink);
+            --shadow: 5px 5px 0 var(--ink);
+            --heading: 'Unbounded', sans-serif;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 100px;
+        }
+
+        body {
+            background: var(--paper);
+            color: var(--ink);
+            font-family: 'Manrope', sans-serif;
+            overflow-x: hidden;
+        }
+
+        ::selection {
+            background: var(--pink);
+            color: var(--ink);
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        button {
+            font: inherit;
+            cursor: pointer;
+            color: inherit;
+        }
+
+        a:focus-visible,
+        button:focus-visible,
+        summary:focus-visible {
+            outline: 4px solid #3289ff;
+            outline-offset: 5px;
+        }
+
+        img, svg {
+            display: block;
+            max-width: 100%;
+        }
+
+        .container {
+            width: min(1240px, 90%);
+            margin: 0 auto;
+        }
+
+        h1, h2, h3 {
+            font-family: var(--heading);
+            font-weight: 800;
+            letter-spacing: -0.055em;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 14px;
+            padding: 19px 28px;
+            border: var(--line);
+            border-radius: 100px;
+            background: var(--ink);
+            color: white;
+            font-size: 16px;
+            font-weight: 800;
+            transition: transform .25s, box-shadow .25s;
+        }
+
+        .btn:hover {
+            transform: translate(-3px, -3px);
+            box-shadow: 5px 5px 0 var(--pink);
+        }
+
+        .btn:active {
+            transform: translate(2px, 2px);
+            box-shadow: none;
+        }
+
+        .btn-light {
+            background: var(--paper);
+            color: var(--ink);
+        }
+
+        .btn-pink {
+            background: var(--pink);
+            color: var(--ink);
+            box-shadow: var(--shadow);
+        }
+
+        .btn-pink:hover {
+            box-shadow: 8px 8px 0 var(--ink);
+        }
+
+        .btn-yellow {
+            background: var(--yellow);
+            color: var(--ink);
+            box-shadow: var(--shadow);
+        }
+
+        .arrow {
+            font-size: 25px;
+            line-height: 1;
+        }
+
+        /* HEADER */
+
+        header {
+            background: var(--yellow);
+            padding: 24px 0;
+            position: relative;
+            z-index: 10;
+        }
+
+        .nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 24px;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 11px;
+            flex-shrink: 0;
+            font-family: var(--heading);
+            font-size: 18px;
+            font-weight: 900;
+            line-height: 1.07;
+            letter-spacing: -1px;
+            text-transform: uppercase;
+        }
+
+        .logo-mark {
+            width: 53px;
+            height: 53px;
+            background: var(--pink);
+            border: var(--line);
+            border-radius: 50%;
+            display: grid;
+            place-items: center;
+            transform: rotate(-12deg);
+            transition: transform .3s;
+        }
+
+        .logo:hover .logo-mark {
+            transform: rotate(12deg);
+        }
+
+        .logo-mark svg {
+            width: 35px;
+        }
+
+        nav {
+            display: flex;
+            align-items: center;
+            gap: 32px;
+            font-weight: 800;
+            font-size: 15px;
+        }
+
+        nav a {
+            position: relative;
+        }
+
+        nav a::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--ink);
+            transition: width .25s;
+        }
+
+        nav a:hover::after {
+            width: 100%;
+        }
+
+        .header-phone {
+            white-space: nowrap;
+            padding: 14px 22px;
+            font-size: 15px;
+        }
+
+        .burger {
+            display: none;
+            width: 46px;
+            height: 46px;
+            border: var(--line);
+            border-radius: 50%;
+            background: var(--paper);
+            font-size: 23px;
+        }
+
+        /* HERO */
+
+        .hero {
+            background: var(--yellow);
+            position: relative;
+            overflow: hidden;
+            padding: 65px 0 105px;
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1.08fr .92fr;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .eyebrow {
+            display: inline-flex;
+            align-items: center;
+            gap: 9px;
+            background: var(--paper);
+            border: 2px solid var(--ink);
+            border-radius: 50px;
+            padding: 10px 17px;
+            font-size: 12px;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: .9px;
+        }
+
+        .status-dot {
+            width: 10px;
+            height: 10px;
+            background: var(--green);
+            border: 1.5px solid var(--ink);
+            border-radius: 50%;
+        }
+
+        h1 {
+            font-size: clamp(48px, 6.25vw, 88px);
+            line-height: 1.08;
+            margin: 30px 0;
+            position: relative;
+            z-index: 2;
+        }
+
+        .purple-word {
+            color: var(--purple);
+            display: inline-block;
+            position: relative;
+        }
+
+        .purple-word::after {
+            content: '';
+            width: 100%;
+            height: 14px;
+            border-top: 7px solid var(--pink);
+            border-radius: 50%;
+            position: absolute;
+            bottom: -13px;
+            left: 0;
+            transform: rotate(-3deg);
+        }
+
+        .hero-text {
+            max-width: 490px;
+            font-size: 19px;
+            font-weight: 600;
+            line-height: 1.6;
+            margin-bottom: 34px;
+        }
+
+        .hero-actions {
+            display: flex;
+            align-items: center;
+            gap: 24px;
+            flex-wrap: wrap;
+        }
+
+        .text-link {
+            font-size: 16px;
+            font-weight: 800;
+            border-bottom: 2px solid currentColor;
+            padding-bottom: 3px;
+            transition: color .25s;
+        }
+
+        .text-link:hover {
+            color: var(--purple);
+        }
+
+        .hero-address {
+            margin-top: 34px;
+            display: flex;
+            align-items: center;
+            gap: 9px;
+            font-size: 14px;
+            font-weight: 700;
+        }
+
+        .hero-address svg {
+            width: 20px;
+        }
+
+        .hero-art {
+            position: relative;
+            min-width: 0;
+            isolation: isolate;
+        }
+
+        .art-background {
+            position: absolute;
+            width: 95%;
+            height: 90%;
+            top: 6%;
+            left: 3%;
+            background: var(--purple);
+            border: 3px solid var(--ink);
+            border-radius: 47% 53% 43% 57% / 54% 42% 58% 46%;
+            transform: rotate(-8deg);
+            z-index: -1;
+        }
+
+        .dog {
+            width: 100%;
+            position: relative;
+            z-index: 1;
+            animation: floating 5s ease-in-out infinite;
+            filter: drop-shadow(5px 9px 0 rgba(37,25,54,.15));
+        }
+
+        @keyframes floating {
+            0%, 100% { transform: translateY(0) rotate(-2deg); }
+            50% { transform: translateY(-12px) rotate(2deg); }
+        }
+
+        .hero-sticker {
+            position: absolute;
+            top: 0;
+            right: -3%;
+            width: 135px;
+            height: 135px;
+            background: var(--green);
+            border: 3px solid var(--ink);
+            border-radius: 50%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            transform: rotate(13deg);
+            z-index: 3;
+            box-shadow: 4px 4px 0 var(--ink);
+            font-family: var(--heading);
+            font-size: 13px;
+            line-height: 1.4;
+            font-weight: 800;
+        }
+
+        .hero-sticker span {
+            font-size: 32px;
+            line-height: 1.2;
+        }
+
+        .speech {
+            position: absolute;
+            bottom: 10%;
+            left: -5%;
+            z-index: 3;
+            background: var(--paper);
+            border: 3px solid var(--ink);
+            border-radius: 50px;
+            padding: 19px 27px;
+            font-family: var(--heading);
+            font-size: 18px;
+            font-weight: 800;
+            transform: rotate(-9deg);
+            box-shadow: 4px 4px 0 var(--ink);
+        }
+
+        .speech::after {
+            content: '';
+            position: absolute;
+            width: 17px;
+            height: 17px;
+            background: var(--paper);
+            border-right: 3px solid var(--ink);
+            border-bottom: 3px solid var(--ink);
+            transform: rotate(45deg);
+            bottom: -11px;
+            right: 32px;
+        }
+
+        .sparkle {
+            position: absolute;
+            font-size: 67px;
+            line-height: 1;
+            z-index: 2;
+            color: var(--paper);
+            -webkit-text-stroke: 2px var(--ink);
+            animation: sparkle 3s ease-in-out infinite;
+        }
+
+        .sparkle.one {
+            top: 9%;
+            left: 1%;
+        }
+
+        .sparkle.two {
+            bottom: 15%;
+            right: 0;
+            color: var(--pink);
+            animation-delay: 1.2s;
+        }
+
+        @keyframes sparkle {
+            50% { transform: rotate(18deg) scale(.8); }
+        }
+
+        /* MARQUEE */
+
+        .ticker {
+            background: var(--pink);
+            border-top: 3px solid var(--ink);
+            border-bottom: 3px solid var(--ink);
+            overflow: hidden;
+            padding: 19px 0;
+            transform: rotate(-2deg) scale(1.03);
+            position: relative;
+            z-index: 4;
+            margin-top: -22px;
+        }
+
+        .ticker-track {
+            display: flex;
+            width: max-content;
+            animation: ticker 30s linear infinite;
+        }
+
+        .ticker-group {
+            display: flex;
+            align-items: center;
+            gap: 35px;
+            padding-right: 35px;
+            white-space: nowrap;
+            font-family: var(--heading);
+            text-transform: uppercase;
+            font-size: 22px;
+            letter-spacing: -.8px;
+            font-weight: 800;
+        }
+
+        .ticker-group b {
+            font-size: 28px;
+        }
+
+        @keyframes ticker {
+            to { transform: translateX(-50%); }
+        }
+
+        /* SERVICES */
+
+        .section {
+            padding: 115px 0;
+        }
+
+        .section-label {
+            color: var(--purple);
+            font-weight: 800;
+            font-size: 13px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 18px;
+        }
+
+        h2 {
+            font-size: clamp(35px, 4.6vw, 65px);
+            line-height: 1.15;
+        }
+
+        .section-intro {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-end;
+            gap: 30px;
+            margin-bottom: 48px;
+        }
+
+        .section-intro p {
+            max-width: 365px;
+            font-size: 17px;
+            line-height: 1.7;
+            font-weight: 600;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+        }
+
+        .card {
+            border: var(--line);
+            border-radius: 30px;
+            padding: 26px;
+            min-height: 330px;
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            text-align: left;
+            box-shadow: var(--shadow);
+            transition: transform .3s, box-shadow .3s;
+        }
+
+        .card:hover {
+            transform: translateY(-9px) rotate(-2deg);
+            box-shadow: 8px 10px 0 var(--ink);
+        }
+
+        .card:nth-child(even):hover {
+            transform: translateY(-9px) rotate(2deg);
+        }
+
+        .card:nth-child(1) {
+            background: var(--yellow);
+        }
+
+        .card:nth-child(2) {
+            background: var(--pink);
+        }
+
+        .card:nth-child(3) {
+            background: var(--green);
+        }
+
+        .card:nth-child(4) {
+            background: #c5b5ff;
+        }
+
+        .card-top {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            width: 100%;
+        }
+
+        .card-icon {
+            width: 98px;
+            height: 98px;
+            transition: transform .3s;
+        }
+
+        .card:hover .card-icon {
+            transform: rotate(-12deg) scale(1.1);
+        }
+
+        .card-number {
+            font-family: var(--heading);
+            font-size: 12px;
+            opacity: .65;
+        }
+
+        .card h3 {
+            font-size: clamp(18px, 1.7vw, 23px);
+            margin: 25px 0 12px;
+            letter-spacing: -.7px;
+            line-height: 1.3;
+        }
+
+        .card p {
+            font-size: 15px;
+            line-height: 1.55;
+            font-weight: 600;
+            margin-bottom: 22px;
+        }
+
+        .card-link {
+            margin-top: auto;
+            font-weight: 800;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            width: 100%;
+            font-size: 14px;
+        }
+
+        .round-arrow {
+            width: 35px;
+            height: 35px;
+            display: grid;
+            place-items: center;
+            border: 2px solid var(--ink);
+            border-radius: 50%;
+            background: var(--paper);
+            font-size: 21px;
+            transition: transform .25s;
+        }
+
+        .card:hover .round-arrow {
+            transform: rotate(45deg);
+        }
+
+        .services-note {
+            border: 2px dashed var(--ink);
+            border-radius: 24px;
+            margin-top: 36px;
+            padding: 25px 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 25px;
+        }
+
+        .services-note p {
+            font-weight: 600;
+            line-height: 1.6;
+            max-width: 680px;
+        }
+
+        .services-note strong {
+            display: block;
+            font-size: 19px;
+            margin-bottom: 5px;
+        }
+
+        .services-note a {
+            flex-shrink: 0;
+        }
+
+        /* ABOUT */
+
+        .about {
+            background: var(--purple);
+            color: white;
+            border-top: 3px solid var(--ink);
+            border-bottom: 3px solid var(--ink);
+            overflow: hidden;
+        }
+
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 95px;
+            align-items: center;
+        }
+
+        .about-photo {
+            position: relative;
+            padding: 22px;
+        }
+
+        .photo-frame {
+            background: var(--paper);
+            padding: 14px 14px 28px;
+            border: 3px solid var(--ink);
+            border-radius: 25px;
+            box-shadow: 9px 9px 0 var(--ink);
+            transform: rotate(-5deg);
+            color: var(--ink);
+            transition: transform .4s;
+        }
+
+        .photo-frame:hover {
+            transform: rotate(0);
+        }
+
+        .photo-frame img {
+            width: 100%;
+            aspect-ratio: 1.15;
+            object-fit: cover;
+            border-radius: 14px;
+            border: 2px solid var(--ink);
+            background: var(--yellow);
+        }
+
+        .photo-caption {
+            text-align: center;
+            font-family: var(--heading);
+            font-size: 18px;
+            font-weight: 700;
+            margin-top: 22px;
+            letter-spacing: -.5px;
+        }
+
+        .tape {
+            width: 125px;
+            height: 42px;
+            background: rgba(255,219,54,.85);
+            position: absolute;
+            top: -1px;
+            left: 36%;
+            z-index: 2;
+            transform: rotate(7deg);
+            clip-path: polygon(2% 0, 100% 0, 97% 20%, 100% 40%, 97% 60%, 100% 100%, 0 100%, 3% 80%, 0 60%, 3% 40%, 0 20%);
+        }
+
+        .photo-heart {
+            position: absolute;
+            bottom: 5px;
+            right: -15px;
+            font-size: 96px;
+            color: var(--pink);
+            -webkit-text-stroke: 3px var(--ink);
+            transform: rotate(15deg);
+        }
+
+        .about .section-label {
+            color: var(--green);
+        }
+
+        .about h2 span {
+            color: var(--yellow);
+        }
+
+        .about-copy > p {
+            font-size: 18px;
+            line-height: 1.7;
+            margin: 26px 0 30px;
+            font-weight: 500;
+            max-width: 520px;
+        }
+
+        .about-list {
+            list-style: none;
+            display: grid;
+            gap: 18px;
+            margin-bottom: 34px;
+        }
+
+        .about-list li {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            font-weight: 700;
+            font-size: 17px;
+        }
+
+        .check {
+            display: grid;
+            place-items: center;
+            width: 32px;
+            height: 32px;
+            flex-shrink: 0;
+            background: var(--green);
+            color: var(--ink);
+            border: 2px solid var(--ink);
+            border-radius: 50%;
+            font-weight: 900;
+        }
+
+        /* FAQ */
+
+        .faq-grid {
+            display: grid;
+            grid-template-columns: .8fr 1.2fr;
+            gap: 80px;
+        }
+
+        .faq-intro p {
+            margin-top: 24px;
+            font-size: 17px;
+            line-height: 1.7;
+            max-width: 360px;
+            font-weight: 600;
+        }
+
+        .faq-intro .btn {
+            margin-top: 25px;
+        }
+
+        .faq-list {
+            display: grid;
+            align-content: start;
+            gap: 14px;
+        }
+
+        details {
+            background: white;
+            border: var(--line);
+            border-radius: 22px;
+            overflow: hidden;
+            transition: background .25s;
+        }
+
+        details[open] {
+            background: var(--yellow);
+        }
+
+        summary {
+            list-style: none;
+            padding: 23px 25px;
+            font-weight: 800;
+            font-size: 18px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 16px;
+            cursor: pointer;
+        }
+
+        summary::-webkit-details-marker {
+            display: none;
+        }
+
+        summary::after {
+            content: '+';
+            width: 34px;
+            height: 34px;
+            flex-shrink: 0;
+            display: grid;
+            place-items: center;
+            background: var(--paper);
+            border: 2px solid var(--ink);
+            border-radius: 50%;
+            font-size: 24px;
+            line-height: 1;
+            transition: transform .25s;
+        }
+
+        details[open] summary::after {
+            transform: rotate(45deg);
+        }
+
+        details p {
+            padding: 0 25px 26px;
+            font-size: 16px;
+            font-weight: 600;
+            line-height: 1.65;
+        }
+
+        /* CONTACTS */
+
+        .contacts {
+            background: var(--yellow);
+            border-top: 3px solid var(--ink);
+            position: relative;
+        }
+
+        .contacts-grid {
+            display: grid;
+            grid-template-columns: .95fr 1.05fr;
+            align-items: center;
+            gap: 65px;
+        }
+
+        .contacts h2 {
+            margin-bottom: 35px;
+        }
+
+        .contact-item {
+            margin-bottom: 23px;
+        }
+
+        .contact-item small {
+            display: block;
+            font-size: 12px;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 1.6px;
+            margin-bottom: 7px;
+        }
+
+        .contact-item p,
+        .contact-item > a {
+            font-size: 22px;
+            line-height: 1.4;
+            font-weight: 800;
+        }
+
+        .contact-item > a:hover {
+            color: var(--purple);
+        }
+
+        .map-wrap {
+            height: 465px;
+            border: 3px solid var(--ink);
+            border-radius: 32px;
+            overflow: hidden;
+            box-shadow: 8px 8px 0 var(--ink);
+            position: relative;
+            background: var(--paper);
+        }
+
+        .map-wrap iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+
+        .map-link {
+            position: absolute;
+            bottom: 20px;
+            left: 20px;
+            background: var(--paper);
+            color: var(--ink);
+            padding: 14px 22px;
+            font-size: 14px;
+        }
+
+        .contact-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin-top: 32px;
+        }
+
+        /* FOOTER */
+
+        footer {
+            background: var(--ink);
+            color: var(--paper);
+            padding: 45px 0;
+        }
+
+        .footer-grid {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 30px;
+        }
+
+        .footer-grid p {
+            font-size: 13px;
+            color: #c9bfd8;
+        }
+
+        .footer-grid .logo {
+            font-size: 16px;
+        }
+
+        .back-top {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: grid;
+            place-items: center;
+            color: var(--ink);
+            background: var(--yellow);
+            font-size: 27px;
+            font-weight: 800;
+            transition: transform .25s;
+        }
+
+        .back-top:hover {
+            transform: translateY(-5px);
+        }
+
+        /* DIALOG */
+
+        dialog {
+            width: min(460px, 92%);
+            margin: auto;
+            padding: 35px;
+            border: 3px solid var(--ink);
+            border-radius: 30px;
+            background: var(--paper);
+            color: var(--ink);
+            box-shadow: 8px 8px 0 var(--ink);
+        }
+
+        dialog::backdrop {
+            background: rgba(37,25,54,.7);
+            backdrop-filter: blur(5px);
+        }
+
+        dialog h3 {
+            font-size: 27px;
+            line-height: 1.3;
+            margin: 16px 0;
+        }
+
+        dialog p {
+            font-size: 16px;
+            font-weight: 600;
+            line-height: 1.6;
+        }
+
+        .dialog-close {
+            position: absolute;
+            top: 17px;
+            right: 17px;
+            width: 37px;
+            height: 37px;
+            border-radius: 50%;
+            border: 2px solid var(--ink);
+            background: var(--pink);
+            font-size: 23px;
+        }
+
+        .dialog-question {
+            margin: 20px 0;
+            padding: 17px;
+            border: 2px dashed var(--ink);
+            background: var(--yellow);
+            border-radius: 16px;
+        }
+
+        dialog .btn {
+            width: 100%;
+        }
+
+        .dialog-hours {
+            font-size: 13px;
+            text-align: center;
+            margin-top: 16px;
+        }
+
+        .mobile-call {
+            display: none;
+        }
+
+        /* SCROLL ANIMATIONS */
+
+        .js .reveal {
+            opacity: 0;
+            transform: translateY(28px);
+            transition: opacity .65s ease, transform .65s ease;
+        }
+
+        .js .reveal.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* RESPONSIVE */
+
+        @media (max-width: 1050px) {
+            nav {
+                gap: 18px;
+                font-size: 14px;
+            }
+
+            .cards {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 25px;
+            }
+
+            .card h3 {
+                font-size: 24px;
+            }
+
+            .about-grid {
+                gap: 55px;
+            }
+
+            .hero-sticker {
+                width: 108px;
+                height: 108px;
+                font-size: 11px;
+            }
+
+            .speech {
+                font-size: 15px;
+            }
+
+            .hero {
+                padding-top: 50px;
+            }
+
+            .contacts-grid {
+                gap: 40px;
+            }
+        }
+
+        @media (max-width: 850px) {
+            .burger {
+                display: block;
+            }
+
+            nav {
+                display: none;
+                position: absolute;
+                top: 88px;
+                left: 5%;
+                right: 5%;
+                flex-direction: column;
+                align-items: stretch;
+                padding: 26px;
+                background: var(--paper);
+                border: var(--line);
+                border-radius: 24px;
+                box-shadow: var(--shadow);
+                font-size: 18px;
+            }
+
+            nav.open {
+                display: flex;
+            }
+
+            .header-phone {
+                margin-left: auto;
+            }
+
+            .hero-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .hero-content {
+                text-align: center;
+            }
+
+            .hero-text {
+                margin-left: auto;
+                margin-right: auto;
+            }
+
+            .hero-actions,
+            .hero-address {
+                justify-content: center;
+            }
+
+            h1 {
+                font-size: clamp(50px, 9.4vw, 75px);
+            }
+
+            .hero-art {
+                width: min(510px, 92%);
+                margin: 30px auto 0;
+            }
+
+            .section {
+                padding: 85px 0;
+            }
+
+            .section-intro {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            .section-intro p {
+                max-width: 550px;
+            }
+
+            .about-grid,
+            .faq-grid,
+            .contacts-grid {
+                grid-template-columns: 1fr;
+                gap: 50px;
+            }
+
+            .about-photo {
+                width: min(520px, 95%);
+                margin: auto;
+                order: 2;
+            }
+
+            .about-copy {
+                order: 1;
+            }
+
+            .faq-intro p {
+                max-width: 550px;
+            }
+
+            .services-note {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            .map-wrap {
+                height: 400px;
+            }
+        }
+
+        @media (max-width: 540px) {
+            .container {
+                width: 89%;
+            }
+
+            header {
+                padding: 18px 0;
+            }
+
+            .logo {
+                font-size: 15px;
+            }
+
+            .logo-mark {
+                width: 45px;
+                height: 45px;
+            }
+
+            .header-phone {
+                display: none;
+            }
+
+            .hero {
+                padding: 37px 0 78px;
+            }
+
+            h1 {
+                font-size: clamp(37px, 9.5vw, 51px);
+                margin: 24px 0 28px;
+                letter-spacing: -.055em;
+            }
+
+            .hero-text {
+                font-size: 16px;
+                margin-bottom: 27px;
+            }
+
+            .hero-actions {
+                flex-direction: column;
+                gap: 22px;
+            }
+
+            .hero-actions .btn {
+                width: 100%;
+                max-width: 330px;
+            }
+
+            .eyebrow {
+                font-size: 10px;
+                padding: 9px 13px;
+            }
+
+            .hero-address {
+                font-size: 12px;
+                margin-top: 26px;
+            }
+
+            .hero-sticker {
+                width: 90px;
+                height: 90px;
+                font-size: 9px;
+                right: -7px;
+            }
+
+            .hero-sticker span {
+                font-size: 23px;
+            }
+
+            .speech {
+                font-size: 12px;
+                padding: 14px 18px;
+                left: -7px;
+            }
+
+            .sparkle {
+                font-size: 45px;
+            }
+
+            .ticker {
+                padding: 13px 0;
+            }
+
+            .ticker-group {
+                font-size: 15px;
+                gap: 23px;
+                padding-right: 23px;
+            }
+
+            .section {
+                padding: 70px 0;
+            }
+
+            h2 {
+                font-size: clamp(30px, 7.7vw, 42px);
+            }
+
+            .section-intro {
+                gap: 20px;
+                margin-bottom: 30px;
+            }
+
+            .section-intro p {
+                font-size: 16px;
+            }
+
+            .cards {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+
+            .card {
+                min-height: 270px;
+                padding: 24px;
+            }
+
+            .card-icon {
+                width: 80px;
+                height: 80px;
+            }
+
+            .card h3 {
+                margin: 18px 0 10px;
+            }
+
+            .services-note {
+                padding: 22px;
+            }
+
+            .services-note .btn {
+                width: 100%;
+                font-size: 14px;
+            }
+
+            .about-copy > p {
+                font-size: 16px;
+            }
+
+            .about-list li {
+                font-size: 15px;
+            }
+
+            .about-photo {
+                padding: 10px;
+            }
+
+            .photo-caption {
+                font-size: 14px;
+            }
+
+            .photo-heart {
+                font-size: 70px;
+            }
+
+            .faq-grid {
+                gap: 32px;
+            }
+
+            summary {
+                font-size: 16px;
+                padding: 18px;
+            }
+
+            details p {
+                padding: 0 18px 20px;
+                font-size: 15px;
+            }
+
+            .contact-item p,
+            .contact-item > a {
+                font-size: 20px;
+            }
+
+            .contact-actions .btn {
+                width: 100%;
+            }
+
+            .map-wrap {
+                height: 340px;
+                border-radius: 22px;
+            }
+
+            .map-link {
+                left: 12px;
+                bottom: 12px;
+                font-size: 12px;
+            }
+
+            .footer-grid {
+                flex-wrap: wrap;
+            }
+
+            .footer-grid p {
+                order: 3;
+                width: 100%;
+            }
+
+            footer {
+                padding-bottom: 110px;
+            }
+
+            .mobile-call {
+                display: flex;
+                position: fixed;
+                bottom: max(15px, env(safe-area-inset-bottom));
+                left: 5%;
+                width: 90%;
+                z-index: 20;
+                transition: transform .3s;
+            }
+
+            .mobile-call.hidden {
+                transform: translateY(150%);
+            }
+
+            dialog {
+                padding: 27px;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            *,
+            *::before,
+            *::after {
+                animation: none !important;
+                transition: none !important;
+                scroll-behavior: auto !important;
+            }
+
+            .js .reveal {
+                opacity: 1;
+                transform: none;
+            }
+        }
+    </style>
+</head>
+
+<body id="top">
+
+    <!-- ЛОГОТИП -->
+    <svg width="0" height="0" style="position:absolute"
+         aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+        <symbol id="paw" viewBox="0 0 48 48">
+            <g fill="#251936">
+                <ellipse cx="9" cy="18" rx="5" ry="7"
+                         transform="rotate(-25 9 18)"/>
+                <ellipse cx="18" cy="10" rx="5" ry="7"/>
+                <ellipse cx="30" cy="10" rx="5" ry="7"/>
+                <ellipse cx="39" cy="18" rx="5" ry="7"
+                         transform="rotate(25 39 18)"/>
+                <path d="M24 19C17 19 15 25 10 30C4 37 10 45
+                         18 42C22 40 26 40 30 42C38 45 44 37
+                         38 30C33 25 31 19 24 19Z"/>
+            </g>
+        </symbol>
+    </svg>
+
+    <header>
+        <div class="container nav">
+            <a class="logo" href="#top">
+                <span class="logo-mark">
+                    <svg viewBox="0 0 48 48">
+                        <use href="#paw"/>
+                    </svg>
+                </span>
+                Красота<br>Собачья
+            </a>
+
+            <nav id="navigation">
+                <a href="#services">Уход</a>
+                <a href="#about">О салоне</a>
+                <a href="#faq">Вопросы</a>
+                <a href="#contacts">Контакты</a>
+            </nav>
+
+            <a class="btn header-phone" href="tel:+79104079040">
+                +7 (910) 407-90-40
+            </a>
+
+            <button class="burger" id="burger"
+                    aria-label="Открыть меню"
+                    aria-controls="navigation"
+                    aria-expanded="false">☰</button>
+        </div>
+    </header>
+
+    <main>
+        <!-- ПЕРВЫЙ ЭКРАН -->
+        <section class="hero">
+            <div class="container hero-grid">
+                <div class="hero-content">
+                    <div class="eyebrow">
+                        <span class="status-dot"></span>
+                        Груминг-салон • Москва
+                    </div>
+
+                    <h1>
+                        Хороший<br>
+                        мальчик.<br>
+                        Отличная<br>
+                        <span class="purple-word">стрижка!</span>
+                    </h1>
+
+                    <p class="hero-text">
+                        И девочкам тоже! Место для тех, у кого
+                        четыре лапы, мокрый нос и самые красивые
+                        глаза на свете.
+                    </p>
+
+                    <div class="hero-actions">
+                        <a href="tel:+79104079040" class="btn btn-pink">
+                            Записать хвостика
+                            <span class="arrow">↗</span>
+                        </a>
+                        <a href="#services" class="text-link">
+                            Какой уход выбрать?
+                        </a>
+                    </div>
+
+                    <a class="hero-address" href="#contacts">
+                        <svg viewBox="0 0 24 24" fill="none"
+                             stroke="currentColor" stroke-width="2.4">
+                            <path d="M20 10c0 6-8 12-8 12S4 16
+                                     4 10a8 8 0 1 1 16 0Z"/>
+                            <circle cx="12" cy="10" r="3"/>
+                        </svg>
+                        Красноказарменная ул., 3, Москва
+                    </a>
+                </div>
+
+                <div class="hero-art">
+                    <div class="art-background"></div>
+
+                    <span class="sparkle one">✦</span>
+                    <span class="sparkle two">✦</span>
+
+                    <div class="hero-sticker">
+                        <span>♥</span>
+                        Каждый день<br>
+                        10:00–20:00
+                    </div>
+
+                    <!-- Авторская векторная иллюстрация -->
+                    <svg class="dog" viewBox="0 0 550 570"
+                         role="img"
+                         aria-label="Улыбающийся пушистый пёс в розовой бандане"
+                         xmlns="http://www.w3.org/2000/svg">
+
+                        <g stroke="#251936" stroke-width="6"
+                           stroke-linecap="round" stroke-linejoin="round">
+
+                            <!-- Тело -->
+                            <path fill="#fffaf0"
+                                  d="M153 520C127 501 126 475 139 456
+                                  C121 431 143 401 167 393
+                                  C179 359 211 347 242 353
+                                  C275 329 315 346 328 363
+                                  C364 347 402 378 403 406
+                                  C432 419 434 453 418 471
+                                  C436 498 415 527 390 531
+                                  C354 550 193 551 153 520Z"/>
+
+                            <!-- Левое ухо -->
+                            <path fill="#c79058"
+                                  d="M155 123C102 98 65 133 65 181
+                                  C35 208 39 246 53 271
+                                  C32 304 56 342 87 349
+                                  C100 377 145 372 160 343
+                                  C193 331 193 288 179 263
+                                  C201 216 191 152 155 123Z"/>
+
+                            <!-- Правое ухо -->
+                            <path fill="#c79058"
+                                  d="M393 123C447 97 484 134 483 181
+                                  C513 208 509 246 495 271
+                                  C516 304 492 342 461 349
+                                  C448 377 403 372 388 343
+                                  C355 331 355 288 369 263
+                                  C347 216 357 152 393 123Z"/>
+
+                            <!-- Текстура ушей -->
+                            <path fill="none" stroke="#965e38" stroke-width="5"
+                                  d="M93 185Q71 216 89 240
+                                  M86 278Q70 303 101 320
+                                  M457 185Q477 216 459 240
+                                  M465 278Q481 303 450 320"/>
+
+                            <!-- Голова -->
+                            <path fill="#fffaf0"
+                                  d="M133 152
+                                  C105 121 132 78 168 83
+                                  C170 47 209 34 235 54
+                                  C256 18 306 21 324 54
+                                  C356 32 397 53 397 85
+                                  C438 73 462 116 437 147
+                                  C471 164 471 203 451 222
+                                  C473 249 459 283 438 294
+                                  C452 326 429 352 401 359
+                                  C397 391 364 404 336 396
+                                  C317 421 281 422 263 408
+                                  C236 428 203 410 194 392
+                                  C164 401 133 380 135 351
+                                  C100 347 88 313 105 287
+                                  C75 263 87 226 106 213
+                                  C83 190 102 155 133 152Z"/>
+
+                            <!-- Пятно -->
+                            <path fill="#eab979" stroke="none"
+                                  d="M152 174
+                                  C126 143 149 109 178 113
+                                  C190 87 227 91 238 116
+                                  C266 122 269 155 249 172
+                                  C263 201 240 224 215 222
+                                  C199 248 158 234 160 204
+                                  C138 201 136 181 152 174Z"/>
+
+                            <!-- Брови -->
+                            <path fill="none" stroke-width="8"
+                                  d="M172 159Q195 144 218 157
+                                  M333 157Q354 143 377 159"/>
+
+                            <!-- Глаза -->
+                            <ellipse cx="202" cy="206"
+                                     rx="19" ry="24" fill="#251936"/>
+                            <ellipse cx="347" cy="206"
+                                     rx="19" ry="24" fill="#251936"/>
+
+                            <circle cx="194" cy="197" r="7"
+                                    fill="white" stroke="none"/>
+                            <circle cx="339" cy="197" r="7"
+                                    fill="white" stroke="none"/>
+
+                            <!-- Щёки -->
+                            <ellipse cx="155" cy="254"
+                                     rx="27" ry="14" fill="#ffadbc"
+                                     stroke="none"/>
+                            <ellipse cx="394" cy="254"
+                                     rx="27" ry="14" fill="#ffadbc"
+                                     stroke="none"/>
+
+                            <!-- Рот -->
+                            <path fill="#251936"
+                                  d="M220 284Q275 305 330 284
+                                  C332 329 310 357 275 357
+                                  C240 357 218 329 220 284Z"/>
+
+                            <!-- Язык -->
+                            <path fill="#ff83bc"
+                                  d="M248 320
+                                  C246 301 304 301 302 320
+                                  L302 342
+                                  C302 384 248 384 248 342Z"/>
+                            <path fill="none" stroke-width="4"
+                                  d="M275 323V340"/>
+
+                            <!-- Мордочка -->
+                            <path fill="#fffcf5"
+                                  d="M276 262
+                                  C263 231 224 231 211 250
+                                  C183 259 190 295 214 301
+                                  C240 315 263 301 276 285
+                                  C289 301 312 315 338 301
+                                  C362 295 369 259 341 250
+                                  C328 231 289 231 276 262Z"/>
+
+                            <!-- Нос -->
+                            <path fill="#251936"
+                                  d="M246 242
+                                  C248 228 302 228 304 242
+                                  C307 256 285 271 275 271
+                                  C265 271 243 256 246 242Z"/>
+                            <path fill="none" stroke="white" stroke-width="4"
+                                  d="M259 241Q269 238 278 240"/>
+                            <path fill="none" d="M275 271V284"/>
+
+                            <!-- Веснушки -->
+                            <g fill="#251936" stroke="none">
+                                <circle cx="220" cy="271" r="3"/>
+                                <circle cx="232" cy="265" r="3"/>
+                                <circle cx="236" cy="278" r="3"/>
+                                <circle cx="330" cy="271" r="3"/>
+                                <circle cx="318" cy="265" r="3"/>
+                                <circle cx="314" cy="278" r="3"/>
+                            </g>
+
+                            <!-- Бандана -->
+                            <path fill="#ff83bc"
+                                  d="M156 373
+                                  Q270 427 395 373
+                                  L388 417
+                                  Q335 478 276 502
+                                  Q212 477 164 417Z"/>
+
+                            <path fill="none"
+                                  d="M164 402Q275 451 388 402"/>
+
+                            <!-- Узор банданы -->
+                            <g fill="#fffaf0" stroke="none">
+                                <circle cx="202" cy="420" r="7"/>
+                                <circle cx="246" cy="446" r="7"/>
+                                <circle cx="299" cy="445" r="7"/>
+                                <circle cx="346" cy="421" r="7"/>
+                                <circle cx="274" cy="473" r="7"/>
+                                <circle cx="231" cy="407" r="5"/>
+                                <circle cx="319" cy="406" r="5"/>
+                            </g>
+
+                            <!-- Лапки -->
+                            <path fill="#fffaf0"
+                                  d="M145 479
+                                  C115 462 88 480 92 503
+                                  C78 522 96 545 118 541
+                                  C134 555 155 548 165 536
+                                  C188 547 207 526 198 506
+                                  C210 479 168 466 145 479Z"/>
+
+                            <path fill="#fffaf0"
+                                  d="M404 479
+                                  C434 462 461 480 457 503
+                                  C471 522 453 545 431 541
+                                  C415 555 394 548 384 536
+                                  C361 547 342 526 351 506
+                                  C339 479 381 466 404 479Z"/>
+
+                            <path fill="none" stroke-width="4"
+                                  d="M121 539Q115 523 122 514
+                                  M161 536Q154 522 162 512
+                                  M428 539Q434 523 427 514
+                                  M388 536Q395 522 387 512"/>
+
+                            <!-- Чёлка -->
+                            <path fill="none" stroke-width="5"
+                                  d="M251 85Q269 107 292 82
+                                  M287 91Q308 106 322 88"/>
+                        </g>
+                    </svg>
+
+                    <div class="speech">Я красавчик!</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- БЕГУЩАЯ СТРОКА -->
+        <div class="ticker" aria-hidden="true">
+            <div class="ticker-track">
+                <div class="ticker-group">
+                    <span>Мокрые носы</span><b>✦</b>
+                    <span>Счастливые хвосты</span><b>♥</b>
+                    <span>Красота Собачья</span><b>✦</b>
+                    <span>Хорошие мальчики</span><b>♥</b>
+                    <span>И девочки!</span><b>✦</b>
+                </div>
+                <div class="ticker-group">
+                    <span>Мокрые носы</span><b>✦</b>
+                    <span>Счастливые хвосты</span><b>♥</b>
+                    <span>Красота Собачья</span><b>✦</b>
+                    <span>Хорошие мальчики</span><b>♥</b>
+                    <span>И девочки!</span><b>✦</b>
+                </div>
+            </div>
+        </div>
+
+        <!-- НАПРАВЛЕНИЯ УХОДА -->
+        <section class="section" id="services">
+            <div class="container">
+                <div class="section-intro reveal">
+                    <div>
+                        <div class="section-label">01 / Уход за питомцем</div>
+                        <h2>
+                            Что нужно<br>
+                            вашему <span class="purple-word">хвостику?</span>
+                        </h2>
+                    </div>
+                    <p>
+                        Выберите, какой уход вас интересует.
+                        Наличие процедуры, её продолжительность
+                        и стоимость уточните у администратора.
+                    </p>
+                </div>
+
+                <div class="cards reveal">
+                    <button class="card" data-service="Стрижка"
+                            data-question="Здравствуйте! Подскажите, пожалуйста, можно ли записать мою собаку на стрижку и сколько это будет стоить?">
+                        <div class="card-top">
+                            <svg class="card-icon" viewBox="0 0 100 100"
+                                 fill="none" stroke="#251936"
+                                 stroke-width="4.5" stroke-linecap="round"
+                                 stroke-linejoin="round">
+                                <g transform="rotate(-15 50 50)">
+                                    <path d="M33 62L73 8Q87 42 44 64Z"
+                                          fill="#fffaf0"/>
+                                    <path d="M64 64L23 8Q10 40 53 65Z"
+                                          fill="#fffaf0"/>
+                                    <circle cx="30" cy="74" r="15"
+                                            fill="#ff83bc"/>
+                                    <circle cx="68" cy="74" r="15"
+                                            fill="#ff83bc"/>
+                                    <circle cx="30" cy="74" r="6"
+                                            fill="#ffdb36"/>
+                                    <circle cx="68" cy="74" r="6"
+                                            fill="#ffdb36"/>
+                                    <circle cx="49" cy="48" r="5"
+                                            fill="#6743e8"/>
+                                </g>
+                            </svg>
+                            <span class="card-number">01</span>
+                        </div>
+                        <h3>Стрижка</h3>
+                        <p>Хочется обновить образ или просто подровнять шёрстку?</p>
+                        <div class="card-link">
+                            Уточнить у салона
+                            <span class="round-arrow">↗</span>
+                        </div>
+                    </button>
+
+                    <button class="card" data-service="Купание и сушка"
+                            data-question="Здравствуйте! Подскажите, пожалуйста, можно ли записаться на купание и сушку собаки? Какая будет стоимость?">
+                        <div class="card-top">
+                            <svg class="card-icon" viewBox="0 0 100 100"
+                                 stroke="#251936" stroke-width="4"
+                                 stroke-linejoin="round"
+                                 stroke-linecap="round">
+                                <circle cx="27" cy="40" r="17" fill="#fffaf0"/>
+                                <circle cx="51" cy="31" r="21" fill="#fffaf0"/>
+                                <circle cx="73" cy="42" r="17" fill="#fffaf0"/>
+                                <path d="M12 46H88L80 72Q77 81 67 81H33Q23 81 20 72Z"
+                                      fill="#ffdb36"/>
+                                <rect x="7" y="43" width="86" height="12"
+                                      rx="6" fill="#fffaf0"/>
+                                <path d="M29 82L25 90M71 82L75 90" fill="none"/>
+                                <circle cx="82" cy="13" r="7" fill="#c5b5ff"/>
+                                <circle cx="16" cy="14" r="5" fill="#c5b5ff"/>
+                                <path d="M39 65Q50 75 61 65" fill="none"/>
+                            </svg>
+                            <span class="card-number">02</span>
+                        </div>
+                        <h3>Купание<br>и сушка</h3>
+                        <p>После приключений в парке или просто ради чистоты.</p>
+                        <div class="card-link">
+                            Уточнить у салона
+                            <span class="round-arrow">↗</span>
+                        </div>
+                    </button>
+
+                    <button class="card" data-service="Вычёсывание"
+                            data-question="Здравствуйте! Подскажите, пожалуйста, есть ли у вас вычёсывание подшёрстка и сколько стоит такая процедура?">
+                        <div class="card-top">
+                            <svg class="card-icon" viewBox="0 0 100 100"
+                                 stroke="#251936" stroke-width="4"
+                                 stroke-linejoin="round"
+                                 stroke-linecap="round">
+                                <g transform="rotate(32 50 50)">
+                                    <rect x="42" y="44" width="16" height="49"
+                                          rx="8" fill="#ff83bc"/>
+                                    <rect x="18" y="8" width="64" height="52"
+                                          rx="18" fill="#6743e8"/>
+                                    <rect x="25" y="15" width="50" height="38"
+                                          rx="13" fill="#fffaf0"/>
+                                    <g stroke-width="3">
+                                        <path d="M35 24V30M45 24V30M55 24V30M65 24V30"/>
+                                        <path d="M35 39V45M45 39V45M55 39V45M65 39V45"/>
+                                    </g>
+                                </g>
+                                <path d="M12 12V30M3 21H21" fill="none"/>
+                                <path d="M85 69V83M78 76H92" fill="none"/>
+                            </svg>
+                            <span class="card-number">03</span>
+                        </div>
+                        <h3>Вычёсывание</h3>
+                        <p>Когда шерсть уже стала частью интерьера вашей квартиры.</p>
+                        <div class="card-link">
+                            Уточнить у салона
+                            <span class="round-arrow">↗</span>
+                        </div>
+                    </button>
+
+                    <button class="card" data-service="Гигиенический уход"
+                            data-question="Здравствуйте! Подскажите, пожалуйста, какие гигиенические процедуры для собак у вас доступны и сколько они стоят?">
+                        <div class="card-top">
+                            <svg class="card-icon" viewBox="0 0 100 100"
+                                 stroke="#251936" stroke-width="4"
+                                 stroke-linejoin="round">
+                                <g transform="rotate(-12 50 50)">
+                                    <ellipse cx="17" cy="38" rx="10" ry="14"
+                                             fill="#ff83bc"
+                                             transform="rotate(-22 17 38)"/>
+                                    <ellipse cx="37" cy="21" rx="10" ry="15"
+                                             fill="#ff83bc"/>
+                                    <ellipse cx="63" cy="21" rx="10" ry="15"
+                                             fill="#ff83bc"/>
+                                    <ellipse cx="83" cy="38" rx="10" ry="14"
+                                             fill="#ff83bc"
+                                             transform="rotate(22 83 38)"/>
+                                    <path d="M50 39C35 39 32 52 21 63
+                                             C8 78 21 94 38 87
+                                             Q50 82 62 87
+                                             C79 94 92 78 79 63
+                                             C68 52 65 39 50 39Z"
+                                          fill="#fffaf0"/>
+                                    <path d="M50 77L36 63
+                                             C29 54 43 47 50 57
+                                             C57 47 71 54 64 63Z"
+                                          fill="#ff83bc" stroke-width="3"/>
+                                </g>
+                            </svg>
+                            <span class="card-number">04</span>
+                        </div>
+                        <h3>Гигиенический<br>уход</h3>
+                        <p>Лапки, коготки и другие маленькие, но важные детали.</p>
+                        <div class="card-link">
+                            Уточнить у салона
+                            <span class="round-arrow">↗</span>
+                        </div>
+                    </button>
+                </div>
+
+                <div class="services-note reveal">
+                    <p>
+                        <strong>А сколько это будет стоить?</strong>
+                        Расскажите администратору о породе, размере питомца
+                        и состоянии шерсти, чтобы уточнить стоимость
+                        подходящего ухода.
+                    </p>
+                    <a href="tel:+79104079040" class="btn">
+                        Узнать стоимость <span>↗</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- О САЛОНЕ -->
+        <section class="section about" id="about">
+            <div class="container about-grid">
+                <div class="about-photo reveal">
+                    <div class="tape"></div>
+                    <div class="photo-frame">
+                        <img
+                            src="https://images.unsplash.com/photo-1587300003388-59208cc962cb?auto=format&fit=crop&w=1000&q=85"
+                            alt="Счастливая собака на прогулке"
+                            loading="lazy">
+                        <div class="photo-caption">Кто тут самый красивый?</div>
+                    </div>
+                    <span class="photo-heart">♥</span>
+                </div>
+
+                <div class="about-copy reveal">
+                    <div class="section-label">02 / Красота Собачья</div>
+                    <h2>
+                        У каждого<br>
+                        хвостика свой<br>
+                        <span>характер.</span>
+                    </h2>
+
+                    <p>
+                        Кто-то обожает внимание, кто-то боится фена,
+                        а кто-то просто хочет поскорее вернуться
+                        к любимой игрушке. Расскажите о своём питомце
+                        при записи — даже маленькие детали имеют значение.
+                    </p>
+
+                    <ul class="about-list">
+                        <li>
+                            <span class="check">✓</span>
+                            Работаем ежедневно, без выходных
+                        </li>
+                        <li>
+                            <span class="check">✓</span>
+                            С 10 утра до 8 вечера
+                        </li>
+                        <li>
+                            <span class="check">✓</span>
+                            На Красноказарменной улице, 3
+                        </li>
+                    </ul>
+
+                    <a href="tel:+79104079040" class="btn btn-yellow">
+                        Давайте знакомиться! <span class="arrow">↗</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ВОПРОСЫ -->
+        <section class="section" id="faq">
+            <div class="container faq-grid">
+                <div class="faq-intro reveal">
+                    <div class="section-label">03 / Вопросы и ответы</div>
+                    <h2>
+                        А если<br>
+                        <span class="purple-word">гав-гав?</span>
+                    </h2>
+                    <p>
+                        Собрали несколько вопросов, которые могут
+                        возникнуть перед первым визитом.
+                    </p>
+                    <a href="tel:+79104079040" class="btn btn-pink">
+                        Задать свой вопрос ↗
+                    </a>
+                </div>
+
+                <div class="faq-list reveal">
+                    <details open>
+                        <summary>Как записаться на груминг?</summary>
+                        <p>
+                            Позвоните по номеру
+                            <a href="tel:+79104079040">
+                                <strong>+7 (910) 407-90-40</strong>
+                            </a>.
+                            Расскажите о питомце и уточните свободное
+                            время для визита.
+                        </p>
+                    </details>
+
+                    <details>
+                        <summary>Сколько стоит груминг?</summary>
+                        <p>
+                            Стоимость уточняйте у администратора.
+                            При звонке назовите породу, примерный вес
+                            собаки и расскажите, какой уход вас интересует.
+                        </p>
+                    </details>
+
+                    <details>
+                        <summary>Сколько времени займёт процедура?</summary>
+                        <p>
+                            Продолжительность может зависеть от выбранных
+                            процедур, размера собаки и состояния шерсти.
+                            Ориентировочное время уточните при записи.
+                        </p>
+                    </details>
+
+                    <details>
+                        <summary>Что делать, если собака боится?</summary>
+                        <p>
+                            Обязательно расскажите об этом заранее.
+                            Сообщите, что именно пугает питомца и как
+                            он реагирует на прикосновения, шум и
+                            незнакомых людей. Обсудите с салоном
+                            возможность проведения процедуры.
+                        </p>
+                    </details>
+
+                    <details>
+                        <summary>Можно ли прийти в выходные?</summary>
+                        <p>
+                            Салон работает и в субботу, и в воскресенье
+                            с 10:00 до 20:00. Свободное время лучше
+                            уточнить заранее по телефону.
+                        </p>
+                    </details>
+                </div>
+            </div>
+        </section>
+
+        <!-- КОНТАКТЫ -->
+        <section class="section contacts" id="contacts">
+            <div class="container contacts-grid">
+                <div class="reveal">
+                    <div class="section-label">04 / Контакты</div>
+                    <h2>
+                        Ждём вас<br>
+                        и ваш <span class="purple-word">хвост!</span>
+                    </h2>
+
+                    <div class="contact-item">
+                        <small>Где мы находимся</small>
+                        <p>Москва, Красноказарменная ул., 3</p>
+                    </div>
+
+                    <div class="contact-item">
+                        <small>Когда можно прийти</small>
+                        <p>Ежедневно, 10:00–20:00</p>
+                    </div>
+
+                    <div class="contact-item">
+                        <small>Запись и консультация</small>
+                        <a href="tel:+79104079040">
+                            +7 (910) 407-90-40
+                        </a>
+                    </div>
+
+                    <div class="contact-actions">
+                        <a href="tel:+79104079040" class="btn">
+                            Позвонить ↗
+                        </a>
+
+                        <a href="https://yandex.ru/maps/?rtext=~55.761054%2C37.689106&rtt=auto"
+                           target="_blank"
+                           rel="noopener"
+                           class="btn btn-light">
+                            Построить маршрут ↗
+                        </a>
+                    </div>
+                </div>
+
+                <div class="map-wrap reveal">
+                    <iframe
+                        title="Красота Собачья на Яндекс Картах"
+                        src="https://yandex.ru/map-widget/v1/?ll=37.689106%2C55.761054&z=17&pt=37.689106%2C55.761054%2Cpm2rdm"
+                        loading="lazy"
+                        allowfullscreen>
+                    </iframe>
+
+                    <a href="https://yandex.ru/maps/org/krasota_sobachya/1897170650/"
+                       target="_blank"
+                       rel="noopener"
+                       class="btn map-link">
+                        Открыть в Яндекс Картах ↗
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-grid">
+            <a class="logo" href="#top">
+                <span class="logo-mark">
+                    <svg viewBox="0 0 48 48">
+                        <use href="#paw"/>
+                    </svg>
+                </span>
+                Красота<br>Собачья
+            </a>
+
+            <p>
+                © <span id="year"></span> Красота Собачья.
+                Москва. С любовью к хвостикам ♥
+            </p>
+
+            <a href="#top" class="back-top" aria-label="Наверх">↑</a>
+        </div>
+    </footer>
+
+    <!-- МОБИЛЬНАЯ КНОПКА -->
+    <a href="tel:+79104079040"
+       class="btn btn-pink mobile-call hidden"
+       id="mobileCall">
+        Записать хвостика ↗
+    </a>
+
+    <!-- ОКНО УСЛУГИ -->
+    <dialog id="serviceDialog" aria-labelledby="dialogTitle">
+        <button class="dialog-close" id="closeDialog"
+                aria-label="Закрыть">×</button>
+
+        <div class="section-label">Красота Собачья</div>
+
+        <h3 id="dialogTitle">Уточнить услугу</h3>
+
+        <p>
+            Позвоните администратору, чтобы узнать,
+            доступна ли процедура, и подобрать время.
+        </p>
+
+        <p class="dialog-question" id="dialogQuestion"></p>
+
+        <a class="btn btn-pink" href="tel:+79104079040">
+            +7 (910) 407-90-40 ↗
+        </a>
+
+        <p class="dialog-hours">Ежедневно с 10:00 до 20:00</p>
+    </dialog>
+
+    <script>
+        // Текущий год
+        document.getElementById('year').textContent =
+            new Date().getFullYear();
+
+        // Мобильное меню
+        const burger = document.getElementById('burger');
+        const navigation = document.getElementById('navigation');
+
+        burger.addEventListener('click', () => {
+            const opened = navigation.classList.toggle('open');
+            burger.textContent = opened ? '×' : '☰';
+            burger.setAttribute('aria-expanded', String(opened));
+            burger.setAttribute(
+                'aria-label',
+                opened ? 'Закрыть меню' : 'Открыть меню'
+            );
+        });
+
+        navigation.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                navigation.classList.remove('open');
+                burger.textContent = '☰';
+                burger.setAttribute('aria-expanded', 'false');
+                burger.setAttribute('aria-label', 'Открыть меню');
+            });
+        });
+
+        // Карточки услуг
+        const dialog = document.getElementById('serviceDialog');
+        const dialogTitle = document.getElementById('dialogTitle');
+        const dialogQuestion = document.getElementById('dialogQuestion');
+
+        document.querySelectorAll('.card').forEach(card => {
+            card.addEventListener('click', () => {
+                dialogTitle.textContent = card.dataset.service;
+                dialogQuestion.textContent = '«' + card.dataset.question + '»';
+
+                if (typeof dialog.showModal === 'function') {
+                    dialog.showModal();
+                } else {
+                    window.location.href = 'tel:+79104079040';
+                }
+            });
+        });
+
+        document.getElementById('closeDialog')
+            .addEventListener('click', () => dialog.close());
+
+        dialog.addEventListener('click', event => {
+            if (event.target !== dialog) return;
+
+            const rect = dialog.getBoundingClientRect();
+
+            if (
+                event.clientX < rect.left ||
+                event.clientX > rect.right ||
+                event.clientY < rect.top ||
+                event.clientY > rect.bottom
+            ) {
+                dialog.close();
+            }
+        });
+
+        // Аккордеон вопросов
+        const questions = document.querySelectorAll('details');
+
+        questions.forEach(item => {
+            item.addEventListener('toggle', () => {
+                if (item.open) {
+                    questions.forEach(other => {
+                        if (other !== item) other.open = false;
+                    });
+                }
+            });
+        });
+
+        // Появление блоков при прокрутке
+        if ('IntersectionObserver' in window) {
+            document.documentElement.classList.add('js');
+
+            const observer = new IntersectionObserver(entries => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, {
+                threshold: 0.08
+            });
+
+            document.querySelectorAll('.reveal').forEach(element => {
+                observer.observe(element);
+            });
+        }
+
+        // Плавающая кнопка на мобильных
+        const mobileCall = document.getElementById('mobileCall');
+        const contacts = document.getElementById('contacts');
+
+        function updateMobileButton() {
+            const contactsVisible =
+                contacts.getBoundingClientRect().top < window.innerHeight * .65;
+
+            mobileCall.classList.toggle(
+                'hidden',
+                window.scrollY < 420 || contactsVisible
+            );
+        }
+
+        window.addEventListener('scroll', updateMobileButton, {
+            passive: true
+        });
+
+        updateMobileButton();
+    </script>
+</body>
+</html>
