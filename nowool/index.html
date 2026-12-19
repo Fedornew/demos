@@ -1,0 +1,1671 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NOWOOL — Груминг с любовью в Москве</title>
+<meta name="description" content="Груминг-салон NOWOOL в Москве. Уход за собаками и кошками. Лазоревый проезд, 3. Ежедневно с 10:00 до 21:00.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900;1000&family=Russo+One&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --cream:#fff9ec;
+  --purple:#7545e8;
+  --dark:#28203d;
+  --yellow:#ffda54;
+  --lilac:#ded0ff;
+  --pink:#ffadd3;
+  --mint:#bdebd7;
+  --white:#fff;
+  --border:3px solid var(--dark);
+}
+
+* {
+  box-sizing:border-box;
+  margin:0;
+  padding:0;
+}
+
+html {
+  scroll-behavior:smooth;
+  scroll-padding-top:100px;
+}
+
+body {
+  background:var(--cream);
+  color:var(--dark);
+  font-family:'Nunito',sans-serif;
+  overflow-x:hidden;
+}
+
+a {
+  color:inherit;
+  text-decoration:none;
+}
+
+button {
+  font:inherit;
+  cursor:pointer;
+  color:inherit;
+}
+
+.container {
+  width:min(1240px,90%);
+  margin:auto;
+}
+
+h1,h2,h3 {
+  font-weight:1000;
+  line-height:1.05;
+  letter-spacing:-1.8px;
+}
+
+h2 {
+  font-size:clamp(38px,5vw,70px);
+}
+
+p {
+  line-height:1.55;
+}
+
+::selection {
+  color:var(--dark);
+  background:var(--yellow);
+}
+
+/* НАВИГАЦИЯ */
+
+header {
+  position:relative;
+  z-index:10;
+}
+
+.navbar {
+  min-height:100px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:24px;
+}
+
+.logo {
+  display:inline-flex;
+  align-items:center;
+  font-family:'Russo One',sans-serif;
+  color:var(--purple);
+  font-size:35px;
+  letter-spacing:-2px;
+  transform:rotate(-3deg);
+  white-space:nowrap;
+}
+
+.logo svg {
+  width:39px;
+  height:39px;
+  margin-right:5px;
+}
+
+.nav-links {
+  display:flex;
+  gap:32px;
+  align-items:center;
+  font-weight:800;
+  font-size:16px;
+}
+
+.nav-links a:hover {
+  color:var(--purple);
+}
+
+.nav-actions {
+  display:flex;
+  align-items:center;
+  gap:20px;
+}
+
+.phone {
+  font-weight:900;
+  white-space:nowrap;
+}
+
+.btn {
+  display:inline-flex;
+  justify-content:center;
+  align-items:center;
+  gap:12px;
+  border:var(--border);
+  border-radius:50px;
+  padding:17px 29px;
+  background:var(--yellow);
+  box-shadow:0 5px 0 var(--dark);
+  font-weight:900;
+  font-size:18px;
+  transition:transform .2s,box-shadow .2s;
+  text-align:center;
+}
+
+.btn:hover {
+  transform:translateY(-5px) rotate(-2deg);
+  box-shadow:0 10px 0 var(--dark);
+}
+
+.btn:active {
+  transform:translateY(4px);
+  box-shadow:0 1px 0 var(--dark);
+}
+
+.btn-purple {
+  background:var(--purple);
+  color:white;
+}
+
+.btn-small {
+  padding:12px 22px;
+  font-size:16px;
+}
+
+.menu-toggle {
+  display:none;
+  background:var(--yellow);
+  border:var(--border);
+  border-radius:14px;
+  padding:6px 13px;
+  font-size:24px;
+}
+
+/* ГЛАВНЫЙ ЭКРАН */
+
+.hero {
+  min-height:680px;
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  align-items:center;
+  gap:20px;
+  padding:55px 0 90px;
+}
+
+.hero-copy {
+  position:relative;
+  z-index:2;
+}
+
+.eyebrow {
+  display:inline-flex;
+  align-items:center;
+  gap:9px;
+  font-weight:900;
+  letter-spacing:1px;
+  font-size:13px;
+  border:2px solid var(--dark);
+  border-radius:50px;
+  padding:9px 17px;
+  background:var(--mint);
+  transform:rotate(-3deg);
+  margin-bottom:28px;
+  text-transform:uppercase;
+}
+
+h1 {
+  font-size:clamp(54px,6.6vw,99px);
+  letter-spacing:-4px;
+  line-height:.99;
+}
+
+.accent {
+  color:var(--purple);
+}
+
+.highlight {
+  position:relative;
+  display:inline-block;
+  z-index:1;
+}
+
+.highlight::after {
+  content:"";
+  position:absolute;
+  bottom:5%;
+  left:-1%;
+  width:103%;
+  height:28%;
+  background:var(--yellow);
+  border-radius:50%;
+  transform:rotate(-3deg);
+  z-index:-1;
+}
+
+.hero-copy p {
+  font-weight:700;
+  font-size:21px;
+  max-width:445px;
+  margin:28px 0 33px;
+}
+
+.hero-actions {
+  display:flex;
+  align-items:center;
+  gap:26px;
+  flex-wrap:wrap;
+}
+
+.text-link {
+  font-weight:900;
+  border-bottom:2px dashed var(--dark);
+  transition:color .2s;
+}
+
+.text-link:hover {
+  color:var(--purple);
+}
+
+.hero-note {
+  margin-top:29px;
+  font-size:15px;
+  font-weight:800;
+  display:flex;
+  align-items:center;
+  gap:9px;
+}
+
+.hero-note::before {
+  content:"";
+  width:10px;
+  height:10px;
+  border-radius:50%;
+  background:#58bc80;
+  border:2px solid var(--dark);
+}
+
+.hero-art {
+  position:relative;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+.hero-art > svg {
+  width:110%;
+  max-width:670px;
+  overflow:visible;
+}
+
+.float {
+  animation:float 4s ease-in-out infinite;
+}
+
+.float-slow {
+  animation:float 5s ease-in-out infinite reverse;
+}
+
+.blink {
+  transform-box:fill-box;
+  transform-origin:center;
+  animation:blink 5s infinite;
+}
+
+@keyframes float {
+  0%,100% {transform:translateY(0)}
+  50% {transform:translateY(-13px)}
+}
+
+@keyframes blink {
+  0%,43%,47%,100% {transform:scaleY(1)}
+  45% {transform:scaleY(.08)}
+}
+
+/* БЕГУЩАЯ СТРОКА */
+
+.ticker {
+  background:var(--yellow);
+  border-block:var(--border);
+  overflow:hidden;
+  transform:rotate(-2deg) scale(1.02);
+  padding:18px 0;
+}
+
+.ticker-track {
+  display:flex;
+  width:max-content;
+  animation:scroll 30s linear infinite;
+}
+
+.ticker-track span {
+  display:flex;
+  align-items:center;
+  gap:30px;
+  padding-right:30px;
+  font-size:25px;
+  font-weight:1000;
+  white-space:nowrap;
+}
+
+.ticker-track b {
+  color:var(--purple);
+}
+
+@keyframes scroll {
+  to {transform:translateX(-50%)}
+}
+
+/* УСЛУГИ */
+
+.section {
+  padding:115px 0;
+}
+
+.center {
+  text-align:center;
+}
+
+.section-tag {
+  color:var(--purple);
+  font-weight:1000;
+  text-transform:uppercase;
+  font-size:14px;
+  letter-spacing:2px;
+  margin-bottom:14px;
+}
+
+.section-description {
+  max-width:560px;
+  font-size:19px;
+  margin:20px auto 0;
+  font-weight:700;
+}
+
+.cards {
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:25px;
+  margin-top:50px;
+}
+
+.card {
+  border:var(--border);
+  border-radius:35px;
+  padding:30px;
+  box-shadow:0 7px 0 var(--dark);
+  transition:transform .25s;
+  position:relative;
+  overflow:hidden;
+}
+
+.card:hover {
+  transform:translateY(-10px) rotate(-1deg);
+}
+
+.card:nth-child(2):hover {
+  transform:translateY(-10px) rotate(2deg);
+}
+
+.card-lilac {background:var(--lilac)}
+.card-pink {background:var(--pink)}
+.card-mint {background:var(--mint)}
+
+.card-art {
+  height:190px;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+.card-art svg {
+  height:100%;
+  max-width:100%;
+  overflow:visible;
+  transition:transform .4s;
+}
+
+.card:hover .card-art svg {
+  transform:scale(1.08) rotate(5deg);
+}
+
+.card h3 {
+  font-size:30px;
+  margin:24px 0 13px;
+  letter-spacing:-1px;
+}
+
+.card p {
+  font-size:17px;
+  font-weight:700;
+  min-height:79px;
+}
+
+.card-link {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  margin-top:25px;
+  font-weight:1000;
+}
+
+.round-arrow {
+  width:48px;
+  height:48px;
+  background:white;
+  border:var(--border);
+  border-radius:50%;
+  display:grid;
+  place-items:center;
+  font-size:24px;
+  transition:transform .2s;
+}
+
+.card:hover .round-arrow {
+  transform:rotate(-30deg);
+}
+
+/* ПРЕИМУЩЕСТВА */
+
+.about {
+  background:var(--purple);
+  color:white;
+  border-block:var(--border);
+  padding:100px 0;
+  position:relative;
+  overflow:hidden;
+}
+
+.about-grid {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  align-items:center;
+  gap:80px;
+}
+
+.about h2 span {
+  color:var(--yellow);
+}
+
+.about-copy>p {
+  font-size:20px;
+  font-weight:700;
+  margin-top:23px;
+}
+
+.feature {
+  display:flex;
+  gap:20px;
+  align-items:center;
+  padding:23px;
+  background:var(--cream);
+  color:var(--dark);
+  border:var(--border);
+  box-shadow:0 5px 0 var(--dark);
+  border-radius:25px;
+  margin-bottom:18px;
+}
+
+.feature:nth-child(2) {
+  transform:translateX(22px) rotate(1deg);
+  background:var(--yellow);
+}
+
+.feature-icon {
+  flex:0 0 59px;
+  width:59px;
+  height:59px;
+  border-radius:50%;
+  border:var(--border);
+  display:grid;
+  place-items:center;
+  background:var(--pink);
+  font-size:30px;
+  font-weight:1000;
+}
+
+.feature h3 {
+  font-size:22px;
+  margin-bottom:5px;
+  letter-spacing:-.5px;
+}
+
+.feature p {
+  font-size:16px;
+  font-weight:700;
+}
+
+/* ПРАЙС */
+
+.price-box {
+  max-width:920px;
+  margin:40px auto 0;
+  background:white;
+  border:var(--border);
+  border-radius:36px;
+  padding:35px 45px;
+  box-shadow:0 7px 0 var(--dark);
+}
+
+.tabs {
+  display:flex;
+  justify-content:center;
+  gap:13px;
+  margin-bottom:28px;
+}
+
+.tab {
+  border:var(--border);
+  padding:13px 26px;
+  background:var(--cream);
+  font-weight:900;
+  font-size:17px;
+  border-radius:40px;
+  transition:.2s;
+}
+
+.tab.active {
+  background:var(--purple);
+  color:white;
+  box-shadow:0 4px 0 var(--dark);
+}
+
+.price-row {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:20px;
+  padding:21px 0;
+  border-bottom:2px dashed #dcd6e6;
+}
+
+.price-row:last-child {
+  border-bottom:0;
+}
+
+.price-row h3 {
+  font-size:23px;
+  letter-spacing:-.5px;
+}
+
+.price-row p {
+  font-size:15px;
+  margin-top:6px;
+  font-weight:700;
+  color:#726b80;
+}
+
+.price-row a {
+  white-space:nowrap;
+  color:var(--purple);
+  font-weight:900;
+  font-size:17px;
+}
+
+.price-row a:hover {
+  text-decoration:underline;
+}
+
+.price-footer {
+  text-align:center;
+  margin-top:35px;
+}
+
+.price-footer p {
+  font-size:15px;
+  margin-top:20px;
+  font-weight:700;
+}
+
+/* ЗАПИСЬ */
+
+.booking {
+  background:var(--yellow);
+  border:var(--border);
+  border-radius:45px;
+  box-shadow:0 8px 0 var(--dark);
+  padding:65px 45px;
+  position:relative;
+  overflow:hidden;
+  text-align:center;
+}
+
+.booking h2 {
+  max-width:800px;
+  margin:auto;
+  position:relative;
+}
+
+.booking p {
+  font-weight:800;
+  font-size:20px;
+  margin:20px 0 30px;
+  position:relative;
+}
+
+.booking .btn {
+  position:relative;
+}
+
+.booking-star {
+  position:absolute;
+  font-size:125px;
+  color:var(--purple);
+  line-height:1;
+}
+
+.booking-star:first-child {
+  top:20px;
+  left:3%;
+  transform:rotate(-15deg);
+}
+
+.booking-star:nth-child(2) {
+  bottom:10px;
+  right:4%;
+  color:#fa8ab9;
+}
+
+/* КОНТАКТЫ */
+
+.contacts {
+  display:grid;
+  grid-template-columns:.85fr 1.15fr;
+  align-items:center;
+  gap:60px;
+}
+
+.contact-item {
+  margin-top:26px;
+}
+
+.contact-item span {
+  display:block;
+  color:var(--purple);
+  font-weight:900;
+  font-size:14px;
+  text-transform:uppercase;
+  letter-spacing:1px;
+  margin-bottom:6px;
+}
+
+.contact-item strong,
+.contact-item a {
+  font-size:22px;
+  font-weight:900;
+}
+
+.contact-item a:hover {
+  color:var(--purple);
+}
+
+.contact-actions {
+  display:flex;
+  gap:12px;
+  flex-wrap:wrap;
+  margin-top:30px;
+}
+
+.map {
+  height:440px;
+  border:var(--border);
+  border-radius:36px;
+  overflow:hidden;
+  box-shadow:0 7px 0 var(--dark);
+  background:var(--lilac);
+}
+
+.map iframe {
+  width:100%;
+  height:100%;
+  border:none;
+}
+
+/* ПОДВАЛ */
+
+footer {
+  background:var(--dark);
+  color:white;
+  padding:45px 0;
+}
+
+.footer-inner {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:25px;
+  flex-wrap:wrap;
+}
+
+footer .logo {
+  color:var(--yellow);
+}
+
+footer p {
+  font-size:15px;
+  font-weight:700;
+}
+
+footer>a:hover {
+  color:var(--yellow);
+}
+
+.mobile-booking {
+  display:none;
+}
+
+/* АДАПТИВНОСТЬ */
+
+@media(max-width:1100px) {
+  .nav-actions .phone {
+    display:none;
+  }
+  .hero {
+    min-height:590px;
+  }
+  .nav-links {
+    gap:20px;
+  }
+  .card {
+    padding:24px;
+  }
+  .card h3 {
+    font-size:26px;
+  }
+}
+
+@media(max-width:850px) {
+  .navbar {
+    min-height:80px;
+  }
+  .menu-toggle {
+    display:block;
+  }
+  .nav-actions {
+    margin-left:auto;
+  }
+  .nav-links {
+    display:none;
+    position:absolute;
+    top:80px;
+    left:5%;
+    width:90%;
+    flex-direction:column;
+    background:white;
+    padding:30px;
+    border:var(--border);
+    border-radius:24px;
+    box-shadow:0 6px 0 var(--dark);
+  }
+  .nav-links.open {
+    display:flex;
+  }
+  .hero {
+    grid-template-columns:1fr;
+    text-align:center;
+    padding:45px 0 65px;
+  }
+  h1 {
+    font-size:clamp(53px,10vw,85px);
+    letter-spacing:-3px;
+  }
+  .hero-copy p {
+    margin:23px auto 28px;
+  }
+  .hero-actions,
+  .hero-note {
+    justify-content:center;
+  }
+  .hero-art {
+    max-width:550px;
+    margin:25px auto 0;
+  }
+  .hero-art > svg {
+    width:100%;
+  }
+  .cards {
+    grid-template-columns:1fr;
+    max-width:510px;
+    margin-inline:auto;
+  }
+  .card p {
+    min-height:0;
+  }
+  .about-grid,
+  .contacts {
+    grid-template-columns:1fr;
+    gap:40px;
+  }
+  .feature:nth-child(2) {
+    transform:rotate(1deg);
+  }
+  .section {
+    padding:85px 0;
+  }
+}
+
+@media(max-width:540px) {
+  .logo {
+    font-size:27px;
+  }
+  .logo svg {
+    width:30px;
+    height:30px;
+  }
+  .nav-actions {
+    display:none;
+  }
+  .hero {
+    padding-top:30px;
+  }
+  .hero-copy p {
+    font-size:18px;
+  }
+  .hero-actions {
+    flex-direction:column;
+    gap:22px;
+  }
+  .btn {
+    font-size:17px;
+    padding:15px 23px;
+  }
+  .eyebrow {
+    font-size:11px;
+  }
+  .ticker-track span {
+    font-size:19px;
+  }
+  .price-box {
+    padding:23px 18px;
+    border-radius:25px;
+  }
+  .tab {
+    font-size:15px;
+    padding:11px 15px;
+  }
+  .price-row {
+    align-items:flex-start;
+    flex-direction:column;
+    gap:9px;
+  }
+  .price-row h3 {
+    font-size:21px;
+  }
+  .booking {
+    padding:55px 18px;
+    border-radius:30px;
+  }
+  .booking-star {
+    font-size:65px;
+  }
+  .booking p {
+    font-size:17px;
+  }
+  .feature {
+    padding:17px;
+    gap:13px;
+  }
+  .feature-icon {
+    flex-basis:46px;
+    height:46px;
+    font-size:23px;
+  }
+  .feature h3 {
+    font-size:19px;
+  }
+  .map {
+    height:320px;
+  }
+  .contact-item strong,
+  .contact-item a {
+    font-size:19px;
+  }
+  .mobile-booking {
+    display:flex;
+    position:fixed;
+    left:5%;
+    right:5%;
+    bottom:16px;
+    z-index:20;
+    width:90%;
+  }
+  footer {
+    padding-bottom:110px;
+  }
+}
+
+@media(prefers-reduced-motion:reduce) {
+  *,*::before,*::after {
+    animation:none!important;
+    transition:none!important;
+    scroll-behavior:auto!important;
+  }
+}
+</style>
+</head>
+
+<body id="top">
+
+<header>
+  <nav class="container navbar">
+    <a href="#top" class="logo" aria-label="NOWOOL — главная">
+      <svg viewBox="0 0 50 50" fill="currentColor" aria-hidden="true">
+        <ellipse cx="9" cy="19" rx="6" ry="8" transform="rotate(-25 9 19)"/>
+        <ellipse cx="20" cy="10" rx="6" ry="8"/>
+        <ellipse cx="33" cy="11" rx="6" ry="8"/>
+        <ellipse cx="43" cy="22" rx="6" ry="8" transform="rotate(25 43 22)"/>
+        <path d="M10 37Q10 29 19 23Q25 18 32 24Q45 34 39 42Q35 47 25 43Q12 48 10 37"/>
+      </svg>
+      NOWOOL
+    </a>
+
+    <div class="nav-links" id="navigation">
+      <a href="#services">Услуги</a>
+      <a href="#about">О нас</a>
+      <a href="#prices">Цены</a>
+      <a href="#contacts">Контакты</a>
+    </div>
+
+    <div class="nav-actions">
+      <a class="phone" href="tel:+79636737779">
+        +7 963 673-77-79
+      </a>
+      <a class="btn btn-small" href="https://nowool.clients.site/"
+         target="_blank" rel="noopener">
+        Записаться ↗
+      </a>
+    </div>
+
+    <button class="menu-toggle" aria-label="Открыть меню"
+      aria-expanded="false" aria-controls="navigation">☰</button>
+  </nav>
+</header>
+
+<main>
+
+<!-- ГЛАВНЫЙ ЭКРАН -->
+
+<section class="container hero">
+
+  <div class="hero-copy">
+    <div class="eyebrow">✦ Груминг-салон в Москве</div>
+
+    <h1>
+      Чистые<br>
+      лапки.<br>
+      <span class="accent">Счастливые</span><br>
+      <span class="highlight">хвосты!</span>
+    </h1>
+
+    <p>
+      Стрижём, купаем и наводим красоту.
+      С заботой о каждом мокром носике!
+    </p>
+
+    <div class="hero-actions">
+      <a class="btn btn-purple"
+         href="https://nowool.clients.site/"
+         target="_blank" rel="noopener">
+        Записать хвостика ↗
+      </a>
+      <a class="text-link" href="#services">
+        Наши услуги ↓
+      </a>
+    </div>
+
+    <div class="hero-note">
+      Ежедневно с 10:00 до 21:00
+    </div>
+  </div>
+
+  <!-- АВТОРСКАЯ ИЛЛЮСТРАЦИЯ -->
+
+  <div class="hero-art">
+    <svg viewBox="0 0 620 640" role="img"
+         aria-label="Весёлый рыжий пёсик в ванной с мыльной пеной">
+      <g stroke="#28203d" stroke-width="5"
+         stroke-linejoin="round" stroke-linecap="round">
+
+        <!-- Фон -->
+        <path d="M69 292C34 178 124 80 218 81
+          C305 10 450 25 514 136
+          C616 185 603 340 560 411
+          C577 516 463 591 345 563
+          C214 622 92 553 81 449
+          C25 409 22 337 69 292Z"
+          fill="#ded0ff" stroke="none"/>
+
+        <!-- Декоративные звёзды -->
+        <g class="float">
+          <path d="M82 110L93 143L126 154L93 165
+            L82 198L71 165L38 154L71 143Z"
+            fill="#ffda54"/>
+          <path d="M535 260L544 283L567 292
+            L544 301L535 324L526 301L503 292L526 283Z"
+            fill="#ffda54"/>
+        </g>
+
+        <!-- Пузыри -->
+        <g class="float-slow" stroke-width="4">
+          <circle cx="520" cy="135" r="37" fill="#aee8ff"/>
+          <path d="M501 129Q504 112 521 111"
+                stroke="white" fill="none" stroke-width="8"/>
+          <circle cx="566" cy="88" r="13" fill="#fff"/>
+          <circle cx="102" cy="281" r="20" fill="#aee8ff"/>
+          <path d="M93 278L100 271" stroke="white" stroke-width="5"/>
+          <circle cx="560" cy="375" r="14" fill="white"/>
+          <circle cx="122" cy="224" r="9" fill="white"/>
+        </g>
+
+        <!-- Тень -->
+        <ellipse cx="316" cy="566" rx="227" ry="26"
+                 fill="#ad8ae4" stroke="none" opacity=".65"/>
+
+        <!-- Ножки ванной -->
+        <path d="M158 501L143 552Q138 569 159 569H198
+                 Q211 564 202 546L200 516Z"
+                 fill="#ffda54"/>
+        <path d="M423 508L420 550Q410 568 430 569H470
+                 Q486 561 473 542L464 501Z"
+                 fill="#ffda54"/>
+
+        <!-- Тело пёсика -->
+        <ellipse cx="314" cy="368" rx="132" ry="125"
+                 fill="#efa45e"/>
+
+        <!-- Ушки -->
+        <path d="M218 148Q145 111 113 182
+          Q81 267 135 300Q175 322 207 257L241 180Z"
+          fill="#a95d3d"/>
+        <path d="M406 149Q482 107 510 180
+          Q548 252 489 300Q447 322 420 252L386 182Z"
+          fill="#a95d3d"/>
+
+        <!-- Голова -->
+        <path d="M174 213
+          Q175 101 307 99Q443 93 455 213
+          Q481 310 398 351
+          Q325 392 235 354
+          Q147 317 174 213Z"
+          fill="#f5ad61"/>
+
+        <!-- Светлая мордочка -->
+        <path d="M309 130
+          Q280 155 286 203
+          Q292 232 250 244
+          Q194 259 210 308
+          Q232 365 309 365
+          Q394 362 413 308
+          Q429 260 368 244
+          Q330 230 337 203
+          Q342 159 309 130Z"
+          fill="#fff5de" stroke="none"/>
+
+        <!-- Бровки -->
+        <path d="M211 199Q231 183 249 199"
+              fill="none" stroke-width="7"/>
+        <path d="M371 198Q391 181 411 199"
+              fill="none" stroke-width="7"/>
+
+        <!-- Глаза -->
+        <g class="blink" fill="#28203d" stroke="none">
+          <ellipse cx="235" cy="235" rx="15" ry="20"/>
+          <ellipse cx="389" cy="235" rx="15" ry="20"/>
+          <circle cx="240" cy="228" r="5" fill="white"/>
+          <circle cx="394" cy="228" r="5" fill="white"/>
+        </g>
+
+        <!-- Щёчки -->
+        <ellipse cx="207" cy="267" rx="23" ry="12"
+                 fill="#fa877f" stroke="none"/>
+        <ellipse cx="421" cy="267" rx="23" ry="12"
+                 fill="#fa877f" stroke="none"/>
+
+        <!-- Нос -->
+        <path d="M283 256Q310 244 338 256
+          Q350 269 313 291
+          Q275 271 283 256Z"
+          fill="#28203d"/>
+        <ellipse cx="301" cy="260" rx="10" ry="4"
+                 fill="#fff" stroke="none"/>
+
+        <!-- Язычок -->
+        <path d="M277 303Q274 361 313 364
+          Q352 361 348 303Z" fill="#ff8fae"/>
+        <path d="M313 320V348" stroke="#d75781" fill="none"/>
+        <path d="M313 289V300
+          M313 300Q285 328 261 297
+          M313 300Q340 328 365 297"
+          fill="none" stroke-width="6"/>
+
+        <!-- Пена на голове -->
+        <g fill="white">
+          <path d="M201 151
+            Q177 120 209 101
+            Q208 62 248 67
+            Q269 21 307 56
+            Q345 27 371 63
+            Q415 49 418 91
+            Q452 103 428 139
+            Q396 161 369 140
+            Q340 167 307 145
+            Q273 170 247 145
+            Q226 163 201 151Z"/>
+          <path d="M221 114Q222 91 244 92"
+                fill="none" stroke="#b4e7f5" stroke-width="8"/>
+          <path d="M341 86Q361 68 378 89"
+                fill="none" stroke="#b4e7f5" stroke-width="8"/>
+        </g>
+
+        <!-- Ванна -->
+        <path d="M88 400H535L509 492
+          Q493 547 421 547H200
+          Q126 547 112 494Z" fill="#83dfcc"/>
+
+        <path d="M111 449Q210 481 313 465
+          Q418 448 522 459L511 497
+          Q498 547 424 547H200
+          Q126 547 111 491Z"
+          fill="#5bc9b7" stroke="none"/>
+
+        <path d="M90 400H535L509 492
+          Q493 547 421 547H200
+          Q126 547 112 494Z" fill="none"/>
+
+        <!-- Пена в ванной -->
+        <path d="M91 409Q57 361 104 351
+          Q117 317 159 341
+          Q185 309 213 352
+          Q249 330 276 368
+          Q319 336 354 368
+          Q391 327 427 350
+          Q463 312 493 345
+          Q538 330 545 366
+          Q571 390 535 415Z" fill="white"/>
+
+        <!-- Бортик -->
+        <rect x="69" y="395" width="487" height="44"
+              rx="22" fill="#a2efdb"/>
+        <path d="M101 409H504" stroke="white" stroke-width="7"/>
+
+        <!-- Лапки -->
+        <g fill="#f5ad61">
+          <path d="M165 394Q158 352 200 350
+            Q247 349 247 400
+            Q245 449 201 446Q161 446 165 394Z"/>
+          <path d="M375 394Q368 352 410 350
+            Q457 349 457 400
+            Q455 449 411 446Q371 446 375 394Z"/>
+        </g>
+
+        <g fill="none" stroke-width="4">
+          <path d="M187 421V439M213 421V442"/>
+          <path d="M397 421V439M423 421V442"/>
+        </g>
+
+        <!-- Надпись на ванной -->
+        <g transform="rotate(-4 310 493)">
+          <text x="310" y="505" text-anchor="middle"
+                font-family="Russo One, sans-serif"
+                font-size="37" fill="#28203d"
+                stroke="none" letter-spacing="-1">NOWOOL</text>
+        </g>
+
+        <!-- Реплика -->
+        <g class="float">
+          <path d="M438 24
+            Q549 0 576 49
+            Q594 100 525 108
+            L501 132L497 107
+            Q427 107 424 66
+            Q420 39 438 24Z"
+            fill="#ffda54"/>
+          <text x="503" y="75" text-anchor="middle"
+                font-family="Nunito, sans-serif"
+                font-weight="1000" font-size="28"
+                fill="#28203d" stroke="none"
+                transform="rotate(-8 503 75)">ГАВ!</text>
+        </g>
+
+      </g>
+    </svg>
+  </div>
+</section>
+
+<div class="ticker" aria-hidden="true">
+  <div class="ticker-track">
+    <span>
+      ЧИСТЫЕ ЛАПКИ <b>✦</b> МОКРЫЕ НОСИКИ <b>✦</b>
+      СЧАСТЛИВЫЕ ХВОСТЫ <b>✦</b> NOWOOL <b>✦</b>
+      С ЛЮБОВЬЮ К ПИТОМЦАМ <b>✦</b>
+    </span>
+    <span>
+      ЧИСТЫЕ ЛАПКИ <b>✦</b> МОКРЫЕ НОСИКИ <b>✦</b>
+      СЧАСТЛИВЫЕ ХВОСТЫ <b>✦</b> NOWOOL <b>✦</b>
+      С ЛЮБОВЬЮ К ПИТОМЦАМ <b>✦</b>
+    </span>
+  </div>
+</div>
+
+<!-- УСЛУГИ -->
+
+<section class="container section" id="services">
+
+  <div class="center">
+    <div class="section-tag">Что мы делаем?</div>
+    <h2>Всё для <span class="accent">красоты!</span></h2>
+    <p class="section-description">
+      От кончиков ушек до кончика хвоста —
+      подберём уход для вашего любимца.
+    </p>
+  </div>
+
+  <div class="cards">
+
+    <article class="card card-lilac">
+      <div class="card-art">
+        <svg viewBox="0 0 240 200" aria-hidden="true">
+          <g stroke="#28203d" stroke-width="5"
+             stroke-linejoin="round" stroke-linecap="round">
+            <circle cx="120" cy="99" r="88" fill="#f3ecff" stroke="none"/>
+            <path d="M75 74Q24 25 21 92Q18 147 64 132Z"
+                  fill="#a95d3d"/>
+            <path d="M164 74Q217 25 219 92Q222 147 176 132Z"
+                  fill="#a95d3d"/>
+            <rect x="51" y="37" width="138" height="142"
+                  rx="64" fill="#f5ad61"/>
+            <ellipse cx="120" cy="134" rx="46" ry="33"
+                     fill="#fff1d5" stroke="none"/>
+            <g fill="#28203d">
+              <ellipse cx="88" cy="100" rx="6" ry="9"/>
+              <ellipse cx="152" cy="100" rx="6" ry="9"/>
+              <path d="M107 119Q120 111 133 119Q120 140 107 119"/>
+            </g>
+            <path d="M120 130Q107 148 96 135
+              M120 130Q133 148 144 135" fill="none"/>
+            <path d="M63 54Q77 13 119 38
+              Q151 11 171 53Q133 68 119 49
+              Q97 70 63 54Z" fill="#ffadd3"/>
+            <circle cx="119" cy="47" r="13" fill="#ffda54"/>
+            <path d="M201 20L206 34L220 39L206 44
+              L201 58L196 44L182 39L196 34Z" fill="#ffda54"/>
+          </g>
+        </svg>
+      </div>
+
+      <h3>Комплексный груминг</h3>
+      <p>
+        Полное преображение: купание, сушка,
+        вычёсывание и аккуратная стрижка.
+      </p>
+      <a class="card-link" href="#prices">
+        Смотреть услуги <span class="round-arrow">↗</span>
+      </a>
+    </article>
+
+    <article class="card card-pink">
+      <div class="card-art">
+        <svg viewBox="0 0 240 200" aria-hidden="true">
+          <g stroke="#28203d" stroke-width="5"
+             stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="120" cy="100" r="88" fill="#ffdeed" stroke="none"/>
+            <g transform="rotate(-12 120 100)">
+              <rect x="68" y="61" width="100" height="128"
+                    rx="27" fill="#ffda54"/>
+              <rect x="90" y="37" width="56" height="28"
+                    rx="8" fill="#7545e8"/>
+              <path d="M118 37V16H170Q180 16 180 28"
+                    stroke-width="11" fill="none"/>
+              <rect x="78" y="91" width="80" height="59"
+                    rx="15" fill="white"/>
+              <path d="M117 101Q86 136 117 140
+                       Q148 136 117 101Z" fill="#aee8ff"/>
+            </g>
+            <circle cx="47" cy="47" r="23" fill="#aee8ff"/>
+            <circle cx="200" cy="104" r="22" fill="#aee8ff"/>
+            <circle cx="187" cy="60" r="10" fill="white"/>
+            <path d="M37 43L44 36M192 100L198 94"
+                  stroke="white" stroke-width="6"/>
+          </g>
+        </svg>
+      </div>
+
+      <h3>Купание и уход</h3>
+      <p>
+        Для блестящей шерсти, приятного аромата
+        и невероятной мягкости.
+      </p>
+      <a class="card-link" href="#prices">
+        Смотреть услуги <span class="round-arrow">↗</span>
+      </a>
+    </article>
+
+    <article class="card card-mint">
+      <div class="card-art">
+        <svg viewBox="0 0 240 200" aria-hidden="true">
+          <g stroke="#28203d" stroke-width="5"
+             stroke-linejoin="round" stroke-linecap="round">
+            <circle cx="120" cy="100" r="88" fill="#e6fff5" stroke="none"/>
+            <path d="M46 91L44 22L94 52
+              Q120 42 146 52L196 22L194 91
+              Q218 171 120 183
+              Q22 171 46 91Z" fill="#fff9ec"/>
+            <path d="M58 43L61 77L82 60Z
+              M182 43L179 77L158 60Z"
+              fill="#ffadd3" stroke="none"/>
+            <path d="M74 105Q87 90 100 105
+              M140 105Q153 90 166 105" fill="none"/>
+            <path d="M110 119H130L120 129Z" fill="#ec8ba9"/>
+            <path d="M120 129Q105 149 97 134
+              M120 129Q135 149 143 134" fill="none"/>
+            <path d="M63 123L18 115M63 134L20 145
+              M177 123L222 115M177 134L220 145" fill="none"/>
+            <path d="M110 45L101 62M129 45L122 63"
+                  stroke="#bca7e8" stroke-width="8"/>
+          </g>
+        </svg>
+      </div>
+
+      <h3>Груминг для кошек</h3>
+      <p>
+        Деликатный уход за пушистыми мурлыками
+        и их роскошными шубками.
+      </p>
+      <a class="card-link" href="#prices" data-cat-link>
+        Смотреть услуги <span class="round-arrow">↗</span>
+      </a>
+    </article>
+
+  </div>
+</section>
+
+<!-- О САЛОНЕ -->
+
+<section class="about" id="about">
+  <div class="container about-grid">
+
+    <div class="about-copy">
+      <div class="section-tag" style="color:#ffda54">
+        Привет, мы NOWOOL!
+      </div>
+      <h2>
+        У нас лапки.<br>
+        И много<br>
+        <span>любви!</span>
+      </h2>
+
+      <p>
+        Мы верим, что груминг — это не просто
+        красивая стрижка. Это забота, внимание
+        и хорошее настроение вашего любимца.
+      </p>
+    </div>
+
+    <div>
+      <div class="feature">
+        <div class="feature-icon">♡</div>
+        <div>
+          <h3>С заботой о каждом</h3>
+          <p>Учитываем характер и особенности питомца.</p>
+        </div>
+      </div>
+
+      <div class="feature">
+        <div class="feature-icon" style="background:#bdebd7">✦</div>
+        <div>
+          <h3>Красота до кончиков лап</h3>
+          <p>Уделяем внимание даже самым маленьким деталям.</p>
+        </div>
+      </div>
+
+      <div class="feature">
+        <div class="feature-icon" style="background:#ded0ff">◷</div>
+        <div>
+          <h3>Открыты каждый день</h3>
+          <p>Ждём вас без выходных с 10:00 до 21:00.</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ПРАЙС -->
+
+<section class="container section" id="prices">
+  <div class="center">
+    <div class="section-tag">Услуги и стоимость</div>
+    <h2>Кого будем <span class="accent">наряжать?</span></h2>
+    <p class="section-description">
+      Выберите своего любимца и посмотрите варианты ухода.
+    </p>
+  </div>
+
+  <div class="price-box">
+    <div class="tabs">
+      <button class="tab active" data-pet="dogs" aria-pressed="true">
+        🐶 Собаки
+      </button>
+      <button class="tab" data-pet="cats" aria-pressed="false">
+        🐱 Кошки
+      </button>
+    </div>
+
+    <div id="price-list" aria-live="polite"></div>
+  </div>
+
+  <div class="price-footer">
+    <a class="btn" target="_blank" rel="noopener"
+       href="https://yandex.ru/maps/org/nowool/137629466333/prices/">
+      Посмотреть полный прайс ↗
+    </a>
+    <p>
+      Стоимость и состав процедур уточняйте при записи.
+    </p>
+  </div>
+</section>
+
+<!-- ЗАПИСЬ -->
+
+<section class="container">
+  <div class="booking">
+    <div class="booking-star" aria-hidden="true">✦</div>
+    <div class="booking-star" aria-hidden="true">✦</div>
+
+    <h2>
+      Пора наводить<br>
+      <span class="accent">красоту!</span>
+    </h2>
+
+    <p>
+      Ваш хвостик уже предвкушает встречу с нами.
+      А мы — с ним!
+    </p>
+
+    <a class="btn btn-purple"
+       href="https://nowool.clients.site/"
+       target="_blank" rel="noopener">
+      Хочу записаться ↗
+    </a>
+  </div>
+</section>
+
+<!-- КОНТАКТЫ -->
+
+<section class="container section contacts" id="contacts">
+  <div>
+    <div class="section-tag">Где нас найти?</div>
+    <h2>
+      Ждём вас<br>
+      <span class="accent">в гости!</span>
+    </h2>
+
+    <div class="contact-item">
+      <span>Наш адрес</span>
+      <strong>Москва, Лазоревый пр., 3</strong>
+    </div>
+
+    <div class="contact-item">
+      <span>Позвонить нам</span>
+      <a href="tel:+79636737779">+7 (963) 673-77-79</a>
+    </div>
+
+    <div class="contact-item">
+      <span>Время работы</span>
+      <strong>Ежедневно 10:00–21:00</strong>
+    </div>
+
+    <div class="contact-actions">
+      <a class="btn btn-small"
+        href="https://yandex.ru/maps/?rtext=~55.849021,37.635576&rtt=auto"
+        target="_blank" rel="noopener">
+        Построить маршрут ↗
+      </a>
+
+      <a class="btn btn-small" style="background:#bdebd7"
+        href="https://wa.me/79636737779"
+        target="_blank" rel="noopener">
+        WhatsApp
+      </a>
+    </div>
+  </div>
+
+  <div class="map">
+    <iframe
+      title="NOWOOL на карте Москвы"
+      loading="lazy"
+      src="https://yandex.ru/map-widget/v1/?ll=37.635576%2C55.849021&z=17&pt=37.635576%2C55.849021%2Cpm2vvm">
+    </iframe>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="container footer-inner">
+    <a href="#top" class="logo">NOWOOL</a>
+
+    <p>С любовью к каждому хвостику ♡</p>
+
+    <a href="tel:+79636737779" class="phone">
+      +7 (963) 673-77-79
+    </a>
+
+    <p>© <span id="year"></span> NOWOOL</p>
+  </div>
+</footer>
+
+<a class="btn btn-purple mobile-booking"
+   href="https://nowool.clients.site/"
+   target="_blank" rel="noopener">
+  Записать хвостика ↗
+</a>
+
+<script>
+const services = {
+  dogs: [
+    {
+      title: 'Комплексный груминг',
+      description: 'Купание, сушка, вычёсывание и стрижка'
+    },
+    {
+      title: 'Гигиенический уход',
+      description: 'Уход за шерстью и деликатными зонами'
+    },
+    {
+      title: 'Экспресс-линька',
+      description: 'Вычёсывание подшёрстка и уход за шерстью'
+    },
+    {
+      title: 'Стрижка когтей',
+      description: 'Аккуратный уход за лапками'
+    }
+  ],
+  cats: [
+    {
+      title: 'Вычёсывание шерсти',
+      description: 'Уход за кошачьей шубкой'
+    },
+    {
+      title: 'Гигиенический уход',
+      description: 'Деликатный уход за питомцем'
+    },
+    {
+      title: 'Стрижка когтей',
+      description: 'Уход за маленькими лапками'
+    }
+  ]
+};
+
+const priceList = document.getElementById('price-list');
+const tabs = document.querySelectorAll('.tab');
+
+function showServices(pet) {
+  priceList.replaceChildren();
+
+  services[pet].forEach(service => {
+    const row = document.createElement('div');
+    row.className = 'price-row';
+
+    const content = document.createElement('div');
+
+    const title = document.createElement('h3');
+    title.textContent = service.title;
+
+    const description = document.createElement('p');
+    description.textContent = service.description;
+
+    const link = document.createElement('a');
+    link.href = 'https://nowool.clients.site/';
+    link.target = '_blank';
+    link.rel = 'noopener';
+    link.textContent = 'Узнать цену ↗';
+
+    content.append(title, description);
+    row.append(content, link);
+    priceList.appendChild(row);
+  });
+
+  tabs.forEach(tab => {
+    const active = tab.dataset.pet === pet;
+    tab.classList.toggle('active', active);
+    tab.setAttribute('aria-pressed', String(active));
+  });
+}
+
+tabs.forEach(tab => {
+  tab.addEventListener('click', () => {
+    showServices(tab.dataset.pet);
+  });
+});
+
+document.querySelector('[data-cat-link]').addEventListener('click', () => {
+  showServices('cats');
+});
+
+showServices('dogs');
+
+const menuButton = document.querySelector('.menu-toggle');
+const navigation = document.getElementById('navigation');
+
+function closeMenu() {
+  navigation.classList.remove('open');
+  menuButton.setAttribute('aria-expanded', 'false');
+  menuButton.setAttribute('aria-label', 'Открыть меню');
+  menuButton.textContent = '☰';
+}
+
+menuButton.addEventListener('click', () => {
+  const open = navigation.classList.toggle('open');
+  menuButton.setAttribute('aria-expanded', String(open));
+  menuButton.setAttribute('aria-label', open ? 'Закрыть меню' : 'Открыть меню');
+  menuButton.textContent = open ? '✕' : '☰';
+});
+
+navigation.querySelectorAll('a').forEach(link => {
+  link.addEventListener('click', closeMenu);
+});
+
+document.addEventListener('keydown', event => {
+  if (event.key === 'Escape') closeMenu();
+});
+
+document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
