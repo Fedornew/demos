@@ -541,29 +541,6 @@ h1 {
   box-shadow:0 7px 0 var(--dark);
 }
 
-.tabs {
-  display:flex;
-  justify-content:center;
-  gap:13px;
-  margin-bottom:28px;
-}
-
-.tab {
-  border:var(--border);
-  padding:13px 26px;
-  background:var(--cream);
-  font-weight:900;
-  font-size:17px;
-  border-radius:40px;
-  transition:.2s;
-}
-
-.tab.active {
-  background:var(--purple);
-  color:white;
-  box-shadow:0 4px 0 var(--dark);
-}
-
 .price-row {
   display:flex;
   justify-content:space-between;
@@ -872,10 +849,6 @@ footer>a:hover {
   .price-box {
     padding:23px 18px;
     border-radius:25px;
-  }
-  .tab {
-    font-size:15px;
-    padding:11px 15px;
   }
   .price-row {
     align-items:flex-start;
@@ -1365,7 +1338,7 @@ footer>a:hover {
         Деликатный уход за пушистыми мурлыками
         и их роскошными шубками.
       </p>
-      <a class="card-link" href="#prices" data-cat-link>
+      <a class="card-link" href="#prices">
         Смотреть услуги <span class="round-arrow">↗</span>
       </a>
     </article>
@@ -1429,22 +1402,13 @@ footer>a:hover {
 <section class="container section" id="prices">
   <div class="center">
     <div class="section-tag">Услуги и стоимость</div>
-    <h2>Кого будем <span class="accent">наряжать?</span></h2>
+    <h2>Варианты <span class="accent">ухода!</span></h2>
     <p class="section-description">
-      Выберите своего любимца и посмотрите варианты ухода.
+      Посмотрите основные процедуры для вашего любимца.
     </p>
   </div>
 
   <div class="price-box">
-    <div class="tabs">
-      <button class="tab active" data-pet="dogs" aria-pressed="true">
-        🐶 Собаки
-      </button>
-      <button class="tab" data-pet="cats" aria-pressed="false">
-        🐱 Кошки
-      </button>
-    </div>
-
     <div id="price-list" aria-live="polite"></div>
   </div>
 
@@ -1556,48 +1520,31 @@ footer>a:hover {
 </a>
 
 <script>
-const services = {
-  dogs: [
-    {
-      title: 'Комплексный груминг',
-      description: 'Купание, сушка, вычёсывание и стрижка'
-    },
-    {
-      title: 'Гигиенический уход',
-      description: 'Уход за шерстью и деликатными зонами'
-    },
-    {
-      title: 'Экспресс-линька',
-      description: 'Вычёсывание подшёрстка и уход за шерстью'
-    },
-    {
-      title: 'Стрижка когтей',
-      description: 'Аккуратный уход за лапками'
-    }
-  ],
-  cats: [
-    {
-      title: 'Вычёсывание шерсти',
-      description: 'Уход за кошачьей шубкой'
-    },
-    {
-      title: 'Гигиенический уход',
-      description: 'Деликатный уход за питомцем'
-    },
-    {
-      title: 'Стрижка когтей',
-      description: 'Уход за маленькими лапками'
-    }
-  ]
-};
+const services = [
+  {
+    title: 'Комплексный груминг',
+    description: 'Купание, сушка, вычёсывание и стрижка'
+  },
+  {
+    title: 'Гигиенический уход',
+    description: 'Уход за шерстью и деликатными зонами'
+  },
+  {
+    title: 'Экспресс-линька',
+    description: 'Вычёсывание подшёрстка и уход за шерстью'
+  },
+  {
+    title: 'Стрижка когтей',
+    description: 'Аккуратный уход за лапками'
+  }
+];
 
 const priceList = document.getElementById('price-list');
-const tabs = document.querySelectorAll('.tab');
 
-function showServices(pet) {
+function showServices() {
   priceList.replaceChildren();
 
-  services[pet].forEach(service => {
+  services.forEach(service => {
     const row = document.createElement('div');
     row.className = 'price-row';
 
@@ -1619,25 +1566,9 @@ function showServices(pet) {
     row.append(content, link);
     priceList.appendChild(row);
   });
-
-  tabs.forEach(tab => {
-    const active = tab.dataset.pet === pet;
-    tab.classList.toggle('active', active);
-    tab.setAttribute('aria-pressed', String(active));
-  });
 }
 
-tabs.forEach(tab => {
-  tab.addEventListener('click', () => {
-    showServices(tab.dataset.pet);
-  });
-});
-
-document.querySelector('[data-cat-link]').addEventListener('click', () => {
-  showServices('cats');
-});
-
-showServices('dogs');
+showServices();
 
 const menuButton = document.querySelector('.menu-toggle');
 const navigation = document.getElementById('navigation');
