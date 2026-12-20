@@ -1,0 +1,2981 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f9f8f3">
+    <title>SofiGroom — груминг собак и кошек в Москве</title>
+    <meta name="description" content="Груминг собак и кошек в Москве. SofiGroom — бережный уход за вашим питомцем. 1-я Дубровская улица, 7/10. Ежедневно с 10:00 до 21:00.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700;800;900&family=Pacifico&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --bg: #f9f8f3;
+            --ink: #28233b;
+            --muted: #726e80;
+            --lavender: #e5dcfa;
+            --purple: #7951c9;
+            --purple-dark: #6039ae;
+            --peach: #ffded0;
+            --green: #e2edda;
+            --yellow: #f8edb8;
+            --white: #ffffff;
+            --line: #e8e4ed;
+            --radius: 36px;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 100px;
+        }
+
+        body {
+            background: var(--bg);
+            color: var(--ink);
+            font-family: 'Onest', sans-serif;
+            -webkit-font-smoothing: antialiased;
+            overflow-x: clip;
+        }
+
+        body.locked {
+            overflow: hidden;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        button, input, select {
+            font: inherit;
+        }
+
+        button {
+            background: none;
+            border: 0;
+            cursor: pointer;
+            color: inherit;
+        }
+
+        img {
+            display: block;
+            width: 100%;
+            object-fit: cover;
+        }
+
+        svg {
+            vertical-align: middle;
+        }
+
+        :focus-visible {
+            outline: 3px solid var(--purple);
+            outline-offset: 5px;
+        }
+
+        .container {
+            width: min(1240px, calc(100% - 80px));
+            margin: 0 auto;
+        }
+
+        .section {
+            padding-top: 115px;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            padding: 19px 29px;
+            border-radius: 100px;
+            font-size: 15px;
+            font-weight: 700;
+            transition: transform .25s, background .25s, box-shadow .25s;
+            white-space: nowrap;
+        }
+
+        .btn:hover {
+            transform: translateY(-4px);
+        }
+
+        .btn-primary {
+            background: var(--purple);
+            color: white;
+        }
+
+        .btn-primary:hover {
+            background: var(--purple-dark);
+            box-shadow: 0 12px 24px #7951c930;
+        }
+
+        .btn-dark {
+            color: white;
+            background: var(--ink);
+        }
+
+        .btn-dark:hover {
+            background: #42395a;
+        }
+
+        .btn-light {
+            background: white;
+            color: var(--ink);
+        }
+
+        .btn-outline {
+            border: 1.5px solid #28233b35;
+        }
+
+        .btn-outline:hover {
+            background: white;
+        }
+
+        .icon {
+            width: 21px;
+            height: 21px;
+            flex-shrink: 0;
+        }
+
+        /* HEADER */
+
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 50;
+            background: #f9f8f3ed;
+            backdrop-filter: blur(18px);
+        }
+
+        .header-inner {
+            min-height: 96px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 24px;
+        }
+
+        .logo {
+            display: inline-flex;
+            align-items: center;
+            gap: 9px;
+            font-size: 28px;
+            letter-spacing: -1.5px;
+            font-weight: 900;
+            white-space: nowrap;
+        }
+
+        .logo-mark {
+            display: grid;
+            place-items: center;
+            width: 43px;
+            height: 43px;
+            background: var(--purple);
+            color: white;
+            border-radius: 15px;
+            transform: rotate(-10deg);
+            transition: transform .3s;
+        }
+
+        .logo:hover .logo-mark {
+            transform: rotate(12deg);
+        }
+
+        .logo-mark svg {
+            width: 29px;
+            height: 29px;
+        }
+
+        .logo span b {
+            color: var(--purple);
+        }
+
+        nav {
+            display: flex;
+            align-items: center;
+            gap: 33px;
+        }
+
+        nav a {
+            font-weight: 500;
+            font-size: 15px;
+            transition: color .2s;
+        }
+
+        nav a:hover {
+            color: var(--purple);
+        }
+
+        .header-actions {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .header-phone {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 15px;
+            font-weight: 700;
+            white-space: nowrap;
+        }
+
+        .header-actions .btn {
+            padding: 15px 23px;
+        }
+
+        .burger {
+            display: none;
+            width: 46px;
+            height: 46px;
+            border-radius: 50%;
+            background: var(--lavender);
+            align-items: center;
+            justify-content: center;
+        }
+
+        /* HERO */
+
+        .hero {
+            position: relative;
+            display: grid;
+            grid-template-columns: 1.03fr .97fr;
+            align-items: center;
+            min-height: 650px;
+            background: var(--lavender);
+            border-radius: 46px;
+            overflow: hidden;
+            padding: 68px 65px;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            width: 530px;
+            height: 530px;
+            border-radius: 50%;
+            background: #d8c9f6;
+            top: -235px;
+            right: -80px;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 3;
+        }
+
+        .eyebrow {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            font-weight: 600;
+            font-size: 13px;
+            background: #ffffffa8;
+            padding: 11px 17px;
+            border-radius: 100px;
+        }
+
+        .dot {
+            height: 8px;
+            width: 8px;
+            border-radius: 50%;
+            background: #78ae70;
+        }
+
+        h1 {
+            margin: 25px 0;
+            font-size: clamp(54px, 5.4vw, 79px);
+            line-height: 1.04;
+            font-weight: 800;
+            letter-spacing: -.065em;
+        }
+
+        h1 em {
+            display: inline-block;
+            color: var(--purple);
+            font-style: normal;
+            position: relative;
+        }
+
+        .underline {
+            position: absolute;
+            left: 0;
+            width: 100%;
+            bottom: -13px;
+        }
+
+        .hero-description {
+            font-size: 18px;
+            line-height: 1.65;
+            max-width: 400px;
+            color: #554e68;
+            margin: 34px 0;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+
+        .hero-info {
+            display: flex;
+            gap: 8px;
+            align-items: center;
+            margin-top: 31px;
+            font-size: 14px;
+            color: #625875;
+        }
+
+        .hero-visual {
+            position: relative;
+            height: 510px;
+        }
+
+        .dog-frame {
+            position: absolute;
+            width: 78%;
+            height: 94%;
+            right: 2%;
+            top: 1%;
+            border: 9px solid #fff;
+            border-radius: 49% 49% 40% 40% / 40% 40% 25% 25%;
+            overflow: hidden;
+            transform: rotate(7deg);
+            background: #cfc3e9;
+            box-shadow: 0 22px 45px #5d438022;
+        }
+
+        .dog-frame img {
+            height: 100%;
+            object-position: 50% 42%;
+            transition: transform .7s;
+        }
+
+        .dog-frame:hover img,
+        .cat-frame:hover img {
+            transform: scale(1.07);
+        }
+
+        .cat-frame {
+            position: absolute;
+            z-index: 4;
+            width: 45%;
+            aspect-ratio: 1;
+            bottom: 0;
+            left: 0;
+            border-radius: 50%;
+            overflow: hidden;
+            border: 8px solid white;
+            transform: rotate(-10deg);
+            background: var(--peach);
+            box-shadow: 0 15px 35px #5d438025;
+        }
+
+        .cat-frame img {
+            height: 100%;
+            transition: transform .7s;
+        }
+
+        .sticker {
+            position: absolute;
+            z-index: 6;
+            right: -13px;
+            bottom: 27px;
+            background: var(--yellow);
+            width: 130px;
+            height: 130px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            transform: rotate(12deg);
+            box-shadow: 0 6px 0 #28233b13;
+            animation: float 4s ease-in-out infinite;
+        }
+
+        .sticker span {
+            text-align: center;
+            font-weight: 800;
+            font-size: 15px;
+            line-height: 1.15;
+        }
+
+        .sticker svg {
+            width: 41px;
+            height: 41px;
+            margin-bottom: 6px;
+        }
+
+        .handwriting {
+            position: absolute;
+            z-index: 5;
+            top: 28px;
+            left: 2%;
+            font-family: 'Pacifico', cursive;
+            font-size: 25px;
+            transform: rotate(-13deg);
+            color: var(--purple);
+        }
+
+        .handwriting svg {
+            display: block;
+            margin-left: 35px;
+        }
+
+        .sparkle {
+            position: absolute;
+            z-index: 5;
+            font-size: 55px;
+            color: white;
+            line-height: 1;
+        }
+
+        .sparkle.one {
+            right: 1%;
+            top: 2%;
+        }
+
+        .sparkle.two {
+            left: 11%;
+            top: 34%;
+            color: #a88ade;
+            font-size: 37px;
+        }
+
+        @keyframes float {
+            0%,100% { transform: translateY(0) rotate(12deg); }
+            50% { transform: translateY(-9px) rotate(8deg); }
+        }
+
+        /* FEATURES */
+
+        .features {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            margin: 30px auto 0;
+            gap: 20px;
+        }
+
+        .feature {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            background: white;
+            padding: 24px 28px;
+            border-radius: 25px;
+        }
+
+        .feature-icon {
+            width: 52px;
+            height: 52px;
+            flex-shrink: 0;
+            border-radius: 18px;
+            display: grid;
+            place-items: center;
+        }
+
+        .feature-icon svg {
+            width: 26px;
+            height: 26px;
+        }
+
+        .feature:nth-child(1) .feature-icon {
+            background: var(--peach);
+        }
+
+        .feature:nth-child(2) .feature-icon {
+            background: var(--green);
+        }
+
+        .feature:nth-child(3) .feature-icon {
+            background: var(--lavender);
+        }
+
+        .feature h3 {
+            font-size: 16px;
+            letter-spacing: -.4px;
+        }
+
+        .feature p {
+            font-size: 13px;
+            margin-top: 5px;
+            color: var(--muted);
+        }
+
+        /* SECTIONS */
+
+        .section-top {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-end;
+            margin-bottom: 42px;
+            gap: 25px;
+        }
+
+        .label {
+            display: inline-flex;
+            gap: 7px;
+            align-items: center;
+            font-size: 13px;
+            font-weight: 700;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            color: var(--purple);
+            margin-bottom: 15px;
+        }
+
+        h2 {
+            font-size: clamp(39px, 4.2vw, 60px);
+            line-height: 1.1;
+            font-weight: 800;
+            letter-spacing: -.055em;
+        }
+
+        h2 span {
+            color: var(--purple);
+        }
+
+        .section-subtitle {
+            color: var(--muted);
+            max-width: 340px;
+            font-size: 16px;
+            line-height: 1.65;
+        }
+
+        /* SERVICES */
+
+        .tabs {
+            display: inline-flex;
+            background: white;
+            padding: 6px;
+            border-radius: 100px;
+            gap: 5px;
+        }
+
+        .tab {
+            border-radius: 100px;
+            padding: 15px 25px;
+            font-weight: 600;
+            font-size: 15px;
+            transition: .25s;
+            white-space: nowrap;
+        }
+
+        .tab.active {
+            background: var(--ink);
+            color: white;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .service-card {
+            border-radius: var(--radius);
+            min-height: 340px;
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            padding: 33px;
+            position: relative;
+            transition: transform .3s;
+        }
+
+        .service-card:hover {
+            transform: translateY(-8px);
+        }
+
+        .service-card:nth-child(1) {
+            background: var(--lavender);
+        }
+
+        .service-card:nth-child(2) {
+            background: var(--peach);
+        }
+
+        .service-card:nth-child(3) {
+            background: var(--green);
+        }
+
+        .service-icon {
+            width: 65px;
+            height: 65px;
+            border-radius: 22px;
+            background: #ffffffad;
+            display: grid;
+            place-items: center;
+            margin-bottom: 29px;
+            transform: rotate(-6deg);
+        }
+
+        .service-icon svg {
+            width: 33px;
+            height: 33px;
+        }
+
+        .service-card h3 {
+            font-size: 26px;
+            letter-spacing: -.9px;
+            margin-bottom: 11px;
+        }
+
+        .service-card p {
+            font-size: 15px;
+            line-height: 1.65;
+            color: #514b61;
+            margin-bottom: 28px;
+        }
+
+        .service-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 9px;
+            font-size: 15px;
+            font-weight: 700;
+            margin-top: auto;
+        }
+
+        .service-link span {
+            transition: transform .2s;
+            font-size: 21px;
+        }
+
+        .service-link:hover span {
+            transform: translateX(5px);
+        }
+
+        .price-notice {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 25px 30px;
+            background: white;
+            border-radius: 23px;
+            margin-top: 20px;
+            gap: 20px;
+        }
+
+        .price-notice p {
+            color: var(--muted);
+            font-size: 15px;
+            line-height: 1.6;
+        }
+
+        .price-notice strong {
+            color: var(--ink);
+        }
+
+        .price-notice a {
+            font-weight: 700;
+            white-space: nowrap;
+            color: var(--purple);
+        }
+
+        /* ABOUT */
+
+        .about {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            background: white;
+            border-radius: 42px;
+            padding: 25px;
+            align-items: center;
+            gap: 60px;
+        }
+
+        .about-photo {
+            height: 510px;
+            position: relative;
+            border-radius: 30px;
+            background: var(--green);
+            overflow: hidden;
+        }
+
+        .about-photo img {
+            height: 100%;
+            object-position: center;
+        }
+
+        .about-caption {
+            position: absolute;
+            bottom: 25px;
+            left: 25px;
+            background: white;
+            border-radius: 20px;
+            padding: 18px 24px;
+            font-weight: 700;
+            transform: rotate(-3deg);
+        }
+
+        .about-content {
+            padding: 35px 42px 35px 0;
+        }
+
+        .about-content h2 {
+            font-size: clamp(36px, 3.7vw, 52px);
+        }
+
+        .about-content > p {
+            font-size: 16px;
+            line-height: 1.75;
+            color: var(--muted);
+            margin-top: 22px;
+        }
+
+        .about-list {
+            margin: 27px 0 32px;
+            list-style: none;
+            display: grid;
+            gap: 16px;
+        }
+
+        .about-list li {
+            display: flex;
+            align-items: center;
+            gap: 13px;
+            font-weight: 600;
+            font-size: 15px;
+        }
+
+        .check {
+            width: 28px;
+            height: 28px;
+            border-radius: 50%;
+            display: grid;
+            place-items: center;
+            flex-shrink: 0;
+            background: var(--green);
+            color: #53774a;
+            font-size: 15px;
+        }
+
+        /* GALLERY */
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 19px;
+        }
+
+        .gallery-item {
+            border-radius: 30px;
+            overflow: hidden;
+            aspect-ratio: .83;
+            position: relative;
+            background: var(--lavender);
+        }
+
+        .gallery-item:nth-child(even) {
+            margin-top: 30px;
+            margin-bottom: -30px;
+        }
+
+        .gallery-item img {
+            height: 100%;
+            transition: transform .6s;
+        }
+
+        .gallery-item:hover img {
+            transform: scale(1.08);
+        }
+
+        .gallery-heart {
+            position: absolute;
+            display: grid;
+            place-items: center;
+            width: 43px;
+            height: 43px;
+            top: 17px;
+            right: 17px;
+            border-radius: 50%;
+            color: var(--purple);
+            background: #ffffffd9;
+            font-size: 23px;
+        }
+
+        /* CTA */
+
+        .cta {
+            margin-top: 145px;
+            background: var(--purple);
+            border-radius: 42px;
+            color: white;
+            padding: 65px 70px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 35px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .cta h2 {
+            font-size: clamp(37px, 4vw, 55px);
+        }
+
+        .cta p {
+            margin-top: 17px;
+            font-size: 17px;
+            color: #eee5ff;
+            line-height: 1.55;
+        }
+
+        .cta-content, .cta-actions {
+            position: relative;
+            z-index: 2;
+        }
+
+        .cta-actions {
+            display: flex;
+            flex-direction: column;
+            gap: 13px;
+            text-align: center;
+        }
+
+        .cta-actions > a:last-child {
+            font-size: 16px;
+            font-weight: 600;
+        }
+
+        .cta-paw {
+            position: absolute;
+            width: 310px;
+            height: 310px;
+            right: 18%;
+            top: -40px;
+            color: #ffffff10;
+            transform: rotate(-25deg);
+        }
+
+        /* FAQ */
+
+        .faq-layout {
+            display: grid;
+            grid-template-columns: .85fr 1.15fr;
+            gap: 70px;
+        }
+
+        .faq-intro p {
+            color: var(--muted);
+            line-height: 1.65;
+            margin: 20px 0;
+        }
+
+        .faq-intro a {
+            color: var(--purple);
+            font-weight: 700;
+        }
+
+        details {
+            background: white;
+            padding: 23px 25px;
+            border-radius: 20px;
+            margin-bottom: 12px;
+        }
+
+        summary {
+            list-style: none;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            cursor: pointer;
+            gap: 20px;
+            font-weight: 600;
+            font-size: 17px;
+        }
+
+        summary::-webkit-details-marker {
+            display: none;
+        }
+
+        summary::after {
+            content: '+';
+            width: 34px;
+            height: 34px;
+            border-radius: 50%;
+            flex-shrink: 0;
+            background: var(--lavender);
+            display: grid;
+            place-items: center;
+            color: var(--purple);
+            font-size: 24px;
+            font-weight: 400;
+            transition: transform .3s;
+        }
+
+        details[open] summary::after {
+            transform: rotate(45deg);
+        }
+
+        details p {
+            font-size: 15px;
+            color: var(--muted);
+            line-height: 1.7;
+            padding: 15px 35px 3px 0;
+        }
+
+        /* CONTACTS */
+
+        .contacts {
+            display: grid;
+            grid-template-columns: .85fr 1.15fr;
+            padding: 22px;
+            border-radius: 42px;
+            background: var(--lavender);
+            gap: 25px;
+        }
+
+        .contact-content {
+            padding: 35px;
+        }
+
+        .contact-content h2 {
+            margin-bottom: 32px;
+        }
+
+        .contact-row {
+            display: flex;
+            gap: 15px;
+            margin-bottom: 25px;
+        }
+
+        .contact-icon {
+            width: 45px;
+            height: 45px;
+            display: grid;
+            place-items: center;
+            background: white;
+            border-radius: 15px;
+            flex-shrink: 0;
+        }
+
+        .contact-row small {
+            display: block;
+            color: var(--muted);
+            font-size: 13px;
+            margin-bottom: 5px;
+        }
+
+        .contact-row strong {
+            font-size: 17px;
+            line-height: 1.5;
+            font-weight: 700;
+        }
+
+        .contact-row p {
+            margin-top: 3px;
+            font-size: 14px;
+            color: var(--muted);
+        }
+
+        .contact-buttons {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+            margin-top: 30px;
+        }
+
+        .contact-buttons .btn {
+            padding: 16px 23px;
+        }
+
+        .map {
+            position: relative;
+            overflow: hidden;
+            min-height: 440px;
+            border-radius: 29px;
+            background: white;
+        }
+
+        .map iframe {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            border: 0;
+            inset: 0;
+        }
+
+        /* FOOTER */
+
+        footer {
+            padding: 50px 0 37px;
+        }
+
+        .footer-inner {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 25px;
+        }
+
+        .footer-inner p {
+            font-size: 13px;
+            color: var(--muted);
+        }
+
+        .footer-inner .logo {
+            font-size: 24px;
+        }
+
+        .footer-links {
+            display: flex;
+            gap: 22px;
+        }
+
+        .footer-links a {
+            font-size: 14px;
+            font-weight: 500;
+        }
+
+        .mobile-bar {
+            display: none;
+        }
+
+        /* BOOKING MODAL */
+
+        .modal {
+            position: fixed;
+            inset: 0;
+            z-index: 100;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: #251e3a77;
+            backdrop-filter: blur(7px);
+            padding: 20px;
+            opacity: 0;
+            visibility: hidden;
+            transition: .3s;
+        }
+
+        .modal.open {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .modal-box {
+            width: min(100%, 485px);
+            padding: 37px;
+            background: var(--bg);
+            border-radius: 33px;
+            max-height: 92dvh;
+            overflow-y: auto;
+            position: relative;
+            transform: translateY(25px);
+            transition: .3s;
+        }
+
+        .modal.open .modal-box {
+            transform: translateY(0);
+        }
+
+        .modal-close {
+            width: 39px;
+            height: 39px;
+            border-radius: 50%;
+            background: white;
+            display: grid;
+            place-items: center;
+            font-size: 26px;
+            position: absolute;
+            right: 20px;
+            top: 20px;
+        }
+
+        .modal-box h2 {
+            font-size: 37px;
+            margin: 10px 0;
+            padding-right: 30px;
+        }
+
+        .modal-box > p {
+            color: var(--muted);
+            font-size: 15px;
+            line-height: 1.6;
+            margin-bottom: 24px;
+        }
+
+        .field {
+            margin-bottom: 18px;
+        }
+
+        .field > label,
+        .field-label {
+            display: block;
+            font-size: 14px;
+            font-weight: 600;
+            margin-bottom: 9px;
+        }
+
+        .field input,
+        .field select {
+            width: 100%;
+            border: 1px solid var(--line);
+            padding: 15px 17px;
+            border-radius: 15px;
+            background: white;
+            color: var(--ink);
+            outline: none;
+        }
+
+        .field input:focus,
+        .field select:focus {
+            border-color: var(--purple);
+        }
+
+        .pet-options {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+        }
+
+        .pet-option {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            padding: 15px;
+            background: white;
+            border: 2px solid transparent;
+            border-radius: 17px;
+            font-size: 16px;
+            cursor: pointer;
+            font-weight: 600;
+        }
+
+        .pet-option:has(input:checked) {
+            border-color: var(--purple);
+            background: var(--lavender);
+        }
+
+        .pet-option:focus-within {
+            outline: 2px solid var(--purple);
+        }
+
+        .pet-option input {
+            position: absolute;
+            width: 1px;
+            height: 1px;
+            opacity: 0;
+        }
+
+        .modal-box form > .btn {
+            width: 100%;
+        }
+
+        .modal-note {
+            color: var(--muted);
+            margin-top: 14px;
+            font-size: 12px;
+            line-height: 1.5;
+            text-align: center;
+        }
+
+        /* ANIMATIONS */
+
+        .js-reveal .reveal {
+            opacity: 0;
+            transform: translateY(25px);
+            transition: opacity .7s ease, transform .7s ease;
+        }
+
+        .js-reveal .reveal.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* RESPONSIVE */
+
+        @media (max-width: 1100px) {
+            .container {
+                width: calc(100% - 48px);
+            }
+
+            .header-phone {
+                display: none;
+            }
+
+            .hero {
+                padding: 52px 42px;
+                min-height: 580px;
+            }
+
+            .hero-visual {
+                height: 450px;
+            }
+
+            .hero-buttons .btn {
+                padding: 17px 22px;
+            }
+
+            .feature {
+                padding: 20px;
+            }
+
+            .about {
+                gap: 35px;
+            }
+
+            .about-content {
+                padding-right: 20px;
+            }
+
+            .service-card {
+                padding: 26px;
+            }
+
+            .service-card h3 {
+                font-size: 23px;
+            }
+
+            .contact-content {
+                padding: 25px 15px;
+            }
+        }
+
+        @media (max-width: 850px) {
+            .section {
+                padding-top: 80px;
+            }
+
+            .header-inner {
+                min-height: 78px;
+            }
+
+            .burger {
+                display: flex;
+            }
+
+            nav {
+                display: none;
+                position: absolute;
+                top: 100%;
+                left: 20px;
+                right: 20px;
+                background: white;
+                padding: 24px;
+                flex-direction: column;
+                align-items: flex-start;
+                border-radius: 25px;
+                gap: 22px;
+                box-shadow: 0 20px 40px #28233b18;
+            }
+
+            nav.open {
+                display: flex;
+            }
+
+            .hero {
+                grid-template-columns: 1fr;
+                padding: 45px;
+            }
+
+            .hero-content {
+                text-align: center;
+            }
+
+            h1 {
+                font-size: clamp(48px, 8vw, 70px);
+            }
+
+            .hero-description {
+                margin: 28px auto;
+                max-width: 460px;
+            }
+
+            .hero-buttons,
+            .hero-info {
+                justify-content: center;
+            }
+
+            .hero-visual {
+                width: min(100%, 470px);
+                margin: 30px auto 0;
+                height: 455px;
+            }
+
+            .features {
+                gap: 12px;
+            }
+
+            .feature {
+                flex-direction: column;
+                text-align: center;
+                gap: 11px;
+            }
+
+            .section-top {
+                align-items: flex-start;
+                flex-direction: column;
+                margin-bottom: 30px;
+            }
+
+            .services-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .service-card {
+                min-height: 280px;
+            }
+
+            .service-icon {
+                margin-bottom: 21px;
+            }
+
+            .about {
+                grid-template-columns: 1fr;
+                gap: 15px;
+            }
+
+            .about-photo {
+                height: 400px;
+            }
+
+            .about-content {
+                padding: 25px;
+            }
+
+            .gallery {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .cta {
+                margin-top: 110px;
+                padding: 45px;
+                align-items: flex-start;
+                flex-direction: column;
+            }
+
+            .faq-layout,
+            .contacts {
+                grid-template-columns: 1fr;
+                gap: 30px;
+            }
+
+            .map {
+                min-height: 370px;
+            }
+
+            .contact-content {
+                padding: 25px 20px 0;
+            }
+
+            .footer-inner {
+                flex-wrap: wrap;
+            }
+        }
+
+        @media (max-width: 560px) {
+            .container {
+                width: calc(100% - 32px);
+            }
+
+            .section {
+                padding-top: 70px;
+            }
+
+            .header-inner {
+                min-height: 72px;
+            }
+
+            .logo {
+                font-size: 24px;
+                gap: 7px;
+            }
+
+            .logo-mark {
+                width: 38px;
+                height: 38px;
+                border-radius: 13px;
+            }
+
+            .logo-mark svg {
+                width: 25px;
+                height: 25px;
+            }
+
+            .header-actions > .btn {
+                display: none;
+            }
+
+            .header-phone {
+                display: grid;
+                place-items: center;
+                border-radius: 50%;
+                width: 43px;
+                height: 43px;
+                background: var(--purple);
+                color: white;
+                font-size: 0;
+                gap: 0;
+            }
+
+            .header-actions {
+                gap: 8px;
+            }
+
+            .burger {
+                width: 43px;
+                height: 43px;
+            }
+
+            .hero {
+                padding: 34px 18px 25px;
+                border-radius: 31px;
+            }
+
+            .eyebrow {
+                font-size: 11px;
+                padding: 9px 13px;
+            }
+
+            h1 {
+                font-size: clamp(39px, 10.5vw, 54px);
+                margin-top: 23px;
+            }
+
+            .hero-description {
+                font-size: 15px;
+                margin: 24px auto;
+            }
+
+            .hero-buttons {
+                gap: 9px;
+            }
+
+            .hero-buttons .btn {
+                width: 100%;
+                padding: 17px;
+                font-size: 14px;
+            }
+
+            .hero-info {
+                font-size: 12px;
+                margin-top: 20px;
+            }
+
+            .hero-visual {
+                height: 84vw;
+                max-height: 380px;
+                margin-top: 21px;
+            }
+
+            .dog-frame {
+                border-width: 6px;
+                width: 80%;
+                right: 4%;
+            }
+
+            .cat-frame {
+                border-width: 5px;
+            }
+
+            .handwriting {
+                font-size: 19px;
+                top: 15px;
+            }
+
+            .sticker {
+                width: 92px;
+                height: 92px;
+                right: 0;
+                bottom: 8px;
+            }
+
+            .sticker span {
+                font-size: 11px;
+            }
+
+            .sticker svg {
+                width: 30px;
+                height: 30px;
+                margin-bottom: 3px;
+            }
+
+            .sparkle.one {
+                font-size: 36px;
+            }
+
+            .features {
+                margin-top: 15px;
+                gap: 8px;
+            }
+
+            .feature {
+                padding: 15px 7px;
+                border-radius: 18px;
+            }
+
+            .feature-icon {
+                width: 40px;
+                height: 40px;
+                border-radius: 13px;
+            }
+
+            .feature-icon svg {
+                width: 22px;
+                height: 22px;
+            }
+
+            .feature h3 {
+                font-size: 12px;
+                letter-spacing: 0;
+            }
+
+            .feature p {
+                display: none;
+            }
+
+            h2 {
+                font-size: 37px;
+            }
+
+            .label {
+                font-size: 11px;
+            }
+
+            .tabs {
+                width: 100%;
+            }
+
+            .tab {
+                flex: 1;
+                font-size: 14px;
+                padding: 13px 10px;
+            }
+
+            .services-grid {
+                gap: 13px;
+            }
+
+            .service-card {
+                min-height: 270px;
+                border-radius: 26px;
+            }
+
+            .price-notice {
+                flex-direction: column;
+                align-items: flex-start;
+                padding: 22px;
+                gap: 12px;
+            }
+
+            .about {
+                border-radius: 30px;
+                padding: 13px;
+                gap: 8px;
+            }
+
+            .about-photo {
+                height: 315px;
+                border-radius: 23px;
+            }
+
+            .about-content {
+                padding: 22px 12px;
+            }
+
+            .about-caption {
+                left: 16px;
+                bottom: 16px;
+                font-size: 13px;
+                padding: 13px 17px;
+            }
+
+            .about-content h2 {
+                font-size: 35px;
+            }
+
+            .about-content > p {
+                font-size: 15px;
+            }
+
+            .about-content .btn {
+                width: 100%;
+            }
+
+            .gallery {
+                gap: 12px;
+            }
+
+            .gallery-item {
+                border-radius: 21px;
+            }
+
+            .gallery-item:nth-child(even) {
+                margin-top: 16px;
+                margin-bottom: -16px;
+            }
+
+            .gallery-heart {
+                width: 32px;
+                height: 32px;
+                right: 11px;
+                top: 11px;
+                font-size: 18px;
+            }
+
+            .cta {
+                margin-top: 87px;
+                padding: 32px 24px;
+                border-radius: 30px;
+                gap: 24px;
+            }
+
+            .cta h2 {
+                font-size: 35px;
+            }
+
+            .cta p {
+                font-size: 15px;
+            }
+
+            .cta-actions {
+                width: 100%;
+            }
+
+            .faq-layout {
+                gap: 20px;
+            }
+
+            details {
+                padding: 19px;
+            }
+
+            summary {
+                font-size: 15px;
+            }
+
+            .contacts {
+                padding: 13px;
+                border-radius: 30px;
+                gap: 25px;
+            }
+
+            .contact-content {
+                padding: 18px 10px 0;
+            }
+
+            .contact-row strong {
+                font-size: 15px;
+            }
+
+            .contact-buttons .btn {
+                flex: 1;
+                font-size: 14px;
+                padding: 15px 17px;
+            }
+
+            .map {
+                min-height: 320px;
+                border-radius: 22px;
+            }
+
+            footer {
+                padding-bottom: 110px;
+            }
+
+            .footer-inner {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            .mobile-bar {
+                position: fixed;
+                z-index: 45;
+                display: flex;
+                gap: 10px;
+                bottom: 0;
+                left: 0;
+                right: 0;
+                background: #f9f8f3ee;
+                backdrop-filter: blur(15px);
+                padding: 12px 16px calc(12px + env(safe-area-inset-bottom));
+                border-top: 1px solid #28233b10;
+            }
+
+            .mobile-bar .btn {
+                flex: 1;
+                padding: 16px;
+                font-size: 14px;
+            }
+
+            .modal-box {
+                padding: 28px 22px;
+                border-radius: 26px;
+            }
+
+            .modal-box h2 {
+                font-size: 31px;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            *, *::before, *::after {
+                animation: none !important;
+                transition: none !important;
+                scroll-behavior: auto !important;
+            }
+
+            .reveal {
+                opacity: 1;
+                transform: none;
+            }
+        }
+
+        .consult-panel {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: clamp(24px, 5vw, 75px);
+            padding: clamp(24px, 5vw, 66px);
+            border-radius: 42px;
+            background: var(--ink);
+            color: #faf8f3;
+        }
+        .consult-intro .label { color: #d3bfff; }
+        .consult-intro h2 { margin: 18px 0; }
+        .consult-intro h2 span { color: #cbb6ff; }
+        .consult-intro p { max-width: 440px; line-height: 1.65; color: #e2dce9; }
+        .consult-controls {
+            display: grid;
+            gap: 10px;
+            background: #f9f8f3;
+            color: var(--ink);
+            border-radius: 28px;
+            padding: clamp(20px, 3vw, 36px);
+        }
+        .consult-controls label { font-weight: 700; font-size: 15px; }
+        .consult-controls select {
+            width: 100%; padding: 14px; border: 1px solid #d5cde0;
+            border-radius: 14px; background: white; color: var(--ink); font-size: 16px;
+        }
+        .consult-controls .btn { margin-top: 8px; white-space: normal; }
+        .consult-note { font-size: 13px; color: #625a70; line-height: 1.5; }
+        .gallery-note { margin-top: 18px; color: var(--muted); font-size: 14px; }
+        .field input, .field select { font-size: 16px; }
+        @media (max-width: 700px) {
+            .consult-panel { grid-template-columns: 1fr; border-radius: 28px; }
+        }
+
+
+        .gallery-item { display: block; width: 100%; text-align: left; }
+        .gallery-dialog {
+            width: min(90vw, 680px); max-height: 90dvh; border: 0;
+            border-radius: 26px; padding: 18px; background: var(--bg); color: var(--ink);
+        }
+        .gallery-dialog::backdrop { background: #28233bbd; backdrop-filter: blur(5px); }
+        .gallery-dialog img { max-height: 70dvh; object-fit: contain; border-radius: 17px; }
+        .gallery-dialog-controls { display: flex; justify-content: space-between; gap: 8px; margin-top: 12px; }
+        .gallery-dialog-controls button { padding: 10px 16px; border-radius: 30px; background: var(--lavender); font-weight: 700; }
+        .btn:disabled { opacity: .48; cursor: not-allowed; transform: none; box-shadow: none; }
+    </style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "LocalBusiness", "name": "SofiGroom", "telephone": "+79652207580", "address": {"@type": "PostalAddress", "addressLocality": "Москва", "streetAddress": "1-я Дубровская улица, 7/10"}, "geo": {"@type": "GeoCoordinates", "latitude": 55.726019, "longitude": 37.67082}, "openingHours": "Mo-Su 10:00-21:00", "hasMap": "https://yandex.ru/maps/org/sofigroom/66097128914/"}</script>
+</head>
+
+<body>
+
+<!-- SVG ICONS -->
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     style="position:absolute;width:0;height:0;overflow:hidden"
+     aria-hidden="true">
+
+    <symbol id="paw" viewBox="0 0 48 48">
+        <g fill="currentColor">
+            <ellipse cx="9" cy="19" rx="5" ry="7"
+                     transform="rotate(-25 9 19)"/>
+            <ellipse cx="18" cy="10" rx="5" ry="7"
+                     transform="rotate(-10 18 10)"/>
+            <ellipse cx="30" cy="10" rx="5" ry="7"
+                     transform="rotate(10 30 10)"/>
+            <ellipse cx="39" cy="19" rx="5" ry="7"
+                     transform="rotate(25 39 19)"/>
+            <path d="M24 20C17 20 9 30 9 36C9 42 14 45 20 42
+                     C23 41 25 41 28 42C34 45 39 42 39 36
+                     C39 30 31 20 24 20Z"/>
+        </g>
+    </symbol>
+
+    <symbol id="phone" viewBox="0 0 24 24">
+        <path d="M22 16.92v3a2 2 0 0 1-2.18 2
+                 19.79 19.79 0 0 1-8.63-3.07
+                 19.5 19.5 0 0 1-6-6
+                 19.79 19.79 0 0 1-3.07-8.67
+                 A2 2 0 0 1 4.11 2h3
+                 a2 2 0 0 1 2 1.72
+                 c.13.96.36 1.9.69 2.81
+                 a2 2 0 0 1-.45 2.11L8.09 9.91
+                 a16 16 0 0 0 6 6l1.27-1.27
+                 a2 2 0 0 1 2.11-.45
+                 c.91.33 1.85.56 2.81.69
+                 A2 2 0 0 1 22 16.92Z"
+              fill="none" stroke="currentColor"
+              stroke-width="1.8" stroke-linecap="round"
+              stroke-linejoin="round"/>
+    </symbol>
+
+    <symbol id="location" viewBox="0 0 24 24">
+        <g fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/>
+            <circle cx="12" cy="10" r="3"/>
+        </g>
+    </symbol>
+
+    <symbol id="clock" viewBox="0 0 24 24">
+        <g fill="none" stroke="currentColor"
+           stroke-width="1.8" stroke-linecap="round">
+            <circle cx="12" cy="12" r="9"/>
+            <path d="M12 7v5l3 2"/>
+        </g>
+    </symbol>
+
+    <symbol id="heart" viewBox="0 0 24 24">
+        <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67
+                 l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78
+                 L12 21.23l8.84-8.84a5.5 5.5 0 0 0 0-7.78Z"
+              fill="none" stroke="currentColor"
+              stroke-width="1.8" stroke-linejoin="round"/>
+    </symbol>
+
+    <symbol id="scissors" viewBox="0 0 24 24">
+        <g fill="none" stroke="currentColor"
+           stroke-width="1.7" stroke-linecap="round">
+            <circle cx="6" cy="6" r="3"/>
+            <circle cx="6" cy="18" r="3"/>
+            <path d="M8.12 8.12 20 20M8.12 15.88 20 4"/>
+        </g>
+    </symbol>
+
+    <symbol id="bath" viewBox="0 0 24 24">
+        <g fill="none" stroke="currentColor"
+           stroke-width="1.7" stroke-linecap="round"
+           stroke-linejoin="round">
+            <path d="M3 12h18v2a6 6 0 0 1-6 6H9a6 6 0 0 1-6-6Z"/>
+            <path d="M5 12V5a3 3 0 0 1 6 0v1M9 6h4M7 20v2M17 20v2"/>
+            <circle cx="17" cy="7" r="2"/>
+            <path d="M20 2h.01"/>
+        </g>
+    </symbol>
+
+    <symbol id="sparkles" viewBox="0 0 24 24">
+        <g fill="none" stroke="currentColor"
+           stroke-width="1.6" stroke-linejoin="round">
+            <path d="m12 3 2.5 6.5L21 12l-6.5 2.5L12 21
+                     l-2.5-6.5L3 12l6.5-2.5Z"/>
+            <path d="M5 2v6M2 5h6M19 16v6M16 19h6"/>
+        </g>
+    </symbol>
+
+    <symbol id="arrow" viewBox="0 0 24 24">
+        <path d="M5 12h14m-6-6 6 6-6 6"
+              fill="none" stroke="currentColor"
+              stroke-width="2" stroke-linecap="round"
+              stroke-linejoin="round"/>
+    </symbol>
+
+</svg>
+
+<!-- HEADER -->
+
+<header>
+    <div class="container header-inner">
+
+        <a href="#" class="logo" aria-label="SofiGroom — главная">
+            <div class="logo-mark">
+                <svg><use href="#paw"/></svg>
+            </div>
+            <span>Sofi<b>Groom</b></span>
+        </a>
+
+        <nav id="navigation">
+            <a href="#services">Услуги</a>
+            <a href="#consult">Подбор</a>
+            <a href="#about">О салоне</a>
+            <a href="#gallery">Галерея</a>
+            <a href="#faq">Вопросы</a>
+            <a href="#contacts">Контакты</a>
+        </nav>
+
+        <div class="header-actions">
+            <a class="header-phone"
+               href="tel:+79652207580"
+               aria-label="Позвонить в салон">
+                <svg class="icon"><use href="#phone"/></svg>
+                +7 965 220-75-80
+            </a>
+
+            <button class="btn btn-dark" data-book>
+                Записаться
+            </button>
+
+            <button class="burger"
+                    id="burger"
+                    aria-label="Открыть меню"
+                    aria-controls="navigation"
+                    aria-expanded="false">
+                <svg width="23" height="23" viewBox="0 0 24 24"
+                     fill="none" stroke="currentColor"
+                     stroke-width="2" stroke-linecap="round">
+                    <path d="M4 7h16M4 12h16M4 17h16"/>
+                </svg>
+            </button>
+        </div>
+    </div>
+</header>
+
+<main>
+
+    <!-- HERO -->
+
+    <div class="container">
+        <section class="hero">
+
+            <div class="hero-content">
+                <div class="eyebrow">
+                    <span class="dot"></span>
+                    Груминг-салон в Москве
+                </div>
+
+                <h1>
+                    Красота<br>
+                    от носика<br>
+                    <em>
+                        до хвоста
+                        <svg class="underline"
+                             viewBox="0 0 350 22" fill="none">
+                            <path d="M4 17Q155 -4 345 12"
+                                  stroke="#f49c82"
+                                  stroke-width="6"
+                                  stroke-linecap="round"/>
+                        </svg>
+                    </em>
+                </h1>
+
+                <p class="hero-description">
+                    Бережный груминг собак и кошек.
+                    С любовью к каждому хвостику
+                    и вниманием к каждой лапке.
+                </p>
+
+                <div class="hero-buttons">
+                    <button class="btn btn-primary" data-book>
+                        Записать питомца
+                        <svg class="icon"><use href="#arrow"/></svg>
+                    </button>
+
+                    <a class="btn btn-outline" href="#services">
+                        Наши услуги
+                    </a>
+                </div>
+
+                <div class="hero-info">
+                    <svg class="icon"><use href="#location"/></svg>
+                    Москва, 1-я Дубровская ул., 7/10
+                </div>
+            </div>
+
+            <div class="hero-visual">
+                <div class="dog-frame">
+                    <img
+                        src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2MDAgNzAwIj4KICAgIDxkZWZzPgogICAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImJnIiB4Mj0iMSIgeTI9IjEiPjxzdG9wIHN0b3AtY29sb3I9IiNlOWRjZmYiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNiOTliZGYiLz48L2xpbmVhckdyYWRpZW50PgogICAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImZ1ciIgeDI9Ii44IiB5Mj0iMSI+PHN0b3Agc3RvcC1jb2xvcj0iI2Y4ZGNhNiIvPjxzdG9wIG9mZnNldD0iLjQ4IiBzdG9wLWNvbG9yPSIjZGJhMzVkIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjYTU2YTQzIi8+PC9saW5lYXJHcmFkaWVudD4KICAgICAgPGxpbmVhckdyYWRpZW50IGlkPSJjcmVhbSIgeDI9Ii42IiB5Mj0iMSI+PHN0b3Agc3RvcC1jb2xvcj0iI2ZmZjNkNCIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI2U5Yjk4MCIvPjwvbGluZWFyR3JhZGllbnQ+CiAgICAgIDxwYXR0ZXJuIGlkPSJkb3RzIiB3aWR0aD0iMjYiIGhlaWdodD0iMjYiIHBhdHRlcm5Vbml0cz0idXNlclNwYWNlT25Vc2UiPjxjaXJjbGUgY3g9IjMiIGN5PSIzIiByPSIxLjUiIGZpbGw9IiNmZmYiIG9wYWNpdHk9Ii4yNyIvPjwvcGF0dGVybj4KICAgIDwvZGVmcz4KICAgIDxwYXRoIGZpbGw9InVybCgjYmcpIiBkPSJNMCAwaDYwMHY3MDBIMHoiLz48cGF0aCBmaWxsPSJ1cmwoI2RvdHMpIiBkPSJNMCAwaDYwMHY3MDBIMHoiLz4KICAgIDxjaXJjbGUgY3g9IjMwMCIgY3k9IjMwMCIgcj0iMjI5IiBmaWxsPSIjZmZmNGRkIiBvcGFjaXR5PSIuMjgiLz4KICAgIDxlbGxpcHNlIGN4PSIzMDAiIGN5PSI2NDIiIHJ4PSIyMDUiIHJ5PSIyOCIgZmlsbD0iIzUzMzk1YyIgb3BhY2l0eT0iLjE1Ii8+PHBhdGggZD0iTTE1MSA2NDBRMTMzIDUxNSAyMDYgNDQwTDM5NCA0NDBRNDY4IDUxNSA0NTAgNjQwUTM2MyA2NjcgMzAwIDY0OVEyMjUgNjY3IDE1MSA2NDBaIiBmaWxsPSJ1cmwoI2Z1cikiLz4KICAgICAgICA8cGF0aCBkPSJNMjE2IDQ0MlEzMDAgNDA5IDM4NCA0NDJMNDEyIDU5MlEzMzkgNjYwIDE4OSA2MDVaIiBmaWxsPSJ1cmwoI2NyZWFtKSIvPgogICAgICAgIDxwYXRoIGQ9Ik0xODIgMjA3UTExMSAxOTQgODMgMjc0UTUxIDM3OSAxMDcgNDQxUTE0MyA0NzYgMTgxIDQyNUwyMjUgMjc0WiIgZmlsbD0idXJsKCNmdXIpIi8+CiAgICAgICAgPHBhdGggZD0iTTQxOCAyMDdRNDg5IDE5NCA1MTcgMjc0UTU0OSAzNzkgNDkzIDQ0MVE0NTcgNDc2IDQxOSA0MjVMMzc1IDI3NFoiIGZpbGw9InVybCgjZnVyKSIvPgogICAgICAgIDxwYXRoIGQ9Ik0xNTEgMjkyUTE0MCAxOTYgMjA4IDE1NlEyNjcgMTE2IDMyNyAxMzdRNDExIDEzOSA0NDggMjI0UTQ3MiAyOTEgNDMxIDM4MFE0MDEgNDYyIDMwMCA0NzZRMTk5IDQ2MSAxNjkgMzkwUTE0OSAzNDQgMTUxIDI5MloiIGZpbGw9InVybCgjZnVyKSIvPgogICAgICAgIDxwYXRoIGQ9Ik0xODAgMjQ4cTE1LTUyIDY3LTcwbS01MSA2NHEyMy00NyA2NS02MW0xNTEgNjZxLTE3LTQ3LTU3LTY3bS0yMTQgODdxLTE4IDU3LTcgMTAzbTMyMS0xMDNxMTggNTcgNyAxMDMiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzllNjg0MyIgc3Ryb2tlLXdpZHRoPSI1IiBvcGFjaXR5PSIuNDUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgogICAgICAgIDxwYXRoIGQ9Ik0xOTUgMjc2cTI3LTMwIDYxLTVtODggMHEzNC0yNSA2MSA1IiBmaWxsPSJub25lIiBzdHJva2U9IiM5ODYxM2UiIHN0cm9rZS13aWR0aD0iOSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+CiAgICAgICAgPGcgZmlsbD0iIzM5MmIzMSI+PGVsbGlwc2UgY3g9IjIyOSIgY3k9IjI5MiIgcng9IjIwIiByeT0iMjQiLz48ZWxsaXBzZSBjeD0iMzcxIiBjeT0iMjkyIiByeD0iMjAiIHJ5PSIyNCIvPjwvZz4KICAgICAgICA8ZyBmaWxsPSIjZmZmMWRiIj48Y2lyY2xlIGN4PSIyMjMiIGN5PSIyODUiIHI9IjYiLz48Y2lyY2xlIGN4PSIzNjUiIGN5PSIyODUiIHI9IjYiLz48L2c+CiAgICAgICAgPHBhdGggZD0iTTE4MyAzNTRRMjExIDMxMSAyNjYgMzI0UTMwMCAzMDMgMzM0IDMyNFEzODkgMzExIDQxNyAzNTRRNDI0IDQxNiAzNzEgNDQyUTMwMCA0NzcgMjI5IDQ0MlExNzYgNDE2IDE4MyAzNTRaIiBmaWxsPSJ1cmwoI2NyZWFtKSIvPgogICAgICAgIDxwYXRoIGQ9Ik0yMzYgMzkxUTMwMCA0MjkgMzY0IDM5MVEzNTEgNDU2IDMwMCA0NTdRMjQ5IDQ1NiAyMzYgMzkxWiIgZmlsbD0iIzU1MzM0MiIvPgogICAgICAgIDxwYXRoIGQ9Ik0yNzAgNDIxUTMwMCA0MDQgMzMwIDQyMUwzMjcgNDQ0UTMwMCA0NzYgMjczIDQ0NFoiIGZpbGw9IiNkODgxODciLz4KICAgICAgICA8cGF0aCBkPSJNMzAwIDQyNXYyMiIgc3Ryb2tlPSIjYWQ2MDZkIiBzdHJva2Utd2lkdGg9IjMiLz4KICAgICAgICA8cGF0aCBkPSJNMjU4IDM0NFEzMDAgMzI1IDM0MiAzNDRRMzUwIDM2MiAzMjIgMzc3TDMwMCAzODggMjc4IDM3N1EyNTAgMzYyIDI1OCAzNDRaIiBmaWxsPSIjMzkyYzM2Ii8+CiAgICAgICAgPGVsbGlwc2UgY3g9IjI4NyIgY3k9IjM0NyIgcng9IjE3IiByeT0iNSIgZmlsbD0iIzczNjA2YSIvPgogICAgICAgIDxnIGZpbGw9IiNhNTc5NTgiIG9wYWNpdHk9Ii43NSI+PGNpcmNsZSBjeD0iMjI1IiBjeT0iMzYzIiByPSIzIi8+PGNpcmNsZSBjeD0iMjM5IiBjeT0iMzc1IiByPSIzIi8+PGNpcmNsZSBjeD0iMjE5IiBjeT0iMzgyIiByPSIzIi8+PGNpcmNsZSBjeD0iMzc1IiBjeT0iMzYzIiByPSIzIi8+PGNpcmNsZSBjeD0iMzYxIiBjeT0iMzc1IiByPSIzIi8+PGNpcmNsZSBjeD0iMzgxIiBjeT0iMzgyIiByPSIzIi8+PC9nPgogICAgICAgIDxwYXRoIGQ9Ik0xOTUgNDgycTEwNSA0NyAyMTAgMGwtOCAyMnEtOTcgNDMtMTk0IDBaIiBmaWxsPSIjNzk1MWM5Ii8+CiAgICAgICAgPGNpcmNsZSBjeD0iMzAwIiBjeT0iNTE0IiByPSIxOSIgZmlsbD0iI2YzYzY2ZSIgc3Ryb2tlPSIjYjQ4YjRiIiBzdHJva2Utd2lkdGg9IjMiLz4KICAgICAgICA8ZyBmaWxsPSJ1cmwoI2NyZWFtKSI+PGVsbGlwc2UgY3g9IjIxOCIgY3k9IjYyMyIgcng9IjU4IiByeT0iMjciLz48ZWxsaXBzZSBjeD0iMzgyIiBjeT0iNjIzIiByeD0iNTgiIHJ5PSIyNyIvPjwvZz48ZyBmaWxsPSIjZmZmN2RmIiBvcGFjaXR5PSIuODUiPjxwYXRoIGQ9Im05MiAxNjAgNiAxNiAxNiA2LTE2IDYtNiAxNi02LTE2LTE2LTYgMTYtNloiLz48cGF0aCBkPSJtNDk3IDIxMyA0IDExIDExIDQtMTEgNC00IDExLTQtMTEtMTEtNCAxMS00WiIvPjwvZz48L3N2Zz4=" data-photo="https://images.unsplash.com/photo-1552053831-71594a27632d?auto=format&fit=crop&w=1000&q=85"
+                        alt="Золотистый ретривер"
+                        fetchpriority="high">
+                </div>
+
+                <div class="cat-frame">
+                    <img
+                        src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2MDAgNzAwIj4KICAgIDxkZWZzPgogICAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImJnIiB4Mj0iMSIgeTI9IjEiPjxzdG9wIHN0b3AtY29sb3I9IiNmZmU1Y2YiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNlOWE4OTYiLz48L2xpbmVhckdyYWRpZW50PgogICAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImZ1ciIgeDI9Ii44IiB5Mj0iMSI+PHN0b3Agc3RvcC1jb2xvcj0iI2Y4ZGNhNiIvPjxzdG9wIG9mZnNldD0iLjQ4IiBzdG9wLWNvbG9yPSIjZGJhODc2Ii8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjYTU2YTQzIi8+PC9saW5lYXJHcmFkaWVudD4KICAgICAgPGxpbmVhckdyYWRpZW50IGlkPSJjcmVhbSIgeDI9Ii42IiB5Mj0iMSI+PHN0b3Agc3RvcC1jb2xvcj0iI2ZmZjNkNCIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI2U5Yjk4MCIvPjwvbGluZWFyR3JhZGllbnQ+CiAgICAgIDxwYXR0ZXJuIGlkPSJkb3RzIiB3aWR0aD0iMjYiIGhlaWdodD0iMjYiIHBhdHRlcm5Vbml0cz0idXNlclNwYWNlT25Vc2UiPjxjaXJjbGUgY3g9IjMiIGN5PSIzIiByPSIxLjUiIGZpbGw9IiNmZmYiIG9wYWNpdHk9Ii4yNyIvPjwvcGF0dGVybj4KICAgIDwvZGVmcz4KICAgIDxwYXRoIGZpbGw9InVybCgjYmcpIiBkPSJNMCAwaDYwMHY3MDBIMHoiLz48cGF0aCBmaWxsPSJ1cmwoI2RvdHMpIiBkPSJNMCAwaDYwMHY3MDBIMHoiLz4KICAgIDxjaXJjbGUgY3g9IjMwMCIgY3k9IjMwMCIgcj0iMjI5IiBmaWxsPSIjZmZmNGRkIiBvcGFjaXR5PSIuMjgiLz4KICAgIDxlbGxpcHNlIGN4PSIzMDAiIGN5PSI2NDIiIHJ4PSIyMDUiIHJ5PSIyOCIgZmlsbD0iIzUzMzk1YyIgb3BhY2l0eT0iLjE1Ii8+PHBhdGggZD0iTTQwOCA1ODdRNTQ5IDU1MCA0OTUgNDYxUTU2MiA0NzcgNTM1IDU2MFE1MDkgNjIxIDQwNyA2MzAiIGZpbGw9IiNkYmE4NzYiLz4KICAgICAgICA8cGF0aCBkPSJNMTg4IDQ0OVExMzkgNTExIDE0NSA2MzVRMjE5IDY2NSAzMDAgNjUwUTM4NyA2NjUgNDUzIDYzNVE0NTAgNTA2IDQwOCA0NDlaIiBmaWxsPSJ1cmwoI2Z1cikiLz4KICAgICAgICA8cGF0aCBkPSJNMjIwIDQ2N1EzMDEgNDIwIDM3NyA0NjdMMzk5IDYxN1EzMDkgNjU4IDE5OSA2MTdaIiBmaWxsPSJ1cmwoI2NyZWFtKSIvPgogICAgICAgIDxwYXRoIGQ9Ik0xNDQgMjc4IDEyMiAxMTlRMTI3IDk5IDE1MCAxMTNMMjM3IDE5MVEzMDAgMTc0IDM2NCAxOTFMNDUxIDExM1E0NzMgOTkgNDc4IDExOUw0NTcgMjc4UTQ4MiAzNTkgNDM5IDQxOFEzOTIgNDcxIDMwMCA0NzNRMjA1IDQ3MSAxNTcgNDE4UTExNyAzNTUgMTQ0IDI3OFoiIGZpbGw9InVybCgjZnVyKSIvPgogICAgICAgIDxwYXRoIGQ9Im0xNDggMTM5IDE2IDEwNCA1Ni00NlogTTQ1MSAxMzlsLTE2IDEwNC01NS00NloiIGZpbGw9IiNkNzhlOTEiLz4KICAgICAgICA8ZyBmaWxsPSIjOWQ2ODRiIiBvcGFjaXR5PSIuNyI+PHBhdGggZD0ibTI1OCAxODYgMTcgNjEgMTItNTUgMTMgNjEgMTUtNjEgMTQgNTUgMTctNjFaIi8+PHBhdGggZD0ibTE0MSAzMDMgNTYgMjQtNTMtNFptMyAzOCA1MyAxNi01MiAyWm0zMTMtMzgtNTYgMjQgNTMtNFptLTMgMzgtNTMgMTYgNTIgMloiLz48L2c+CiAgICAgICAgPGcgZmlsbD0iIzUyNmE1MSIgc3Ryb2tlPSIjNjc0YTM3IiBzdHJva2Utd2lkdGg9IjUiPjxwYXRoIGQ9Ik0xODYgMjk0cTM5LTI5IDc1IDQtMzYgMzUtNzUtNFoiLz48cGF0aCBkPSJNMzM5IDI5OHEzNi0zMyA3NS00LTM5IDM5LTc1IDRaIi8+PC9nPgogICAgICAgIDxnIGZpbGw9IiMyOTIwMzUiPjxlbGxpcHNlIGN4PSIyMjUiIGN5PSIyOTciIHJ4PSI1IiByeT0iMTciLz48ZWxsaXBzZSBjeD0iMzc1IiBjeT0iMjk3IiByeD0iNSIgcnk9IjE3Ii8+PC9nPgogICAgICAgIDxnIGZpbGw9IiNmZmYyZDYiPjxlbGxpcHNlIGN4PSIyNjQiIGN5PSIzODEiIHJ4PSI0OSIgcnk9IjM0Ii8+PGVsbGlwc2UgY3g9IjMzNiIgY3k9IjM4MSIgcng9IjQ5IiByeT0iMzQiLz48L2c+CiAgICAgICAgPHBhdGggZD0iTTI4MCAzNThxMjAtMTEgNDAgMGwtMjAgMThaIiBmaWxsPSIjYjQ2Zjc4Ii8+CiAgICAgICAgPGcgc3Ryb2tlPSIjNzU1NDQ4IiBzdHJva2Utd2lkdGg9IjMiIGZpbGw9Im5vbmUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCI+PHBhdGggZD0iTTMwMCAzNzZ2MTRxLTE1IDE3LTMwIDRtMzAtNHExNSAxNyAzMCA0Ii8+PHBhdGggZD0ibTI0MiAzODItODMtMTNtODIgMjItODkgOW0yMDUtMTggODMtMTNtLTgxIDIyIDg5IDkiLz48L2c+CiAgICAgICAgPGcgZmlsbD0idXJsKCNjcmVhbSkiPjxlbGxpcHNlIGN4PSIyMjQiIGN5PSI2MTkiIHJ4PSI1NyIgcnk9IjI3Ii8+PGVsbGlwc2UgY3g9IjM3NiIgY3k9IjYxOSIgcng9IjU3IiByeT0iMjciLz48L2c+PGcgZmlsbD0iI2ZmZjdkZiIgb3BhY2l0eT0iLjg1Ij48cGF0aCBkPSJtOTIgMTYwIDYgMTYgMTYgNi0xNiA2LTYgMTYtNi0xNi0xNi02IDE2LTZaIi8+PHBhdGggZD0ibTQ5NyAyMTMgNCAxMSAxMSA0LTExIDQtNCAxMS00LTExLTExLTQgMTEtNFoiLz48L2c+PC9zdmc+" data-photo="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?auto=format&fit=crop&w=650&q=85"
+                        alt="Пушистая кошка">
+                </div>
+
+                <div class="handwriting">
+                    Гав-гав!
+                    <svg width="65" height="45"
+                         viewBox="0 0 65 45" fill="none">
+                        <path d="M3 3Q8 36 58 37M47 27L59 37L47 43"
+                              stroke="currentColor"
+                              stroke-width="2.5"
+                              stroke-linecap="round"
+                              stroke-linejoin="round"/>
+                    </svg>
+                </div>
+
+                <div class="sticker">
+                    <svg><use href="#paw"/></svg>
+                    <span>С заботой<br>и любовью</span>
+                </div>
+
+                <span class="sparkle one">✦</span>
+                <span class="sparkle two">✧</span>
+            </div>
+        </section>
+
+        <div class="features">
+            <div class="feature">
+                <div class="feature-icon">
+                    <svg><use href="#heart"/></svg>
+                </div>
+                <div>
+                    <h3>Бережный подход</h3>
+                    <p>С вниманием к характеру</p>
+                </div>
+            </div>
+
+            <div class="feature">
+                <div class="feature-icon">
+                    <svg><use href="#paw"/></svg>
+                </div>
+                <div>
+                    <h3>Для собак и кошек</h3>
+                    <p>Больших и маленьких</p>
+                </div>
+            </div>
+
+            <div class="feature">
+                <div class="feature-icon">
+                    <svg><use href="#clock"/></svg>
+                </div>
+                <div>
+                    <h3>Ежедневно 10–21</h3>
+                    <p>Без выходных</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- SERVICES -->
+
+    <section class="container section" id="services">
+
+        <div class="section-top reveal">
+            <div>
+                <div class="label">✦ Наши услуги</div>
+                <h2>Кого будем<br><span>преображать?</span></h2>
+            </div>
+
+            <div class="tabs" aria-label="Выбор питомца">
+                <button class="tab active"
+                        data-pet="dog"
+                        aria-pressed="true">
+                    🐶 Собачку
+                </button>
+
+                <button class="tab"
+                        data-pet="cat"
+                        aria-pressed="false">
+                    🐱 Кошечку
+                </button>
+            </div>
+        </div>
+
+        <div class="services-grid reveal"
+             id="servicesGrid"
+             aria-live="polite">
+        </div>
+
+        <div class="price-notice reveal">
+            <p>
+                <strong>Сколько стоит груминг?</strong><br>
+                Стоимость зависит от породы, размера питомца,
+                состояния шерсти и выбранных процедур.
+            </p>
+
+            <a href="https://wa.me/79652207580?text=Здравствуйте!%20Хочу%20узнать%20стоимость%20груминга."
+               target="_blank" rel="noopener">
+                Узнать стоимость ↗
+            </a>
+        </div>
+    </section>
+
+<section class="container section" id="consult">
+    <div class="consult-panel">
+        <div class="consult-intro">
+            <div class="label">✦ Подбор ухода</div>
+            <h2>С чего<br><span>начать?</span></h2>
+            <p>Выберите питомца и процедуру. Мы передадим детали в сообщении, чтобы салон мог уточнить стоимость и время.</p>
+        </div>
+        <div class="consult-controls">
+            <label for="consultPet">Питомец</label>
+            <select id="consultPet"><option value="dog">Собака</option><option value="cat">Кошка</option></select>
+            <label for="consultService">Процедура</label>
+            <select id="consultService"></select>
+            <label for="consultSize">Размер питомца</label>
+            <select id="consultSize"><option>Не знаю</option><option>Маленький</option><option>Средний</option><option>Крупный</option></select>
+            <button type="button" class="btn btn-primary" id="consultBook">Уточнить стоимость</button>
+            <p class="consult-note">Стоимость и свободное время подтвердит салон.</p>
+        </div>
+    </div>
+</section>
+
+    <!-- ABOUT -->
+
+    <section class="container section" id="about">
+        <div class="about reveal">
+
+            <div class="about-photo">
+                <img
+                    src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2MDAgNzAwIj4KICAgIDxkZWZzPgogICAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImJnIiB4Mj0iMSIgeTI9IjEiPjxzdG9wIHN0b3AtY29sb3I9IiNlNGYwY2YiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNhOWM3OTciLz48L2xpbmVhckdyYWRpZW50PgogICAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImZ1ciIgeDI9Ii44IiB5Mj0iMSI+PHN0b3Agc3RvcC1jb2xvcj0iI2Y4ZGNhNiIvPjxzdG9wIG9mZnNldD0iLjQ4IiBzdG9wLWNvbG9yPSIjYjc4YjY2Ii8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjYTU2YTQzIi8+PC9saW5lYXJHcmFkaWVudD4KICAgICAgPGxpbmVhckdyYWRpZW50IGlkPSJjcmVhbSIgeDI9Ii42IiB5Mj0iMSI+PHN0b3Agc3RvcC1jb2xvcj0iI2ZmZjNkNCIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI2U5Yjk4MCIvPjwvbGluZWFyR3JhZGllbnQ+CiAgICAgIDxwYXR0ZXJuIGlkPSJkb3RzIiB3aWR0aD0iMjYiIGhlaWdodD0iMjYiIHBhdHRlcm5Vbml0cz0idXNlclNwYWNlT25Vc2UiPjxjaXJjbGUgY3g9IjMiIGN5PSIzIiByPSIxLjUiIGZpbGw9IiNmZmYiIG9wYWNpdHk9Ii4yNyIvPjwvcGF0dGVybj4KICAgIDwvZGVmcz4KICAgIDxwYXRoIGZpbGw9InVybCgjYmcpIiBkPSJNMCAwaDYwMHY3MDBIMHoiLz48cGF0aCBmaWxsPSJ1cmwoI2RvdHMpIiBkPSJNMCAwaDYwMHY3MDBIMHoiLz4KICAgIDxjaXJjbGUgY3g9IjMwMCIgY3k9IjMwMCIgcj0iMjI5IiBmaWxsPSIjZmZmNGRkIiBvcGFjaXR5PSIuMjgiLz4KICAgIDxlbGxpcHNlIGN4PSIzMDAiIGN5PSI2NDIiIHJ4PSIyMDUiIHJ5PSIyOCIgZmlsbD0iIzUzMzk1YyIgb3BhY2l0eT0iLjE1Ii8+PHBhdGggZD0iTTE1MSA2NDBRMTMzIDUxNSAyMDYgNDQwTDM5NCA0NDBRNDY4IDUxNSA0NTAgNjQwUTM2MyA2NjcgMzAwIDY0OVEyMjUgNjY3IDE1MSA2NDBaIiBmaWxsPSJ1cmwoI2Z1cikiLz4KICAgICAgICA8cGF0aCBkPSJNMjE2IDQ0MlEzMDAgNDA5IDM4NCA0NDJMNDEyIDU5MlEzMzkgNjYwIDE4OSA2MDVaIiBmaWxsPSJ1cmwoI2NyZWFtKSIvPgogICAgICAgIDxwYXRoIGQ9Ik0xODIgMjA3UTExMSAxOTQgODMgMjc0UTUxIDM3OSAxMDcgNDQxUTE0MyA0NzYgMTgxIDQyNUwyMjUgMjc0WiIgZmlsbD0idXJsKCNmdXIpIi8+CiAgICAgICAgPHBhdGggZD0iTTQxOCAyMDdRNDg5IDE5NCA1MTcgMjc0UTU0OSAzNzkgNDkzIDQ0MVE0NTcgNDc2IDQxOSA0MjVMMzc1IDI3NFoiIGZpbGw9InVybCgjZnVyKSIvPgogICAgICAgIDxwYXRoIGQ9Ik0xNTEgMjkyUTE0MCAxOTYgMjA4IDE1NlEyNjcgMTE2IDMyNyAxMzdRNDExIDEzOSA0NDggMjI0UTQ3MiAyOTEgNDMxIDM4MFE0MDEgNDYyIDMwMCA0NzZRMTk5IDQ2MSAxNjkgMzkwUTE0OSAzNDQgMTUxIDI5MloiIGZpbGw9InVybCgjZnVyKSIvPgogICAgICAgIDxwYXRoIGQ9Ik0xODAgMjQ4cTE1LTUyIDY3LTcwbS01MSA2NHEyMy00NyA2NS02MW0xNTEgNjZxLTE3LTQ3LTU3LTY3bS0yMTQgODdxLTE4IDU3LTcgMTAzbTMyMS0xMDNxMTggNTcgNyAxMDMiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzllNjg0MyIgc3Ryb2tlLXdpZHRoPSI1IiBvcGFjaXR5PSIuNDUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgogICAgICAgIDxwYXRoIGQ9Ik0xOTUgMjc2cTI3LTMwIDYxLTVtODggMHEzNC0yNSA2MSA1IiBmaWxsPSJub25lIiBzdHJva2U9IiM5ODYxM2UiIHN0cm9rZS13aWR0aD0iOSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+CiAgICAgICAgPGcgZmlsbD0iIzM5MmIzMSI+PGVsbGlwc2UgY3g9IjIyOSIgY3k9IjI5MiIgcng9IjIwIiByeT0iMjQiLz48ZWxsaXBzZSBjeD0iMzcxIiBjeT0iMjkyIiByeD0iMjAiIHJ5PSIyNCIvPjwvZz4KICAgICAgICA8ZyBmaWxsPSIjZmZmMWRiIj48Y2lyY2xlIGN4PSIyMjMiIGN5PSIyODUiIHI9IjYiLz48Y2lyY2xlIGN4PSIzNjUiIGN5PSIyODUiIHI9IjYiLz48L2c+CiAgICAgICAgPHBhdGggZD0iTTE4MyAzNTRRMjExIDMxMSAyNjYgMzI0UTMwMCAzMDMgMzM0IDMyNFEzODkgMzExIDQxNyAzNTRRNDI0IDQxNiAzNzEgNDQyUTMwMCA0NzcgMjI5IDQ0MlExNzYgNDE2IDE4MyAzNTRaIiBmaWxsPSJ1cmwoI2NyZWFtKSIvPgogICAgICAgIDxwYXRoIGQ9Ik0yMzYgMzkxUTMwMCA0MjkgMzY0IDM5MVEzNTEgNDU2IDMwMCA0NTdRMjQ5IDQ1NiAyMzYgMzkxWiIgZmlsbD0iIzU1MzM0MiIvPgogICAgICAgIDxwYXRoIGQ9Ik0yNzAgNDIxUTMwMCA0MDQgMzMwIDQyMUwzMjcgNDQ0UTMwMCA0NzYgMjczIDQ0NFoiIGZpbGw9IiNkODgxODciLz4KICAgICAgICA8cGF0aCBkPSJNMzAwIDQyNXYyMiIgc3Ryb2tlPSIjYWQ2MDZkIiBzdHJva2Utd2lkdGg9IjMiLz4KICAgICAgICA8cGF0aCBkPSJNMjU4IDM0NFEzMDAgMzI1IDM0MiAzNDRRMzUwIDM2MiAzMjIgMzc3TDMwMCAzODggMjc4IDM3N1EyNTAgMzYyIDI1OCAzNDRaIiBmaWxsPSIjMzkyYzM2Ii8+CiAgICAgICAgPGVsbGlwc2UgY3g9IjI4NyIgY3k9IjM0NyIgcng9IjE3IiByeT0iNSIgZmlsbD0iIzczNjA2YSIvPgogICAgICAgIDxnIGZpbGw9IiNhNTc5NTgiIG9wYWNpdHk9Ii43NSI+PGNpcmNsZSBjeD0iMjI1IiBjeT0iMzYzIiByPSIzIi8+PGNpcmNsZSBjeD0iMjM5IiBjeT0iMzc1IiByPSIzIi8+PGNpcmNsZSBjeD0iMjE5IiBjeT0iMzgyIiByPSIzIi8+PGNpcmNsZSBjeD0iMzc1IiBjeT0iMzYzIiByPSIzIi8+PGNpcmNsZSBjeD0iMzYxIiBjeT0iMzc1IiByPSIzIi8+PGNpcmNsZSBjeD0iMzgxIiBjeT0iMzgyIiByPSIzIi8+PC9nPgogICAgICAgIDxwYXRoIGQ9Ik0xOTUgNDgycTEwNSA0NyAyMTAgMGwtOCAyMnEtOTcgNDMtMTk0IDBaIiBmaWxsPSIjNzk1MWM5Ii8+CiAgICAgICAgPGNpcmNsZSBjeD0iMzAwIiBjeT0iNTE0IiByPSIxOSIgZmlsbD0iI2YzYzY2ZSIgc3Ryb2tlPSIjYjQ4YjRiIiBzdHJva2Utd2lkdGg9IjMiLz4KICAgICAgICA8ZyBmaWxsPSJ1cmwoI2NyZWFtKSI+PGVsbGlwc2UgY3g9IjIxOCIgY3k9IjYyMyIgcng9IjU4IiByeT0iMjciLz48ZWxsaXBzZSBjeD0iMzgyIiBjeT0iNjIzIiByeD0iNTgiIHJ5PSIyNyIvPjwvZz48ZyBmaWxsPSIjZmZmN2RmIiBvcGFjaXR5PSIuODUiPjxwYXRoIGQ9Im05MiAxNjAgNiAxNiAxNiA2LTE2IDYtNiAxNi02LTE2LTE2LTYgMTYtNloiLz48cGF0aCBkPSJtNDk3IDIxMyA0IDExIDExIDQtMTEgNC00IDExLTQtMTEtMTEtNCAxMS00WiIvPjwvZz48L3N2Zz4=" data-photo="https://images.unsplash.com/photo-1587300003388-59208cc962cb?auto=format&fit=crop&w=1000&q=85"
+                    loading="lazy"
+                    alt="Счастливая собака">
+
+                <div class="about-caption">
+                    Счастье — это чистые лапки ♡
+                </div>
+            </div>
+
+            <div class="about-content">
+                <div class="label">✦ О SofiGroom</div>
+
+                <h2>
+                    Здесь любят<br>
+                    <span>мокрые носики</span>
+                </h2>
+
+                <p>
+                    Для нас груминг — это не просто красивая
+                    стрижка. Это забота о комфорте питомца,
+                    его шерсти и хорошем настроении.
+                </p>
+
+                <p>
+                    Мы понимаем, что каждый хвостик особенный.
+                    Кто-то обожает купаться, а кому-то нужно
+                    немного больше времени, чтобы освоиться.
+                </p>
+
+                <ul class="about-list">
+                    <li>
+                        <span class="check">✓</span>
+                        Внимание к особенностям питомца
+                    </li>
+                    <li>
+                        <span class="check">✓</span>
+                        Обсуждаем ваши пожелания перед процедурой
+                    </li>
+                    <li>
+                        <span class="check">✓</span>
+                        Заботимся о красоте и комфорте
+                    </li>
+                </ul>
+
+                <button class="btn btn-dark" data-book>
+                    Давайте знакомиться
+                    <svg class="icon"><use href="#arrow"/></svg>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- GALLERY -->
+
+    <section class="container section" id="gallery">
+
+        <div class="section-top reveal">
+            <div>
+                <div class="label">✦ Галерея</div>
+                <h2>Осторожно,<br><span>сплошная милота!</span></h2>
+            </div>
+
+            <p class="section-subtitle">
+                Пушистые, гладкошёрстные, ушастые,
+                усатые — любим всех без исключения.
+            </p>
+        </div>
+
+        <div class="gallery reveal">
+
+            <button type="button" class="gallery-item" aria-label="Открыть изображение">
+                <img
+                    src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2MDAgNzAwIj4KICAgIDxkZWZzPgogICAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImJnIiB4Mj0iMSIgeTI9IjEiPjxzdG9wIHN0b3AtY29sb3I9IiNmZmU3Y2UiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNlNmFhODciLz48L2xpbmVhckdyYWRpZW50PgogICAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImZ1ciIgeDI9Ii44IiB5Mj0iMSI+PHN0b3Agc3RvcC1jb2xvcj0iI2Y4ZGNhNiIvPjxzdG9wIG9mZnNldD0iLjQ4IiBzdG9wLWNvbG9yPSIjYzU5NDZkIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjYTU2YTQzIi8+PC9saW5lYXJHcmFkaWVudD4KICAgICAgPGxpbmVhckdyYWRpZW50IGlkPSJjcmVhbSIgeDI9Ii42IiB5Mj0iMSI+PHN0b3Agc3RvcC1jb2xvcj0iI2ZmZjNkNCIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI2U5Yjk4MCIvPjwvbGluZWFyR3JhZGllbnQ+CiAgICAgIDxwYXR0ZXJuIGlkPSJkb3RzIiB3aWR0aD0iMjYiIGhlaWdodD0iMjYiIHBhdHRlcm5Vbml0cz0idXNlclNwYWNlT25Vc2UiPjxjaXJjbGUgY3g9IjMiIGN5PSIzIiByPSIxLjUiIGZpbGw9IiNmZmYiIG9wYWNpdHk9Ii4yNyIvPjwvcGF0dGVybj4KICAgIDwvZGVmcz4KICAgIDxwYXRoIGZpbGw9InVybCgjYmcpIiBkPSJNMCAwaDYwMHY3MDBIMHoiLz48cGF0aCBmaWxsPSJ1cmwoI2RvdHMpIiBkPSJNMCAwaDYwMHY3MDBIMHoiLz4KICAgIDxjaXJjbGUgY3g9IjMwMCIgY3k9IjMwMCIgcj0iMjI5IiBmaWxsPSIjZmZmNGRkIiBvcGFjaXR5PSIuMjgiLz4KICAgIDxlbGxpcHNlIGN4PSIzMDAiIGN5PSI2NDIiIHJ4PSIyMDUiIHJ5PSIyOCIgZmlsbD0iIzUzMzk1YyIgb3BhY2l0eT0iLjE1Ii8+PHBhdGggZD0iTTE1MSA2NDBRMTMzIDUxNSAyMDYgNDQwTDM5NCA0NDBRNDY4IDUxNSA0NTAgNjQwUTM2MyA2NjcgMzAwIDY0OVEyMjUgNjY3IDE1MSA2NDBaIiBmaWxsPSJ1cmwoI2Z1cikiLz4KICAgICAgICA8cGF0aCBkPSJNMjE2IDQ0MlEzMDAgNDA5IDM4NCA0NDJMNDEyIDU5MlEzMzkgNjYwIDE4OSA2MDVaIiBmaWxsPSJ1cmwoI2NyZWFtKSIvPgogICAgICAgIDxwYXRoIGQ9Ik0xODIgMjA3UTExMSAxOTQgODMgMjc0UTUxIDM3OSAxMDcgNDQxUTE0MyA0NzYgMTgxIDQyNUwyMjUgMjc0WiIgZmlsbD0idXJsKCNmdXIpIi8+CiAgICAgICAgPHBhdGggZD0iTTQxOCAyMDdRNDg5IDE5NCA1MTcgMjc0UTU0OSAzNzkgNDkzIDQ0MVE0NTcgNDc2IDQxOSA0MjVMMzc1IDI3NFoiIGZpbGw9InVybCgjZnVyKSIvPgogICAgICAgIDxwYXRoIGQ9Ik0xNTEgMjkyUTE0MCAxOTYgMjA4IDE1NlEyNjcgMTE2IDMyNyAxMzdRNDExIDEzOSA0NDggMjI0UTQ3MiAyOTEgNDMxIDM4MFE0MDEgNDYyIDMwMCA0NzZRMTk5IDQ2MSAxNjkgMzkwUTE0OSAzNDQgMTUxIDI5MloiIGZpbGw9InVybCgjZnVyKSIvPgogICAgICAgIDxwYXRoIGQ9Ik0xODAgMjQ4cTE1LTUyIDY3LTcwbS01MSA2NHEyMy00NyA2NS02MW0xNTEgNjZxLTE3LTQ3LTU3LTY3bS0yMTQgODdxLTE4IDU3LTcgMTAzbTMyMS0xMDNxMTggNTcgNyAxMDMiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzllNjg0MyIgc3Ryb2tlLXdpZHRoPSI1IiBvcGFjaXR5PSIuNDUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgogICAgICAgIDxwYXRoIGQ9Ik0xOTUgMjc2cTI3LTMwIDYxLTVtODggMHEzNC0yNSA2MSA1IiBmaWxsPSJub25lIiBzdHJva2U9IiM5ODYxM2UiIHN0cm9rZS13aWR0aD0iOSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+CiAgICAgICAgPGcgZmlsbD0iIzM5MmIzMSI+PGVsbGlwc2UgY3g9IjIyOSIgY3k9IjI5MiIgcng9IjIwIiByeT0iMjQiLz48ZWxsaXBzZSBjeD0iMzcxIiBjeT0iMjkyIiByeD0iMjAiIHJ5PSIyNCIvPjwvZz4KICAgICAgICA8ZyBmaWxsPSIjZmZmMWRiIj48Y2lyY2xlIGN4PSIyMjMiIGN5PSIyODUiIHI9IjYiLz48Y2lyY2xlIGN4PSIzNjUiIGN5PSIyODUiIHI9IjYiLz48L2c+CiAgICAgICAgPHBhdGggZD0iTTE4MyAzNTRRMjExIDMxMSAyNjYgMzI0UTMwMCAzMDMgMzM0IDMyNFEzODkgMzExIDQxNyAzNTRRNDI0IDQxNiAzNzEgNDQyUTMwMCA0NzcgMjI5IDQ0MlExNzYgNDE2IDE4MyAzNTRaIiBmaWxsPSJ1cmwoI2NyZWFtKSIvPgogICAgICAgIDxwYXRoIGQ9Ik0yMzYgMzkxUTMwMCA0MjkgMzY0IDM5MVEzNTEgNDU2IDMwMCA0NTdRMjQ5IDQ1NiAyMzYgMzkxWiIgZmlsbD0iIzU1MzM0MiIvPgogICAgICAgIDxwYXRoIGQ9Ik0yNzAgNDIxUTMwMCA0MDQgMzMwIDQyMUwzMjcgNDQ0UTMwMCA0NzYgMjczIDQ0NFoiIGZpbGw9IiNkODgxODciLz4KICAgICAgICA8cGF0aCBkPSJNMzAwIDQyNXYyMiIgc3Ryb2tlPSIjYWQ2MDZkIiBzdHJva2Utd2lkdGg9IjMiLz4KICAgICAgICA8cGF0aCBkPSJNMjU4IDM0NFEzMDAgMzI1IDM0MiAzNDRRMzUwIDM2MiAzMjIgMzc3TDMwMCAzODggMjc4IDM3N1EyNTAgMzYyIDI1OCAzNDRaIiBmaWxsPSIjMzkyYzM2Ii8+CiAgICAgICAgPGVsbGlwc2UgY3g9IjI4NyIgY3k9IjM0NyIgcng9IjE3IiByeT0iNSIgZmlsbD0iIzczNjA2YSIvPgogICAgICAgIDxnIGZpbGw9IiNhNTc5NTgiIG9wYWNpdHk9Ii43NSI+PGNpcmNsZSBjeD0iMjI1IiBjeT0iMzYzIiByPSIzIi8+PGNpcmNsZSBjeD0iMjM5IiBjeT0iMzc1IiByPSIzIi8+PGNpcmNsZSBjeD0iMjE5IiBjeT0iMzgyIiByPSIzIi8+PGNpcmNsZSBjeD0iMzc1IiBjeT0iMzYzIiByPSIzIi8+PGNpcmNsZSBjeD0iMzYxIiBjeT0iMzc1IiByPSIzIi8+PGNpcmNsZSBjeD0iMzgxIiBjeT0iMzgyIiByPSIzIi8+PC9nPgogICAgICAgIDxwYXRoIGQ9Ik0xOTUgNDgycTEwNSA0NyAyMTAgMGwtOCAyMnEtOTcgNDMtMTk0IDBaIiBmaWxsPSIjNzk1MWM5Ii8+CiAgICAgICAgPGNpcmNsZSBjeD0iMzAwIiBjeT0iNTE0IiByPSIxOSIgZmlsbD0iI2YzYzY2ZSIgc3Ryb2tlPSIjYjQ4YjRiIiBzdHJva2Utd2lkdGg9IjMiLz4KICAgICAgICA8ZyBmaWxsPSJ1cmwoI2NyZWFtKSI+PGVsbGlwc2UgY3g9IjIxOCIgY3k9IjYyMyIgcng9IjU4IiByeT0iMjciLz48ZWxsaXBzZSBjeD0iMzgyIiBjeT0iNjIzIiByeD0iNTgiIHJ5PSIyNyIvPjwvZz48ZyBmaWxsPSIjZmZmN2RmIiBvcGFjaXR5PSIuODUiPjxwYXRoIGQ9Im05MiAxNjAgNiAxNiAxNiA2LTE2IDYtNiAxNi02LTE2LTE2LTYgMTYtNloiLz48cGF0aCBkPSJtNDk3IDIxMyA0IDExIDExIDQtMTEgNC00IDExLTQtMTEtMTEtNCAxMS00WiIvPjwvZz48L3N2Zz4=" data-photo="https://images.unsplash.com/photo-1583511655857-d19b40a7a54e?auto=format&fit=crop&w=650&q=85"
+                    loading="lazy"
+                    alt="Портрет собаки">
+                <span class="gallery-heart">♡</span>
+            </button>
+
+            <button type="button" class="gallery-item" aria-label="Открыть изображение">
+                <img
+                    src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2MDAgNzAwIj4KICAgIDxkZWZzPgogICAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImJnIiB4Mj0iMSIgeTI9IjEiPjxzdG9wIHN0b3AtY29sb3I9IiNkY2RmZmYiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNhOGE0ZGYiLz48L2xpbmVhckdyYWRpZW50PgogICAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImZ1ciIgeDI9Ii44IiB5Mj0iMSI+PHN0b3Agc3RvcC1jb2xvcj0iI2Y4ZGNhNiIvPjxzdG9wIG9mZnNldD0iLjQ4IiBzdG9wLWNvbG9yPSIjYjdhMDlhIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjYTU2YTQzIi8+PC9saW5lYXJHcmFkaWVudD4KICAgICAgPGxpbmVhckdyYWRpZW50IGlkPSJjcmVhbSIgeDI9Ii42IiB5Mj0iMSI+PHN0b3Agc3RvcC1jb2xvcj0iI2ZmZjNkNCIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI2U5Yjk4MCIvPjwvbGluZWFyR3JhZGllbnQ+CiAgICAgIDxwYXR0ZXJuIGlkPSJkb3RzIiB3aWR0aD0iMjYiIGhlaWdodD0iMjYiIHBhdHRlcm5Vbml0cz0idXNlclNwYWNlT25Vc2UiPjxjaXJjbGUgY3g9IjMiIGN5PSIzIiByPSIxLjUiIGZpbGw9IiNmZmYiIG9wYWNpdHk9Ii4yNyIvPjwvcGF0dGVybj4KICAgIDwvZGVmcz4KICAgIDxwYXRoIGZpbGw9InVybCgjYmcpIiBkPSJNMCAwaDYwMHY3MDBIMHoiLz48cGF0aCBmaWxsPSJ1cmwoI2RvdHMpIiBkPSJNMCAwaDYwMHY3MDBIMHoiLz4KICAgIDxjaXJjbGUgY3g9IjMwMCIgY3k9IjMwMCIgcj0iMjI5IiBmaWxsPSIjZmZmNGRkIiBvcGFjaXR5PSIuMjgiLz4KICAgIDxlbGxpcHNlIGN4PSIzMDAiIGN5PSI2NDIiIHJ4PSIyMDUiIHJ5PSIyOCIgZmlsbD0iIzUzMzk1YyIgb3BhY2l0eT0iLjE1Ii8+PHBhdGggZD0iTTQwOCA1ODdRNTQ5IDU1MCA0OTUgNDYxUTU2MiA0NzcgNTM1IDU2MFE1MDkgNjIxIDQwNyA2MzAiIGZpbGw9IiNiN2EwOWEiLz4KICAgICAgICA8cGF0aCBkPSJNMTg4IDQ0OVExMzkgNTExIDE0NSA2MzVRMjE5IDY2NSAzMDAgNjUwUTM4NyA2NjUgNDUzIDYzNVE0NTAgNTA2IDQwOCA0NDlaIiBmaWxsPSJ1cmwoI2Z1cikiLz4KICAgICAgICA8cGF0aCBkPSJNMjIwIDQ2N1EzMDEgNDIwIDM3NyA0NjdMMzk5IDYxN1EzMDkgNjU4IDE5OSA2MTdaIiBmaWxsPSJ1cmwoI2NyZWFtKSIvPgogICAgICAgIDxwYXRoIGQ9Ik0xNDQgMjc4IDEyMiAxMTlRMTI3IDk5IDE1MCAxMTNMMjM3IDE5MVEzMDAgMTc0IDM2NCAxOTFMNDUxIDExM1E0NzMgOTkgNDc4IDExOUw0NTcgMjc4UTQ4MiAzNTkgNDM5IDQxOFEzOTIgNDcxIDMwMCA0NzNRMjA1IDQ3MSAxNTcgNDE4UTExNyAzNTUgMTQ0IDI3OFoiIGZpbGw9InVybCgjZnVyKSIvPgogICAgICAgIDxwYXRoIGQ9Im0xNDggMTM5IDE2IDEwNCA1Ni00NlogTTQ1MSAxMzlsLTE2IDEwNC01NS00NloiIGZpbGw9IiNkNzhlOTEiLz4KICAgICAgICA8ZyBmaWxsPSIjOWQ2ODRiIiBvcGFjaXR5PSIuNyI+PHBhdGggZD0ibTI1OCAxODYgMTcgNjEgMTItNTUgMTMgNjEgMTUtNjEgMTQgNTUgMTctNjFaIi8+PHBhdGggZD0ibTE0MSAzMDMgNTYgMjQtNTMtNFptMyAzOCA1MyAxNi01MiAyWm0zMTMtMzgtNTYgMjQgNTMtNFptLTMgMzgtNTMgMTYgNTIgMloiLz48L2c+CiAgICAgICAgPGcgZmlsbD0iIzUyNmE1MSIgc3Ryb2tlPSIjNjc0YTM3IiBzdHJva2Utd2lkdGg9IjUiPjxwYXRoIGQ9Ik0xODYgMjk0cTM5LTI5IDc1IDQtMzYgMzUtNzUtNFoiLz48cGF0aCBkPSJNMzM5IDI5OHEzNi0zMyA3NS00LTM5IDM5LTc1IDRaIi8+PC9nPgogICAgICAgIDxnIGZpbGw9IiMyOTIwMzUiPjxlbGxpcHNlIGN4PSIyMjUiIGN5PSIyOTciIHJ4PSI1IiByeT0iMTciLz48ZWxsaXBzZSBjeD0iMzc1IiBjeT0iMjk3IiByeD0iNSIgcnk9IjE3Ii8+PC9nPgogICAgICAgIDxnIGZpbGw9IiNmZmYyZDYiPjxlbGxpcHNlIGN4PSIyNjQiIGN5PSIzODEiIHJ4PSI0OSIgcnk9IjM0Ii8+PGVsbGlwc2UgY3g9IjMzNiIgY3k9IjM4MSIgcng9IjQ5IiByeT0iMzQiLz48L2c+CiAgICAgICAgPHBhdGggZD0iTTI4MCAzNThxMjAtMTEgNDAgMGwtMjAgMThaIiBmaWxsPSIjYjQ2Zjc4Ii8+CiAgICAgICAgPGcgc3Ryb2tlPSIjNzU1NDQ4IiBzdHJva2Utd2lkdGg9IjMiIGZpbGw9Im5vbmUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCI+PHBhdGggZD0iTTMwMCAzNzZ2MTRxLTE1IDE3LTMwIDRtMzAtNHExNSAxNyAzMCA0Ii8+PHBhdGggZD0ibTI0MiAzODItODMtMTNtODIgMjItODkgOW0yMDUtMTggODMtMTNtLTgxIDIyIDg5IDkiLz48L2c+CiAgICAgICAgPGcgZmlsbD0idXJsKCNjcmVhbSkiPjxlbGxpcHNlIGN4PSIyMjQiIGN5PSI2MTkiIHJ4PSI1NyIgcnk9IjI3Ii8+PGVsbGlwc2UgY3g9IjM3NiIgY3k9IjYxOSIgcng9IjU3IiByeT0iMjciLz48L2c+PGcgZmlsbD0iI2ZmZjdkZiIgb3BhY2l0eT0iLjg1Ij48cGF0aCBkPSJtOTIgMTYwIDYgMTYgMTYgNi0xNiA2LTYgMTYtNi0xNi0xNi02IDE2LTZaIi8+PHBhdGggZD0ibTQ5NyAyMTMgNCAxMSAxMSA0LTExIDQtNCAxMS00LTExLTExLTQgMTEtNFoiLz48L2c+PC9zdmc+" data-photo="https://images.unsplash.com/photo-1573865526739-10659fec78a5?auto=format&fit=crop&w=650&q=85"
+                    loading="lazy"
+                    alt="Портрет кошки">
+                <span class="gallery-heart">♡</span>
+            </button>
+
+            <button type="button" class="gallery-item" aria-label="Открыть изображение">
+                <img
+                    src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2MDAgNzAwIj4KICAgIDxkZWZzPgogICAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImJnIiB4Mj0iMSIgeTI9IjEiPjxzdG9wIHN0b3AtY29sb3I9IiNmOGU5YWUiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNkOWFlNzQiLz48L2xpbmVhckdyYWRpZW50PgogICAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImZ1ciIgeDI9Ii44IiB5Mj0iMSI+PHN0b3Agc3RvcC1jb2xvcj0iI2Y4ZGNhNiIvPjxzdG9wIG9mZnNldD0iLjQ4IiBzdG9wLWNvbG9yPSIjZTViZDg2Ii8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjYTU2YTQzIi8+PC9saW5lYXJHcmFkaWVudD4KICAgICAgPGxpbmVhckdyYWRpZW50IGlkPSJjcmVhbSIgeDI9Ii42IiB5Mj0iMSI+PHN0b3Agc3RvcC1jb2xvcj0iI2ZmZjNkNCIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI2U5Yjk4MCIvPjwvbGluZWFyR3JhZGllbnQ+CiAgICAgIDxwYXR0ZXJuIGlkPSJkb3RzIiB3aWR0aD0iMjYiIGhlaWdodD0iMjYiIHBhdHRlcm5Vbml0cz0idXNlclNwYWNlT25Vc2UiPjxjaXJjbGUgY3g9IjMiIGN5PSIzIiByPSIxLjUiIGZpbGw9IiNmZmYiIG9wYWNpdHk9Ii4yNyIvPjwvcGF0dGVybj4KICAgIDwvZGVmcz4KICAgIDxwYXRoIGZpbGw9InVybCgjYmcpIiBkPSJNMCAwaDYwMHY3MDBIMHoiLz48cGF0aCBmaWxsPSJ1cmwoI2RvdHMpIiBkPSJNMCAwaDYwMHY3MDBIMHoiLz4KICAgIDxjaXJjbGUgY3g9IjMwMCIgY3k9IjMwMCIgcj0iMjI5IiBmaWxsPSIjZmZmNGRkIiBvcGFjaXR5PSIuMjgiLz4KICAgIDxlbGxpcHNlIGN4PSIzMDAiIGN5PSI2NDIiIHJ4PSIyMDUiIHJ5PSIyOCIgZmlsbD0iIzUzMzk1YyIgb3BhY2l0eT0iLjE1Ii8+PHBhdGggZD0iTTE1MSA2NDBRMTMzIDUxNSAyMDYgNDQwTDM5NCA0NDBRNDY4IDUxNSA0NTAgNjQwUTM2MyA2NjcgMzAwIDY0OVEyMjUgNjY3IDE1MSA2NDBaIiBmaWxsPSJ1cmwoI2Z1cikiLz4KICAgICAgICA8cGF0aCBkPSJNMjE2IDQ0MlEzMDAgNDA5IDM4NCA0NDJMNDEyIDU5MlEzMzkgNjYwIDE4OSA2MDVaIiBmaWxsPSJ1cmwoI2NyZWFtKSIvPgogICAgICAgIDxwYXRoIGQ9Ik0xODIgMjA3UTExMSAxOTQgODMgMjc0UTUxIDM3OSAxMDcgNDQxUTE0MyA0NzYgMTgxIDQyNUwyMjUgMjc0WiIgZmlsbD0idXJsKCNmdXIpIi8+CiAgICAgICAgPHBhdGggZD0iTTQxOCAyMDdRNDg5IDE5NCA1MTcgMjc0UTU0OSAzNzkgNDkzIDQ0MVE0NTcgNDc2IDQxOSA0MjVMMzc1IDI3NFoiIGZpbGw9InVybCgjZnVyKSIvPgogICAgICAgIDxwYXRoIGQ9Ik0xNTEgMjkyUTE0MCAxOTYgMjA4IDE1NlEyNjcgMTE2IDMyNyAxMzdRNDExIDEzOSA0NDggMjI0UTQ3MiAyOTEgNDMxIDM4MFE0MDEgNDYyIDMwMCA0NzZRMTk5IDQ2MSAxNjkgMzkwUTE0OSAzNDQgMTUxIDI5MloiIGZpbGw9InVybCgjZnVyKSIvPgogICAgICAgIDxwYXRoIGQ9Ik0xODAgMjQ4cTE1LTUyIDY3LTcwbS01MSA2NHEyMy00NyA2NS02MW0xNTEgNjZxLTE3LTQ3LTU3LTY3bS0yMTQgODdxLTE4IDU3LTcgMTAzbTMyMS0xMDNxMTggNTcgNyAxMDMiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzllNjg0MyIgc3Ryb2tlLXdpZHRoPSI1IiBvcGFjaXR5PSIuNDUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgogICAgICAgIDxwYXRoIGQ9Ik0xOTUgMjc2cTI3LTMwIDYxLTVtODggMHEzNC0yNSA2MSA1IiBmaWxsPSJub25lIiBzdHJva2U9IiM5ODYxM2UiIHN0cm9rZS13aWR0aD0iOSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+CiAgICAgICAgPGcgZmlsbD0iIzM5MmIzMSI+PGVsbGlwc2UgY3g9IjIyOSIgY3k9IjI5MiIgcng9IjIwIiByeT0iMjQiLz48ZWxsaXBzZSBjeD0iMzcxIiBjeT0iMjkyIiByeD0iMjAiIHJ5PSIyNCIvPjwvZz4KICAgICAgICA8ZyBmaWxsPSIjZmZmMWRiIj48Y2lyY2xlIGN4PSIyMjMiIGN5PSIyODUiIHI9IjYiLz48Y2lyY2xlIGN4PSIzNjUiIGN5PSIyODUiIHI9IjYiLz48L2c+CiAgICAgICAgPHBhdGggZD0iTTE4MyAzNTRRMjExIDMxMSAyNjYgMzI0UTMwMCAzMDMgMzM0IDMyNFEzODkgMzExIDQxNyAzNTRRNDI0IDQxNiAzNzEgNDQyUTMwMCA0NzcgMjI5IDQ0MlExNzYgNDE2IDE4MyAzNTRaIiBmaWxsPSJ1cmwoI2NyZWFtKSIvPgogICAgICAgIDxwYXRoIGQ9Ik0yMzYgMzkxUTMwMCA0MjkgMzY0IDM5MVEzNTEgNDU2IDMwMCA0NTdRMjQ5IDQ1NiAyMzYgMzkxWiIgZmlsbD0iIzU1MzM0MiIvPgogICAgICAgIDxwYXRoIGQ9Ik0yNzAgNDIxUTMwMCA0MDQgMzMwIDQyMUwzMjcgNDQ0UTMwMCA0NzYgMjczIDQ0NFoiIGZpbGw9IiNkODgxODciLz4KICAgICAgICA8cGF0aCBkPSJNMzAwIDQyNXYyMiIgc3Ryb2tlPSIjYWQ2MDZkIiBzdHJva2Utd2lkdGg9IjMiLz4KICAgICAgICA8cGF0aCBkPSJNMjU4IDM0NFEzMDAgMzI1IDM0MiAzNDRRMzUwIDM2MiAzMjIgMzc3TDMwMCAzODggMjc4IDM3N1EyNTAgMzYyIDI1OCAzNDRaIiBmaWxsPSIjMzkyYzM2Ii8+CiAgICAgICAgPGVsbGlwc2UgY3g9IjI4NyIgY3k9IjM0NyIgcng9IjE3IiByeT0iNSIgZmlsbD0iIzczNjA2YSIvPgogICAgICAgIDxnIGZpbGw9IiNhNTc5NTgiIG9wYWNpdHk9Ii43NSI+PGNpcmNsZSBjeD0iMjI1IiBjeT0iMzYzIiByPSIzIi8+PGNpcmNsZSBjeD0iMjM5IiBjeT0iMzc1IiByPSIzIi8+PGNpcmNsZSBjeD0iMjE5IiBjeT0iMzgyIiByPSIzIi8+PGNpcmNsZSBjeD0iMzc1IiBjeT0iMzYzIiByPSIzIi8+PGNpcmNsZSBjeD0iMzYxIiBjeT0iMzc1IiByPSIzIi8+PGNpcmNsZSBjeD0iMzgxIiBjeT0iMzgyIiByPSIzIi8+PC9nPgogICAgICAgIDxwYXRoIGQ9Ik0xOTUgNDgycTEwNSA0NyAyMTAgMGwtOCAyMnEtOTcgNDMtMTk0IDBaIiBmaWxsPSIjNzk1MWM5Ii8+CiAgICAgICAgPGNpcmNsZSBjeD0iMzAwIiBjeT0iNTE0IiByPSIxOSIgZmlsbD0iI2YzYzY2ZSIgc3Ryb2tlPSIjYjQ4YjRiIiBzdHJva2Utd2lkdGg9IjMiLz4KICAgICAgICA8ZyBmaWxsPSJ1cmwoI2NyZWFtKSI+PGVsbGlwc2UgY3g9IjIxOCIgY3k9IjYyMyIgcng9IjU4IiByeT0iMjciLz48ZWxsaXBzZSBjeD0iMzgyIiBjeT0iNjIzIiByeD0iNTgiIHJ5PSIyNyIvPjwvZz48ZyBmaWxsPSIjZmZmN2RmIiBvcGFjaXR5PSIuODUiPjxwYXRoIGQ9Im05MiAxNjAgNiAxNiAxNiA2LTE2IDYtNiAxNi02LTE2LTE2LTYgMTYtNloiLz48cGF0aCBkPSJtNDk3IDIxMyA0IDExIDExIDQtMTEgNC00IDExLTQtMTEtMTEtNCAxMS00WiIvPjwvZz48L3N2Zz4=" data-photo="https://images.unsplash.com/photo-1543466835-00a7907e9de1?auto=format&fit=crop&w=650&q=85"
+                    loading="lazy"
+                    alt="Собака на прогулке">
+                <span class="gallery-heart">♡</span>
+            </button>
+
+            <button type="button" class="gallery-item" aria-label="Открыть изображение">
+                <img
+                    src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2MDAgNzAwIj4KICAgIDxkZWZzPgogICAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImJnIiB4Mj0iMSIgeTI9IjEiPjxzdG9wIHN0b3AtY29sb3I9IiNlNmQ3ZjUiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNjMWEwZDQiLz48L2xpbmVhckdyYWRpZW50PgogICAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImZ1ciIgeDI9Ii44IiB5Mj0iMSI+PHN0b3Agc3RvcC1jb2xvcj0iI2Y4ZGNhNiIvPjxzdG9wIG9mZnNldD0iLjQ4IiBzdG9wLWNvbG9yPSIjOWQ4MTc2Ii8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjYTU2YTQzIi8+PC9saW5lYXJHcmFkaWVudD4KICAgICAgPGxpbmVhckdyYWRpZW50IGlkPSJjcmVhbSIgeDI9Ii42IiB5Mj0iMSI+PHN0b3Agc3RvcC1jb2xvcj0iI2ZmZjNkNCIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI2U5Yjk4MCIvPjwvbGluZWFyR3JhZGllbnQ+CiAgICAgIDxwYXR0ZXJuIGlkPSJkb3RzIiB3aWR0aD0iMjYiIGhlaWdodD0iMjYiIHBhdHRlcm5Vbml0cz0idXNlclNwYWNlT25Vc2UiPjxjaXJjbGUgY3g9IjMiIGN5PSIzIiByPSIxLjUiIGZpbGw9IiNmZmYiIG9wYWNpdHk9Ii4yNyIvPjwvcGF0dGVybj4KICAgIDwvZGVmcz4KICAgIDxwYXRoIGZpbGw9InVybCgjYmcpIiBkPSJNMCAwaDYwMHY3MDBIMHoiLz48cGF0aCBmaWxsPSJ1cmwoI2RvdHMpIiBkPSJNMCAwaDYwMHY3MDBIMHoiLz4KICAgIDxjaXJjbGUgY3g9IjMwMCIgY3k9IjMwMCIgcj0iMjI5IiBmaWxsPSIjZmZmNGRkIiBvcGFjaXR5PSIuMjgiLz4KICAgIDxlbGxpcHNlIGN4PSIzMDAiIGN5PSI2NDIiIHJ4PSIyMDUiIHJ5PSIyOCIgZmlsbD0iIzUzMzk1YyIgb3BhY2l0eT0iLjE1Ii8+PHBhdGggZD0iTTQwOCA1ODdRNTQ5IDU1MCA0OTUgNDYxUTU2MiA0NzcgNTM1IDU2MFE1MDkgNjIxIDQwNyA2MzAiIGZpbGw9IiM5ZDgxNzYiLz4KICAgICAgICA8cGF0aCBkPSJNMTg4IDQ0OVExMzkgNTExIDE0NSA2MzVRMjE5IDY2NSAzMDAgNjUwUTM4NyA2NjUgNDUzIDYzNVE0NTAgNTA2IDQwOCA0NDlaIiBmaWxsPSJ1cmwoI2Z1cikiLz4KICAgICAgICA8cGF0aCBkPSJNMjIwIDQ2N1EzMDEgNDIwIDM3NyA0NjdMMzk5IDYxN1EzMDkgNjU4IDE5OSA2MTdaIiBmaWxsPSJ1cmwoI2NyZWFtKSIvPgogICAgICAgIDxwYXRoIGQ9Ik0xNDQgMjc4IDEyMiAxMTlRMTI3IDk5IDE1MCAxMTNMMjM3IDE5MVEzMDAgMTc0IDM2NCAxOTFMNDUxIDExM1E0NzMgOTkgNDc4IDExOUw0NTcgMjc4UTQ4MiAzNTkgNDM5IDQxOFEzOTIgNDcxIDMwMCA0NzNRMjA1IDQ3MSAxNTcgNDE4UTExNyAzNTUgMTQ0IDI3OFoiIGZpbGw9InVybCgjZnVyKSIvPgogICAgICAgIDxwYXRoIGQ9Im0xNDggMTM5IDE2IDEwNCA1Ni00NlogTTQ1MSAxMzlsLTE2IDEwNC01NS00NloiIGZpbGw9IiNkNzhlOTEiLz4KICAgICAgICA8ZyBmaWxsPSIjOWQ2ODRiIiBvcGFjaXR5PSIuNyI+PHBhdGggZD0ibTI1OCAxODYgMTcgNjEgMTItNTUgMTMgNjEgMTUtNjEgMTQgNTUgMTctNjFaIi8+PHBhdGggZD0ibTE0MSAzMDMgNTYgMjQtNTMtNFptMyAzOCA1MyAxNi01MiAyWm0zMTMtMzgtNTYgMjQgNTMtNFptLTMgMzgtNTMgMTYgNTIgMloiLz48L2c+CiAgICAgICAgPGcgZmlsbD0iIzUyNmE1MSIgc3Ryb2tlPSIjNjc0YTM3IiBzdHJva2Utd2lkdGg9IjUiPjxwYXRoIGQ9Ik0xODYgMjk0cTM5LTI5IDc1IDQtMzYgMzUtNzUtNFoiLz48cGF0aCBkPSJNMzM5IDI5OHEzNi0zMyA3NS00LTM5IDM5LTc1IDRaIi8+PC9nPgogICAgICAgIDxnIGZpbGw9IiMyOTIwMzUiPjxlbGxpcHNlIGN4PSIyMjUiIGN5PSIyOTciIHJ4PSI1IiByeT0iMTciLz48ZWxsaXBzZSBjeD0iMzc1IiBjeT0iMjk3IiByeD0iNSIgcnk9IjE3Ii8+PC9nPgogICAgICAgIDxnIGZpbGw9IiNmZmYyZDYiPjxlbGxpcHNlIGN4PSIyNjQiIGN5PSIzODEiIHJ4PSI0OSIgcnk9IjM0Ii8+PGVsbGlwc2UgY3g9IjMzNiIgY3k9IjM4MSIgcng9IjQ5IiByeT0iMzQiLz48L2c+CiAgICAgICAgPHBhdGggZD0iTTI4MCAzNThxMjAtMTEgNDAgMGwtMjAgMThaIiBmaWxsPSIjYjQ2Zjc4Ii8+CiAgICAgICAgPGcgc3Ryb2tlPSIjNzU1NDQ4IiBzdHJva2Utd2lkdGg9IjMiIGZpbGw9Im5vbmUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCI+PHBhdGggZD0iTTMwMCAzNzZ2MTRxLTE1IDE3LTMwIDRtMzAtNHExNSAxNyAzMCA0Ii8+PHBhdGggZD0ibTI0MiAzODItODMtMTNtODIgMjItODkgOW0yMDUtMTggODMtMTNtLTgxIDIyIDg5IDkiLz48L2c+CiAgICAgICAgPGcgZmlsbD0idXJsKCNjcmVhbSkiPjxlbGxpcHNlIGN4PSIyMjQiIGN5PSI2MTkiIHJ4PSI1NyIgcnk9IjI3Ii8+PGVsbGlwc2UgY3g9IjM3NiIgY3k9IjYxOSIgcng9IjU3IiByeT0iMjciLz48L2c+PGcgZmlsbD0iI2ZmZjdkZiIgb3BhY2l0eT0iLjg1Ij48cGF0aCBkPSJtOTIgMTYwIDYgMTYgMTYgNi0xNiA2LTYgMTYtNi0xNi0xNi02IDE2LTZaIi8+PHBhdGggZD0ibTQ5NyAyMTMgNCAxMSAxMSA0LTExIDQtNCAxMS00LTExLTExLTQgMTEtNFoiLz48L2c+PC9zdmc+" data-photo="https://images.unsplash.com/photo-1495360010541-f48722b34f7d?auto=format&fit=crop&w=650&q=85"
+                    loading="lazy"
+                    alt="Пушистый кот">
+                <span class="gallery-heart">♡</span>
+            </button>
+
+        </div>
+        <p class="gallery-note">Иллюстрации и фотографии питомцев для примера.</p>
+    </section>
+
+    <!-- CTA -->
+
+    <section class="container">
+        <div class="cta reveal">
+            <svg class="cta-paw">
+                <use href="#paw"/>
+            </svg>
+
+            <div class="cta-content">
+                <h2>А вашему хвостику<br>уже пора к нам?</h2>
+                <p>Подберём уход и удобное время для визита.</p>
+            </div>
+
+            <div class="cta-actions">
+                <button class="btn btn-light" data-book>
+                    Записать питомца
+                    <svg class="icon"><use href="#arrow"/></svg>
+                </button>
+
+                <a href="tel:+79652207580">
+                    +7 (965) 220-75-80
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+
+    <section class="container section" id="faq">
+        <div class="faq-layout reveal">
+
+            <div class="faq-intro">
+                <div class="label">✦ Вопросы и ответы</div>
+
+                <h2>
+                    Ещё остались<br>
+                    <span>вопросики?</span>
+                </h2>
+
+                <p>
+                    Расскажем всё о подготовке<br>
+                    и поможем выбрать процедуру.
+                </p>
+
+                <a href="https://wa.me/79652207580"
+                   target="_blank" rel="noopener">
+                    Задать свой вопрос →
+                </a>
+            </div>
+
+            <div>
+                <details>
+                    <summary>Сколько длится груминг?</summary>
+                    <p>
+                        Продолжительность зависит от размера питомца,
+                        состояния шерсти и выбранных процедур.
+                        При записи расскажите нам о вашем любимце,
+                        и мы подскажем ориентировочное время.
+                    </p>
+                </details>
+
+                <details>
+                    <summary>Вы работаете с кошками?</summary>
+                    <p>
+                        Да! В SofiGroom можно записать как собаку,
+                        так и кошку. При записи расскажите
+                        об особенностях характера вашего питомца.
+                    </p>
+                </details>
+
+                <details>
+                    <summary>Как подготовить питомца к визиту?</summary>
+                    <p>
+                        Перед визитом рекомендуем выгулять собаку.
+                        Кошку лучше привезти в надёжной переноске.
+                        Если у питомца есть особенности здоровья,
+                        аллергии или страхи, сообщите об этом заранее.
+                    </p>
+                </details>
+
+                <details>
+                    <summary>Как узнать точную стоимость?</summary>
+                    <p>
+                        Напишите нам породу, примерный вес питомца
+                        и расскажите, какой уход вам нужен.
+                        Можно также прислать фотографию,
+                        чтобы было проще оценить состояние шерсти.
+                    </p>
+                </details>
+
+                <details>
+                    <summary>Как записаться на процедуру?</summary>
+                    <p>
+                        Нажмите кнопку «Записаться» и отправьте
+                        сообщение в WhatsApp или позвоните нам.
+                        Вместе согласуем услугу, дату и время визита.
+                    </p>
+                </details>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- CONTACTS -->
+
+    <section class="container section" id="contacts">
+
+        <div class="contacts reveal">
+
+            <div class="contact-content">
+
+                <div class="label">✦ Контакты</div>
+
+                <h2>Ждём вас<br><span>в гости!</span></h2>
+
+                <div class="contact-row">
+                    <div class="contact-icon">
+                        <svg class="icon"><use href="#location"/></svg>
+                    </div>
+                    <div>
+                        <small>Наш адрес</small>
+                        <strong>
+                            Москва, 1-я Дубровская<br>
+                            улица, 7/10
+                        </strong>
+                        <p>Цокольный этаж</p>
+                    </div>
+                </div>
+
+                <div class="contact-row">
+                    <div class="contact-icon">
+                        <svg class="icon"><use href="#clock"/></svg>
+                    </div>
+                    <div>
+                        <small>Время работы</small>
+                        <strong>Ежедневно 10:00 – 21:00</strong>
+                        <p id="workStatus">Без выходных</p>
+                    </div>
+                </div>
+
+                <div class="contact-row">
+                    <div class="contact-icon">
+                        <svg class="icon"><use href="#phone"/></svg>
+                    </div>
+                    <div>
+                        <small>Телефон</small>
+                        <strong>
+                            <a href="tel:+79652207580">
+                                +7 (965) 220-75-80
+                            </a>
+                        </strong>
+                        <p>Звонки и WhatsApp</p>
+                    </div>
+                </div>
+
+                <div class="contact-buttons">
+                    <a class="btn btn-primary"
+                       href="https://yandex.ru/maps/?rtext=~55.726019,37.670820&rtt=auto"
+                       target="_blank" rel="noopener">
+                        Маршрут ↗
+                    </a>
+
+                    <a class="btn btn-light"
+                       href="https://yandex.ru/maps/org/sofigroom/66097128914/"
+                       target="_blank" rel="noopener">
+                        Яндекс Карты
+                    </a>
+                </div>
+            </div>
+
+            <div class="map">
+                <iframe
+                    src="https://yandex.ru/map-widget/v1/?ll=37.670820%2C55.726019&z=17&pt=37.670820%2C55.726019%2Cpm2vvm"
+                    loading="lazy"
+                    title="SofiGroom на Яндекс Картах"
+                    allowfullscreen>
+                </iframe>
+            </div>
+        </div>
+    </section>
+
+</main>
+
+<!-- FOOTER -->
+
+<footer>
+    <div class="container footer-inner">
+
+        <a href="#" class="logo">
+            <div class="logo-mark">
+                <svg><use href="#paw"/></svg>
+            </div>
+            <span>Sofi<b>Groom</b></span>
+        </a>
+
+        <p>
+            © <span id="year"></span> SofiGroom.
+            С любовью к хвостикам ♡
+        </p>
+
+        <div class="footer-links">
+            <a href="#services">Услуги</a>
+            <a href="#contacts">Контакты</a>
+            <a href="https://wa.me/79652207580"
+               target="_blank" rel="noopener">
+                WhatsApp ↗
+            </a>
+        </div>
+
+    </div>
+</footer>
+
+<!-- MOBILE BUTTONS -->
+
+<div class="mobile-bar">
+    <a href="tel:+79652207580" class="btn btn-dark">
+        <svg class="icon"><use href="#phone"/></svg>
+        Позвонить
+    </a>
+
+    <button class="btn btn-primary" data-book>
+        Записаться
+        <svg class="icon"><use href="#arrow"/></svg>
+    </button>
+</div>
+
+
+<dialog class="gallery-dialog" id="galleryDialog" aria-label="Галерея питомцев">
+    <img id="galleryPreview" alt="">
+    <div class="gallery-dialog-controls">
+        <button type="button" id="galleryPrev" aria-label="Предыдущее изображение">←</button>
+        <button type="button" id="galleryClose">Закрыть</button>
+        <button type="button" id="galleryNext" aria-label="Следующее изображение">→</button>
+    </div>
+</dialog>
+
+<!-- BOOKING MODAL -->
+
+<div class="modal"
+     id="bookingModal"
+     role="dialog"
+     aria-modal="true"
+     aria-labelledby="modalTitle"
+     aria-hidden="true">
+
+    <div class="modal-box">
+
+        <button class="modal-close"
+                id="closeModal"
+                aria-label="Закрыть">
+            ×
+        </button>
+
+        <div class="label">✦ SofiGroom</div>
+
+        <h2 id="modalTitle">Давайте <span>знакомиться!</span></h2>
+
+        <p>
+            Расскажите немного о питомце,
+            чтобы мы могли подобрать подходящий уход.
+        </p>
+
+        <form id="bookingForm">
+
+            <div class="field">
+                <span class="field-label">Кого записываем?</span>
+
+                <div class="pet-options">
+                    <label class="pet-option">
+                        <input type="radio"
+                               name="pet"
+                               value="dog"
+                               checked>
+                        🐶 Собачку
+                    </label>
+
+                    <label class="pet-option">
+                        <input type="radio"
+                               name="pet"
+                               value="cat">
+                        🐱 Кошечку
+                    </label>
+                </div>
+            </div>
+
+            <div class="field">
+                <label for="petName">
+                    Кличка и порода питомца
+                </label>
+                <input id="petName"
+                       type="text" required
+                       maxlength="100"
+                       placeholder="Например, Боня, мальтипу">
+            </div>
+
+            <div class="field">
+                <label for="serviceSelect">
+                    Какая услуга интересует?
+                </label>
+                <select id="serviceSelect" required></select>
+            </div>
+
+            <div class="field">
+                <label for="visitDate">
+                    Желаемая дата и время
+                </label>
+                <input id="visitDate"
+                       type="text" required
+                       maxlength="100"
+                       placeholder="Например, в субботу после 14:00">
+            </div>
+
+            <div class="field">
+                <label for="petSize">Размер питомца</label>
+                <select id="petSize" required><option value="" selected disabled>Выберите размер</option><option>Не знаю</option><option>Маленький</option><option>Средний</option><option>Крупный</option></select>
+            </div>
+            <button type="submit" class="btn btn-primary" id="sendBooking" disabled>
+                Написать в WhatsApp
+                <svg class="icon"><use href="#arrow"/></svg>
+            </button>
+
+            <p class="modal-note">
+                Заполните все поля, чтобы открыть WhatsApp с готовым сообщением.
+                Запись считается подтверждённой после ответа салона.
+            </p>
+        </form>
+
+    </div>
+</div>
+
+<script>
+
+    // Local illustrations remain visible if the photo host is unavailable.
+    const loadPhoto = img => {
+        const probe = new Image();
+        probe.onload = () => { img.src = probe.src; };
+        probe.src = img.dataset.photo;
+    };
+    const photoElements = document.querySelectorAll('img[data-photo]');
+    if ('IntersectionObserver' in window) {
+        const photoObserver = new IntersectionObserver(entries => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    loadPhoto(entry.target);
+                    photoObserver.unobserve(entry.target);
+                }
+            });
+        }, { rootMargin: '250px' });
+        photoElements.forEach(img => photoObserver.observe(img));
+    } else {
+        photoElements.forEach(loadPhoto);
+    }
+
+    const PHONE = '79652207580';
+
+    /*
+       Демонстрационный перечень услуг.
+       Перед публикацией согласуйте его с салоном.
+    */
+
+    const services = {
+        dog: [
+            {
+                title: 'Комплексный груминг',
+                description:
+                    'Купание, сушка, расчёсывание, стрижка и гигиенический уход. Всё для ухоженного хвостика.',
+                icon: 'scissors'
+            },
+            {
+                title: 'Гигиенический уход',
+                description:
+                    'Уход за лапками, коготками и ушками, а также аккуратная обработка гигиенических зон.',
+                icon: 'bath'
+            },
+            {
+                title: 'Экспресс-линька',
+                description:
+                    'Вычёсывание отмершего подшёрстка и уход за шерстью. Меньше шерсти дома — больше обнимашек.',
+                icon: 'sparkles'
+            }
+        ],
+
+        cat: [
+            {
+                title: 'Уход за шерстью',
+                description:
+                    'Деликатное расчёсывание и подбор подходящего ухода с учётом особенностей шерсти вашей кошки.',
+                icon: 'heart'
+            },
+            {
+                title: 'Гигиенический уход',
+                description:
+                    'Аккуратный уход за коготками и гигиеническими зонами с вниманием к комфорту питомца.',
+                icon: 'bath'
+            },
+            {
+                title: 'Вычёсывание',
+                description:
+                    'Удаление отмершей шерсти и подшёрстка. Особенно актуально в период активной линьки.',
+                icon: 'sparkles'
+            }
+        ]
+    };
+
+    let currentPet = 'dog';
+
+    const grid = document.getElementById('servicesGrid');
+    const tabs = document.querySelectorAll('.tab');
+    const modal = document.getElementById('bookingModal');
+    const closeButton = document.getElementById('closeModal');
+    const bookingForm = document.getElementById('bookingForm');
+    const serviceSelect = document.getElementById('serviceSelect');
+
+
+    const sendBooking = document.getElementById('sendBooking');
+    const requiredTextFields = ['petName', 'visitDate'].map(id => document.getElementById(id));
+    function updateSubmitState() {
+        requiredTextFields.forEach(field => {
+            field.setCustomValidity(field.value.trim() ? '' : 'Заполните это поле.');
+        });
+        sendBooking.disabled = !bookingForm.checkValidity();
+    }
+    bookingForm.addEventListener('input', updateSubmitState);
+    bookingForm.addEventListener('change', updateSubmitState);
+    updateSubmitState();
+
+    let previousFocus = null;
+
+    function renderServices(pet) {
+        currentPet = pet;
+
+        grid.innerHTML = services[pet].map((service, index) => `
+            <article class="service-card">
+                <div class="service-icon">
+                    <svg>
+                        <use href="#${service.icon}"></use>
+                    </svg>
+                </div>
+
+                <h3>${service.title}</h3>
+
+                <p>${service.description}</p>
+
+                <button class="service-link"
+                        data-service-index="${index}">
+                    Записаться <span>→</span>
+                </button>
+            </article>
+        `).join('');
+
+        tabs.forEach(tab => {
+            const active = tab.dataset.pet === pet;
+            tab.classList.toggle('active', active);
+            tab.setAttribute('aria-pressed', String(active));
+        });
+    }
+
+    tabs.forEach(tab => {
+        tab.addEventListener('click', () => {
+            renderServices(tab.dataset.pet);
+        });
+    });
+
+    renderServices('dog');
+
+    function fillServiceSelect(pet, selectedIndex = -1) {
+        serviceSelect.replaceChildren();
+
+        serviceSelect.add(
+            new Option('Выберите услугу', '', true, true)
+        );
+        serviceSelect.add(new Option('Нужна консультация', 'Нужна консультация')
+        );
+
+        services[pet].forEach(service => {
+            serviceSelect.add(
+                new Option(service.title, service.title)
+            );
+        });
+
+        serviceSelect.selectedIndex = selectedIndex < 0 ? 0 : selectedIndex + 2;
+        updateSubmitState();
+    }
+
+    function openBooking(pet = currentPet, index = -1) {
+        previousFocus = document.activeElement;
+
+        document.querySelector(
+            `input[name="pet"][value="${pet}"]`
+        ).checked = true;
+
+        fillServiceSelect(pet, index);
+        document.getElementById('petSize').selectedIndex = 0;
+        updateSubmitState();
+
+        modal.classList.add('open');
+        modal.setAttribute('aria-hidden', 'false');
+
+        document.body.classList.add('locked');
+
+        closeButton.focus();
+    }
+
+    function closeBooking() {
+        modal.classList.remove('open');
+        modal.setAttribute('aria-hidden', 'true');
+
+        document.body.classList.remove('locked');
+
+        if (previousFocus) {
+            previousFocus.focus();
+        }
+    }
+
+    document.querySelectorAll('[data-book]').forEach(button => {
+        button.addEventListener('click', () => {
+            openBooking();
+        });
+    });
+
+    grid.addEventListener('click', event => {
+        const button = event.target.closest('[data-service-index]');
+
+        if (button) {
+            openBooking(
+                currentPet,
+                Number(button.dataset.serviceIndex)
+            );
+        }
+    });
+
+    document.querySelectorAll('input[name="pet"]').forEach(input => {
+        input.addEventListener('change', () => {
+            fillServiceSelect(input.value);
+        });
+    });
+
+    closeButton.addEventListener('click', closeBooking);
+
+    modal.addEventListener('click', event => {
+        if (event.target === modal) {
+            closeBooking();
+        }
+    });
+
+    document.addEventListener('keydown', event => {
+        if (!modal.classList.contains('open')) return;
+
+        if (event.key === 'Escape') {
+            closeBooking();
+        }
+
+        if (event.key === 'Tab') {
+            const focusable = [...modal.querySelectorAll(
+                'button:not(:disabled), input:not(:disabled), select:not(:disabled), a[href]'
+            )];
+
+            const first = focusable[0];
+            const last = focusable[focusable.length - 1];
+
+            if (event.shiftKey && document.activeElement === first) {
+                event.preventDefault();
+                last.focus();
+            } else if (
+                !event.shiftKey &&
+                document.activeElement === last
+            ) {
+                event.preventDefault();
+                first.focus();
+            }
+        }
+    });
+
+    bookingForm.addEventListener('submit', event => {
+        event.preventDefault();
+        updateSubmitState();
+        if (!bookingForm.reportValidity()) return;
+
+        const pet = document.querySelector(
+            'input[name="pet"]:checked'
+        ).value;
+
+        const petName = document.getElementById('petName')
+            .value.trim();
+
+        const date = document.getElementById('visitDate')
+            .value.trim();
+
+        const message = [
+            'Здравствуйте, SofiGroom! 🐾',
+            '',
+            'Хочу записать питомца на груминг.',
+            `Питомец: ${pet === 'dog' ? 'Собака' : 'Кошка'}`,
+            petName ? `Кличка и порода: ${petName}` : null,
+            `Услуга: ${serviceSelect.value}`,
+            `Размер: ${document.getElementById('petSize').value}`,
+            date ? `Желаемое время: ${date}` : null,
+            '',
+            'Подскажите, пожалуйста, стоимость и свободное время.'
+        ].filter(line => line !== null).join('\n');
+
+        const url = `https://wa.me/${PHONE}?text=${
+            encodeURIComponent(message)
+        }`;
+
+        window.open(url, '_blank', 'noopener,noreferrer');
+    });
+
+
+    const consultPet = document.getElementById('consultPet');
+    const consultService = document.getElementById('consultService');
+    const consultSize = document.getElementById('consultSize');
+    function updateConsultServices() {
+        consultService.replaceChildren(new Option('Нужна консультация', ''));
+        services[consultPet.value].forEach((service, index) => {
+            consultService.add(new Option(service.title, String(index)));
+        });
+    }
+    consultPet.addEventListener('change', updateConsultServices);
+    updateConsultServices();
+    document.getElementById('consultBook').addEventListener('click', () => {
+        openBooking(consultPet.value, consultService.value === '' ? -1 : Number(consultService.value));
+        document.getElementById('petSize').value = consultSize.value;
+        updateSubmitState();
+    });
+
+
+    const galleryItems = [...document.querySelectorAll('.gallery-item')];
+    const galleryDialog = document.getElementById('galleryDialog');
+    const galleryPreview = document.getElementById('galleryPreview');
+    let galleryIndex = 0;
+    function showGalleryImage(index) {
+        galleryIndex = (index + galleryItems.length) % galleryItems.length;
+        const image = galleryItems[galleryIndex].querySelector('img');
+        galleryPreview.src = image.currentSrc || image.src;
+        galleryPreview.alt = image.alt;
+    }
+    galleryItems.forEach((item, index) => {
+        item.setAttribute('aria-label', 'Открыть: ' + item.querySelector('img').alt);
+        item.addEventListener('click', () => {
+            showGalleryImage(index);
+            galleryDialog.showModal();
+        });
+    });
+    document.getElementById('galleryPrev').addEventListener('click', () => showGalleryImage(galleryIndex - 1));
+    document.getElementById('galleryNext').addEventListener('click', () => showGalleryImage(galleryIndex + 1));
+    document.getElementById('galleryClose').addEventListener('click', () => galleryDialog.close());
+    galleryDialog.addEventListener('click', event => {
+        if (event.target === galleryDialog) galleryDialog.close();
+    });
+    galleryDialog.addEventListener('keydown', event => {
+        if (event.key === 'ArrowLeft') showGalleryImage(galleryIndex - 1);
+        if (event.key === 'ArrowRight') showGalleryImage(galleryIndex + 1);
+    });
+
+    // Мобильная навигация
+
+    const burger = document.getElementById('burger');
+    const navigation = document.getElementById('navigation');
+
+    burger.addEventListener('click', () => {
+        const opened = navigation.classList.toggle('open');
+
+        burger.setAttribute('aria-expanded', String(opened));
+    });
+
+    navigation.querySelectorAll('a').forEach(link => {
+        link.addEventListener('click', () => {
+            navigation.classList.remove('open');
+            burger.setAttribute('aria-expanded', 'false');
+        });
+    });
+
+    document.addEventListener('click', event => {
+        if (
+            !navigation.contains(event.target) &&
+            !burger.contains(event.target)
+        ) {
+            navigation.classList.remove('open');
+            burger.setAttribute('aria-expanded', 'false');
+        }
+    });
+
+    document.addEventListener('keydown', event => {
+        if (event.key === 'Escape' && navigation.classList.contains('open')) {
+            navigation.classList.remove('open');
+            burger.setAttribute('aria-expanded', 'false');
+            burger.focus();
+        }
+    });
+    // График работы по московскому времени
+
+    function updateWorkStatus() {
+        const hour = Number(
+            new Intl.DateTimeFormat('ru-RU', {
+                timeZone: 'Europe/Moscow',
+                hour: '2-digit',
+                hourCycle: 'h23'
+            }).format(new Date())
+        );
+
+        const status = document.getElementById('workStatus');
+
+        if (hour >= 10 && hour < 21) {
+            status.textContent = '● По графику открыто до 21:00';
+            status.style.color = '#497d44';
+        } else {
+            status.textContent = 'По графику откроемся в 10:00';
+        }
+    }
+
+    updateWorkStatus();
+    setInterval(updateWorkStatus, 60000);
+
+    document.getElementById('year').textContent =
+        new Date().getFullYear();
+
+    // Плавное появление блоков
+
+    const revealElements = document.querySelectorAll('.reveal');
+
+    if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        document.documentElement.classList.add('js-reveal');
+        const observer = new IntersectionObserver(entries => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, {
+            threshold: 0.09
+        });
+
+        revealElements.forEach(element => {
+            observer.observe(element);
+        });
+    } else {
+        revealElements.forEach(element => {
+            element.classList.add('visible');
+        });
+    }
+</script>
+
+</body>
+</html>

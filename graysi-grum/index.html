@@ -1,0 +1,2965 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Грейси Грум — груминг-салон в Москве</title>
+<meta name="description" content="Груминг собак и кошек в Москве, метро Бабушкинская. Грейси Грум — уход за шерстью, комплексный груминг и стрижка когтей. Ежедневно с 10:00 до 20:00.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900;1000&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --ink:#302742;
+  --purple:#8053D9;
+  --purple-dark:#6840BE;
+  --lavender:#EDE4FF;
+  --pink:#FFD2DF;
+  --pink-dark:#F080A2;
+  --mint:#C9EFDF;
+  --yellow:#FFE594;
+  --cream:#FFFAF1;
+  --white:#FFFFFF;
+  --muted:#766D86;
+}
+
+* {
+  box-sizing:border-box;
+  margin:0;
+  padding:0;
+}
+
+html {
+  scroll-behavior:smooth;
+  scroll-padding-top:100px;
+}
+
+body {
+  font-family:'Nunito',sans-serif;
+  color:var(--ink);
+  background:var(--cream);
+  overflow-x:hidden;
+}
+
+a {
+  color:inherit;
+  text-decoration:none;
+}
+
+button,input,select,textarea {
+  font:inherit;
+}
+
+button {
+  cursor:pointer;
+}
+
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible {
+  outline:3px solid var(--purple);
+  outline-offset:5px;
+}
+
+.container {
+  width:min(1180px,90%);
+  margin:auto;
+}
+
+section {
+  padding:100px 0;
+}
+
+.btn {
+  display:inline-flex;
+  justify-content:center;
+  align-items:center;
+  gap:10px;
+  background:var(--purple);
+  color:white;
+  padding:17px 27px;
+  border:2px solid var(--ink);
+  border-radius:20px;
+  font-size:17px;
+  font-weight:900;
+  box-shadow:0 5px 0 var(--ink);
+  transition:.2s;
+  text-align:center;
+}
+
+.btn:hover {
+  transform:translateY(-4px);
+  box-shadow:0 9px 0 var(--ink);
+  background:var(--purple-dark);
+}
+
+.btn:active {
+  transform:translateY(4px);
+  box-shadow:0 1px 0 var(--ink);
+}
+
+.btn-light {
+  background:white;
+  color:var(--ink);
+}
+
+.btn-light:hover {
+  background:var(--yellow);
+}
+
+.btn-yellow {
+  background:var(--yellow);
+  color:var(--ink);
+}
+
+.btn-yellow:hover {
+  background:#FFDA64;
+}
+
+.eyebrow {
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+  padding:8px 17px;
+  background:var(--lavender);
+  border-radius:50px;
+  color:var(--purple-dark);
+  font-weight:900;
+  font-size:14px;
+  letter-spacing:.6px;
+}
+
+h1,h2,h3 {
+  font-weight:1000;
+  line-height:1.08;
+}
+
+h2 {
+  font-size:clamp(35px,4.5vw,58px);
+  letter-spacing:-2px;
+  margin:18px 0;
+}
+
+.section-heading {
+  max-width:680px;
+  text-align:center;
+  margin:0 auto 48px;
+}
+
+.section-heading p {
+  font-size:18px;
+  font-weight:600;
+  line-height:1.6;
+  color:var(--muted);
+}
+
+.purple {
+  color:var(--purple);
+}
+
+/* HEADER */
+
+header {
+  position:sticky;
+  top:0;
+  z-index:100;
+  background:rgba(255,250,241,.95);
+  backdrop-filter:blur(16px);
+  border-bottom:1px solid #3027420D;
+}
+
+.nav {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  min-height:88px;
+  gap:20px;
+}
+
+.logo {
+  display:flex;
+  gap:10px;
+  align-items:center;
+  flex-shrink:0;
+}
+
+.logo-icon {
+  width:52px;
+  height:52px;
+  background:var(--yellow);
+  border:2px solid var(--ink);
+  border-radius:18px;
+  display:grid;
+  place-items:center;
+  transform:rotate(-9deg);
+}
+
+.logo-icon svg {
+  width:36px;
+}
+
+.logo-name {
+  font-size:25px;
+  font-weight:1000;
+  line-height:1;
+  letter-spacing:-1px;
+}
+
+.logo-name span {
+  color:var(--purple);
+}
+
+.logo-caption {
+  font-size:11px;
+  color:var(--muted);
+  font-weight:800;
+  letter-spacing:1.2px;
+  margin-top:5px;
+}
+
+nav {
+  display:flex;
+  gap:29px;
+  font-size:16px;
+  font-weight:800;
+}
+
+nav a {
+  transition:.2s;
+}
+
+nav a:hover {
+  color:var(--purple);
+}
+
+.header-btn {
+  padding:13px 21px;
+  font-size:15px;
+  border-radius:16px;
+}
+
+.menu-toggle {
+  display:none;
+  background:var(--lavender);
+  color:var(--ink);
+  border:2px solid var(--ink);
+  border-radius:12px;
+  width:45px;
+  height:45px;
+  font-size:23px;
+}
+
+/* HERO */
+
+.hero {
+  position:relative;
+  padding:65px 0 85px;
+  overflow:hidden;
+}
+
+.hero-grid {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  align-items:center;
+  gap:15px;
+}
+
+.hero h1 {
+  font-size:clamp(48px,5.6vw,79px);
+  line-height:1.03;
+  letter-spacing:-3.5px;
+  margin:25px 0;
+}
+
+.hero h1 span {
+  color:var(--purple);
+  position:relative;
+  display:inline-block;
+}
+
+.hero h1 span::after {
+  content:"";
+  position:absolute;
+  bottom:-6px;
+  left:2%;
+  width:96%;
+  height:10px;
+  background:var(--pink);
+  border-radius:50%;
+  transform:rotate(-2deg);
+  z-index:-1;
+}
+
+.hero-description {
+  font-size:20px;
+  color:var(--muted);
+  font-weight:600;
+  line-height:1.55;
+  max-width:490px;
+  margin-bottom:32px;
+}
+
+.hero-buttons {
+  display:flex;
+  flex-wrap:wrap;
+  gap:15px;
+}
+
+.hero-info {
+  display:flex;
+  flex-wrap:wrap;
+  gap:20px;
+  font-size:14px;
+  font-weight:800;
+  margin-top:33px;
+}
+
+.hero-info span {
+  display:flex;
+  gap:7px;
+  align-items:center;
+}
+
+.open-dot {
+  height:11px;
+  width:11px;
+  border-radius:50%;
+  background:#52BD8A;
+  display:inline-block;
+  box-shadow:0 0 0 4px #D6F1E1;
+}
+
+.hero-art {
+  position:relative;
+  width:100%;
+}
+
+.hero-art>svg {
+  width:100%;
+  display:block;
+  overflow:visible;
+}
+
+.bubble {
+  animation:float 4s ease-in-out infinite;
+  transform-box:fill-box;
+  transform-origin:center;
+}
+
+.bubble:nth-child(2n) {
+  animation-delay:-1.8s;
+}
+
+.bubble:nth-child(3n) {
+  animation-delay:-2.6s;
+}
+
+.dog-head {
+  animation:dogMove 5s ease-in-out infinite;
+  transform-origin:285px 260px;
+}
+
+.spark {
+  animation:sparkle 3s ease-in-out infinite;
+  transform-origin:center;
+  transform-box:fill-box;
+}
+
+@keyframes float {
+  0%,100% {transform:translateY(0)}
+  50% {transform:translateY(-15px)}
+}
+
+@keyframes dogMove {
+  0%,100% {transform:rotate(-2deg)}
+  50% {transform:rotate(3deg)}
+}
+
+@keyframes sparkle {
+  0%,100% {transform:scale(.82) rotate(0)}
+  50% {transform:scale(1.1) rotate(15deg)}
+}
+
+.art-sticker {
+  position:absolute;
+  right:0;
+  bottom:12%;
+  background:white;
+  border:2px solid var(--ink);
+  box-shadow:4px 5px 0 var(--ink);
+  padding:13px 21px;
+  border-radius:18px;
+  font-weight:1000;
+  transform:rotate(7deg);
+  font-size:17px;
+}
+
+/* MARQUEE */
+
+.ribbon {
+  padding:21px 0;
+  background:var(--purple);
+  color:white;
+  border-top:2px solid var(--ink);
+  border-bottom:2px solid var(--ink);
+  transform:rotate(-1.5deg) scale(1.03);
+  overflow:hidden;
+}
+
+.ribbon-track {
+  display:flex;
+  width:max-content;
+  animation:marquee 32s linear infinite;
+}
+
+.ribbon-group {
+  display:flex;
+  align-items:center;
+  gap:35px;
+  padding-right:35px;
+  font-weight:1000;
+  font-size:22px;
+  white-space:nowrap;
+}
+
+.ribbon-group b {
+  color:var(--yellow);
+}
+
+@keyframes marquee {
+  to {transform:translateX(-50%)}
+}
+
+/* SERVICES */
+
+.services-grid {
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:24px;
+}
+
+.service-card {
+  position:relative;
+  border:2px solid var(--ink);
+  border-radius:32px;
+  padding:30px;
+  box-shadow:5px 6px 0 var(--ink);
+  transition:.3s;
+  display:flex;
+  flex-direction:column;
+}
+
+.service-card:hover {
+  transform:translateY(-8px) rotate(-1deg);
+  box-shadow:7px 12px 0 var(--ink);
+}
+
+.service-card:nth-child(1) {
+  background:var(--lavender);
+}
+
+.service-card:nth-child(2) {
+  background:var(--pink);
+}
+
+.service-card:nth-child(3) {
+  background:var(--mint);
+}
+
+.service-icon {
+  width:88px;
+  height:88px;
+  display:grid;
+  place-items:center;
+  background:#FFFFFFAC;
+  border:2px solid var(--ink);
+  border-radius:28px;
+  font-size:47px;
+  transform:rotate(-7deg);
+  margin-bottom:25px;
+}
+
+.service-card:nth-child(2) .service-icon {
+  transform:rotate(7deg);
+}
+
+.service-card h3 {
+  font-size:28px;
+  margin-bottom:13px;
+}
+
+.service-card p {
+  font-size:16px;
+  font-weight:600;
+  line-height:1.6;
+  margin-bottom:25px;
+}
+
+.service-bottom {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin-top:auto;
+}
+
+.service-price {
+  font-size:25px;
+  font-weight:1000;
+}
+
+.arrow-link {
+  width:46px;
+  height:46px;
+  background:white;
+  border-radius:50%;
+  border:2px solid var(--ink);
+  display:grid;
+  place-items:center;
+  font-size:24px;
+  font-weight:900;
+  transition:.2s;
+}
+
+.arrow-link:hover {
+  background:var(--yellow);
+  transform:rotate(-15deg);
+}
+
+/* ABOUT */
+
+.about {
+  padding-top:10px;
+}
+
+.about-box {
+  background:#ECE3FF;
+  border:2px solid var(--ink);
+  border-radius:46px;
+  display:grid;
+  grid-template-columns:1fr 1.2fr;
+  align-items:center;
+  gap:45px;
+  padding:65px;
+  position:relative;
+}
+
+.about-art {
+  position:relative;
+  display:grid;
+  place-items:center;
+}
+
+.about-art svg {
+  max-width:360px;
+  width:100%;
+}
+
+.about-content p {
+  font-size:18px;
+  line-height:1.6;
+  font-weight:600;
+  color:#625574;
+}
+
+.benefits {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:15px;
+  margin-top:28px;
+}
+
+.benefit {
+  display:flex;
+  align-items:center;
+  gap:10px;
+  font-size:15px;
+  font-weight:900;
+}
+
+.benefit-icon {
+  display:grid;
+  place-items:center;
+  flex-shrink:0;
+  width:39px;
+  height:39px;
+  background:white;
+  border:1.5px solid var(--ink);
+  border-radius:13px;
+  font-size:21px;
+}
+
+/* PRICE */
+
+.prices {
+  background:#F3EDFF;
+  border-top:2px solid var(--ink);
+  border-bottom:2px solid var(--ink);
+}
+
+.price-box {
+  background:white;
+  border:2px solid var(--ink);
+  border-radius:36px;
+  padding:35px;
+  box-shadow:6px 7px 0 var(--ink);
+  max-width:980px;
+  margin:auto;
+}
+
+.price-tabs {
+  display:flex;
+  flex-wrap:wrap;
+  gap:10px;
+  margin-bottom:23px;
+}
+
+.tab {
+  padding:12px 18px;
+  background:var(--cream);
+  color:var(--ink);
+  font-size:15px;
+  font-weight:900;
+  border:2px solid transparent;
+  border-radius:15px;
+  transition:.2s;
+}
+
+.tab:hover {
+  background:var(--lavender);
+}
+
+.tab.active {
+  color:white;
+  background:var(--purple);
+  border-color:var(--ink);
+  box-shadow:0 3px 0 var(--ink);
+}
+
+.search-wrap {
+  position:relative;
+  margin-bottom:18px;
+}
+
+.search-wrap span {
+  position:absolute;
+  left:19px;
+  top:50%;
+  transform:translateY(-50%);
+  font-size:20px;
+}
+
+#search {
+  width:100%;
+  border:2px solid #E9E2F2;
+  background:#FCFAFF;
+  padding:16px 20px 16px 53px;
+  border-radius:17px;
+  color:var(--ink);
+  font-size:16px;
+  font-weight:700;
+}
+
+#search:focus {
+  border-color:var(--purple);
+  outline:none;
+}
+
+.price-row {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:15px;
+  padding:19px 13px;
+  border-bottom:1.5px dashed #E0D9EA;
+  transition:.2s;
+}
+
+.price-row:hover {
+  background:#FAF7FF;
+  border-radius:13px;
+}
+
+.price-name {
+  font-size:17px;
+  font-weight:800;
+}
+
+.price-category {
+  color:var(--muted);
+  font-size:13px;
+  font-weight:700;
+  margin-top:3px;
+}
+
+.price-value {
+  font-size:19px;
+  white-space:nowrap;
+  font-weight:1000;
+  color:var(--purple-dark);
+}
+
+.price-footer {
+  text-align:center;
+  padding-top:25px;
+}
+
+.more-btn {
+  padding:13px 25px;
+  border-radius:15px;
+  color:var(--purple-dark);
+  font-weight:900;
+  background:var(--lavender);
+  border:0;
+  transition:.2s;
+}
+
+.more-btn:hover {
+  background:var(--purple);
+  color:white;
+}
+
+.price-note {
+  text-align:center;
+  font-size:14px;
+  font-weight:700;
+  color:var(--muted);
+  max-width:750px;
+  margin:32px auto 0;
+  line-height:1.6;
+}
+
+.empty {
+  padding:35px 10px;
+  text-align:center;
+  font-size:17px;
+  font-weight:800;
+  color:var(--muted);
+}
+
+/* VISIT */
+
+.steps {
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:30px;
+  text-align:center;
+}
+
+.step {
+  position:relative;
+  padding:15px;
+}
+
+.step-number {
+  height:85px;
+  width:85px;
+  display:grid;
+  place-items:center;
+  border:2px solid var(--ink);
+  border-radius:27px;
+  background:var(--yellow);
+  margin:0 auto 24px;
+  font-size:36px;
+  font-weight:1000;
+  transform:rotate(-7deg);
+  box-shadow:4px 5px 0 var(--ink);
+}
+
+.step:nth-child(2) .step-number {
+  background:var(--pink);
+  transform:rotate(7deg);
+}
+
+.step:nth-child(3) .step-number {
+  background:var(--mint);
+}
+
+.step h3 {
+  font-size:24px;
+  margin-bottom:12px;
+}
+
+.step p {
+  font-size:16px;
+  color:var(--muted);
+  font-weight:600;
+  line-height:1.6;
+}
+
+.step:not(:last-child)::after {
+  content:"⇢";
+  position:absolute;
+  top:25px;
+  right:-30px;
+  font-size:55px;
+  color:var(--purple);
+}
+
+/* GALLERY */
+
+.gallery {
+  padding-top:0;
+}
+
+.gallery-box {
+  background:var(--mint);
+  border:2px solid var(--ink);
+  border-radius:36px;
+  padding:45px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:35px;
+  box-shadow:5px 6px 0 var(--ink);
+}
+
+.gallery-box h2 {
+  font-size:39px;
+  margin-top:0;
+}
+
+.gallery-box p {
+  font-size:17px;
+  font-weight:700;
+  line-height:1.5;
+  max-width:550px;
+}
+
+.gallery-actions {
+  display:flex;
+  flex-direction:column;
+  gap:15px;
+  flex-shrink:0;
+}
+
+/* FAQ */
+
+.faq {
+  padding-top:10px;
+}
+
+.faq-list {
+  max-width:850px;
+  margin:auto;
+  display:grid;
+  gap:14px;
+}
+
+details {
+  background:white;
+  border:2px solid var(--ink);
+  border-radius:20px;
+  overflow:hidden;
+}
+
+summary {
+  padding:23px 26px;
+  list-style:none;
+  font-size:19px;
+  font-weight:900;
+  cursor:pointer;
+  display:flex;
+  justify-content:space-between;
+  gap:20px;
+  align-items:center;
+}
+
+summary::-webkit-details-marker {
+  display:none;
+}
+
+summary::after {
+  content:"+";
+  display:grid;
+  place-items:center;
+  width:35px;
+  height:35px;
+  flex-shrink:0;
+  background:var(--lavender);
+  border-radius:12px;
+  color:var(--purple);
+  font-size:25px;
+  line-height:1;
+}
+
+details[open] {
+  box-shadow:4px 5px 0 var(--ink);
+}
+
+details[open] summary::after {
+  content:"−";
+  background:var(--pink);
+  color:var(--ink);
+}
+
+details p {
+  padding:0 26px 25px;
+  color:var(--muted);
+  line-height:1.7;
+  font-weight:600;
+  font-size:16px;
+}
+
+/* CTA */
+
+.cta {
+  padding-top:10px;
+}
+
+.cta-box {
+  background:var(--purple);
+  color:white;
+  border:2px solid var(--ink);
+  border-radius:40px;
+  text-align:center;
+  padding:60px 44px;
+  position:relative;
+  overflow:hidden;
+  box-shadow:6px 7px 0 var(--ink);
+}
+
+.cta-grid {
+  display:grid;
+  grid-template-columns:.88fr 1.12fr;
+  gap:36px;
+  align-items:center;
+  text-align:left;
+}
+
+.cta-box h2 {
+  margin-top:0;
+}
+
+.cta-box p {
+  margin-bottom:24px;
+  font-size:18px;
+  font-weight:600;
+  color:#EFE6FF;
+}
+
+.cta-direct {
+  display:flex;
+  flex-wrap:wrap;
+  gap:12px;
+}
+
+.booking-card {
+  background:var(--white);
+  color:var(--ink);
+  border:2px solid var(--ink);
+  border-radius:30px;
+  padding:30px 28px;
+  box-shadow:0 7px 0 var(--ink);
+  text-align:left;
+}
+
+.booking-card h3 {
+  font-size:26px;
+  font-weight:1000;
+  margin-bottom:6px;
+}
+
+.booking-card .booking-sub {
+  color:var(--muted);
+  font-size:14px;
+  font-weight:700;
+  margin-bottom:20px;
+}
+
+.booking-form {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:13px;
+}
+
+.field-group {
+  display:flex;
+  flex-direction:column;
+  gap:6px;
+}
+
+.field-group.full {
+  grid-column:1 / -1;
+}
+
+.field-group label {
+  font-size:12px;
+  font-weight:900;
+  text-transform:uppercase;
+  letter-spacing:.7px;
+  color:var(--purple-dark);
+}
+
+.field {
+  width:100%;
+  background:var(--cream);
+  color:var(--ink);
+  border:2px solid var(--ink);
+  border-radius:16px;
+  padding:12px 14px;
+  font-size:15px;
+  font-weight:700;
+  transition:border-color .2s, box-shadow .2s, background .2s;
+}
+
+.field:focus {
+  outline:none;
+  border-color:var(--purple);
+  background:white;
+  box-shadow:0 0 0 3px var(--lavender);
+}
+
+select.field {
+  appearance:none;
+  padding-right:42px;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23302742' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+  background-repeat:no-repeat;
+  background-position:right 14px center;
+  background-size:17px;
+}
+
+textarea.field {
+  min-height:76px;
+  resize:vertical;
+}
+
+.booking-form .btn {
+  width:100%;
+  margin-top:4px;
+}
+
+.booking-status {
+  margin-top:14px;
+  padding:12px 14px;
+  border-radius:16px;
+  background:var(--mint);
+  border:2px solid var(--ink);
+  color:var(--ink);
+  font-size:14px;
+  font-weight:800;
+  line-height:1.45;
+  text-align:center;
+}
+
+.booking-status a {
+  text-decoration:underline;
+  color:var(--purple-dark);
+}
+
+.btn-mint {
+  background:var(--mint);
+  color:var(--ink);
+}
+
+.btn-mint:hover {
+  background:#B3E8D1;
+  color:var(--ink);
+}
+
+.contact-actions {
+  display:flex;
+  flex-wrap:wrap;
+  gap:12px;
+  margin-top:8px;
+}
+
+.price-side {
+  display:flex;
+  align-items:center;
+  gap:12px;
+  flex-shrink:0;
+}
+
+.price-book-btn {
+  padding:7px 12px;
+  border-radius:12px;
+  border:2px solid var(--ink);
+  background:var(--lavender);
+  color:var(--ink);
+  font-size:12px;
+  font-weight:900;
+  box-shadow:0 3px 0 var(--ink);
+  transition:.18s;
+  white-space:nowrap;
+}
+
+.price-book-btn:hover {
+  background:var(--yellow);
+  transform:translateY(-2px);
+  box-shadow:0 5px 0 var(--ink);
+}
+
+.price-book-btn:active {
+  transform:translateY(2px);
+  box-shadow:0 1px 0 var(--ink);
+}
+
+.cta-box>* {
+  position:relative;
+  z-index:2;
+}
+
+.cta-decoration {
+  position:absolute;
+  font-size:130px;
+  opacity:.17;
+  z-index:1;
+  transform:rotate(-20deg);
+  left:3%;
+  top:10%;
+}
+
+.cta-decoration.right {
+  left:auto;
+  right:4%;
+  top:35%;
+  transform:rotate(25deg);
+}
+
+/* CONTACTS */
+
+.contacts {
+  padding-top:0;
+}
+
+.contacts-grid {
+  display:grid;
+  grid-template-columns:.9fr 1.2fr;
+  gap:40px;
+  align-items:stretch;
+}
+
+.contact-content {
+  padding:15px 0;
+}
+
+.contact-line {
+  display:flex;
+  gap:16px;
+  align-items:flex-start;
+  margin:25px 0;
+}
+
+.contact-icon {
+  width:52px;
+  height:52px;
+  display:grid;
+  place-items:center;
+  flex-shrink:0;
+  border:2px solid var(--ink);
+  border-radius:17px;
+  background:var(--pink);
+  font-size:24px;
+}
+
+.contact-line:nth-of-type(3) .contact-icon {
+  background:var(--mint);
+}
+
+.contact-line:nth-of-type(4) .contact-icon {
+  background:var(--yellow);
+}
+
+.contact-line small {
+  display:block;
+  font-size:14px;
+  color:var(--muted);
+  font-weight:700;
+  margin-bottom:4px;
+}
+
+.contact-line strong {
+  font-size:20px;
+  font-weight:900;
+  display:block;
+}
+
+.contact-line a:hover {
+  color:var(--purple);
+}
+
+.contact-line p {
+  color:var(--muted);
+  font-weight:700;
+  font-size:15px;
+  margin-top:5px;
+}
+
+.map {
+  border:2px solid var(--ink);
+  border-radius:35px;
+  overflow:hidden;
+  box-shadow:5px 6px 0 var(--ink);
+  background:var(--lavender);
+  min-height:430px;
+}
+
+.map iframe {
+  width:100%;
+  height:100%;
+  border:0;
+  display:block;
+}
+
+/* FOOTER */
+
+footer {
+  background:var(--ink);
+  color:white;
+  padding:40px 0;
+}
+
+.footer-inner {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:25px;
+  flex-wrap:wrap;
+}
+
+footer .logo-name span {
+  color:#C7A7FF;
+}
+
+footer .logo-caption {
+  color:#C8BFD7;
+}
+
+footer p {
+  color:#D4CADE;
+  font-size:14px;
+  font-weight:600;
+}
+
+.back-top {
+  font-weight:900;
+  color:var(--yellow);
+}
+
+.mobile-booking {
+  display:none;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:1000px) {
+  nav {
+    gap:16px;
+    font-size:14px;
+  }
+
+  .logo-name {
+    font-size:22px;
+  }
+
+  .about-box {
+    padding:40px;
+    gap:25px;
+  }
+
+  .benefits {
+    grid-template-columns:1fr;
+  }
+
+  .service-card {
+    padding:23px;
+  }
+
+  .service-card h3 {
+    font-size:24px;
+  }
+
+  .hero h1 {
+    font-size:55px;
+  }
+
+  .hero-description {
+    font-size:18px;
+  }
+}
+
+@media(max-width:850px) {
+  .menu-toggle {
+    display:block;
+  }
+
+  .nav {
+    min-height:75px;
+  }
+
+  nav {
+    display:none;
+    position:absolute;
+    top:75px;
+    left:5%;
+    width:90%;
+    background:white;
+    padding:25px;
+    border:2px solid var(--ink);
+    border-radius:20px;
+    box-shadow:4px 5px 0 var(--ink);
+    flex-direction:column;
+    gap:20px;
+    font-size:18px;
+  }
+
+  nav.show {
+    display:flex;
+  }
+
+  .header-btn {
+    margin-left:auto;
+  }
+
+  .hero-grid {
+    grid-template-columns:1fr;
+    text-align:center;
+  }
+
+  .hero h1 {
+    font-size:clamp(44px,8vw,68px);
+  }
+
+  .hero-description {
+    margin:0 auto 30px;
+  }
+
+  .hero-buttons,.hero-info {
+    justify-content:center;
+  }
+
+  .hero-art {
+    max-width:530px;
+    margin:10px auto 0;
+  }
+
+  .services-grid {
+    grid-template-columns:1fr 1fr;
+  }
+
+  .about-box {
+    grid-template-columns:1fr;
+  }
+
+  .about-art svg {
+    max-width:260px;
+  }
+
+  .benefits {
+    grid-template-columns:1fr 1fr;
+  }
+
+  .gallery-box {
+    flex-direction:column;
+    text-align:center;
+  }
+
+  .gallery-actions {
+    flex-direction:row;
+    flex-wrap:wrap;
+    justify-content:center;
+  }
+
+  .contacts-grid {
+    grid-template-columns:1fr;
+  }
+
+  .map {
+    height:380px;
+    min-height:0;
+  }
+}
+
+@media(max-width:600px) {
+  section {
+    padding:65px 0;
+  }
+
+  .container {
+    width:90%;
+  }
+
+  .hero {
+    padding:40px 0 50px;
+  }
+
+  .hero h1 {
+    font-size:44px;
+    letter-spacing:-2px;
+  }
+
+  .hero-description {
+    font-size:17px;
+  }
+
+  .hero-buttons {
+    flex-direction:column;
+    align-items:stretch;
+  }
+
+  .hero-buttons .btn {
+    width:100%;
+  }
+
+  .hero-info {
+    justify-content:center;
+    gap:14px;
+    font-size:13px;
+  }
+
+  .art-sticker {
+    font-size:13px;
+    padding:10px;
+    right:1%;
+  }
+
+  .logo-icon {
+    width:45px;
+    height:45px;
+  }
+
+  .logo-icon svg {
+    width:30px;
+  }
+
+  .logo-name {
+    font-size:23px;
+  }
+
+  .header-btn {
+    display:none;
+  }
+
+  .services-grid,.steps {
+    grid-template-columns:1fr;
+  }
+
+  .service-card {
+    padding:28px;
+  }
+
+  .service-card h3 {
+    font-size:27px;
+  }
+
+  .about-box {
+    padding:27px 22px;
+    border-radius:30px;
+  }
+
+  .benefits {
+    grid-template-columns:1fr;
+  }
+
+  .section-heading {
+    margin-bottom:32px;
+  }
+
+  h2 {
+    font-size:36px;
+    letter-spacing:-1.5px;
+  }
+
+  .section-heading p {
+    font-size:16px;
+  }
+
+  .price-box {
+    padding:17px;
+    border-radius:25px;
+  }
+
+  .price-tabs {
+    gap:8px;
+  }
+
+  .tab {
+    font-size:13px;
+    padding:10px 12px;
+  }
+
+  .price-row {
+    padding:16px 2px;
+    gap:10px;
+  }
+
+  .price-name {
+    font-size:15px;
+  }
+
+  .price-value {
+    font-size:16px;
+    max-width:135px;
+    white-space:normal;
+    text-align:right;
+  }
+
+  .price-category {
+    font-size:12px;
+  }
+
+  .step:not(:last-child)::after {
+    display:none;
+  }
+
+  .step {
+    padding:10px;
+  }
+
+  .gallery-box {
+    padding:35px 22px;
+  }
+
+  .gallery-box h2 {
+    font-size:32px;
+  }
+
+  .gallery-actions {
+    flex-direction:column;
+    width:100%;
+  }
+
+  summary {
+    font-size:17px;
+    padding:18px;
+  }
+
+  details p {
+    padding:0 18px 20px;
+    font-size:15px;
+  }
+
+  .cta-box {
+    padding:42px 20px;
+    border-radius:28px;
+  }
+
+  .cta-grid {
+    grid-template-columns:1fr;
+    gap:26px;
+    text-align:center;
+  }
+
+  .cta-direct {
+    justify-content:center;
+  }
+
+  .booking-card {
+    padding:22px 18px;
+    border-radius:24px;
+  }
+
+  .booking-form {
+    grid-template-columns:1fr;
+  }
+
+  .field {
+    font-size:16px;
+  }
+
+  .price-side {
+    flex-direction:column;
+    align-items:flex-end;
+    gap:6px;
+  }
+
+  .cta-box p {
+    font-size:17px;
+  }
+
+  .cta-decoration {
+    font-size:90px;
+  }
+
+  .contact-line strong {
+    font-size:18px;
+  }
+
+  .map {
+    height:320px;
+  }
+
+  .footer-inner {
+    flex-direction:column;
+    text-align:center;
+  }
+
+  footer {
+    padding-bottom:115px;
+  }
+
+  .mobile-booking {
+    position:fixed;
+    bottom:0;
+    left:0;
+    width:100%;
+    background:rgba(255,250,241,.96);
+    backdrop-filter:blur(15px);
+    padding:12px 5% calc(15px + env(safe-area-inset-bottom));
+    display:flex;
+    gap:12px;
+    z-index:90;
+    border-top:1px solid #DED4EB;
+  }
+
+  .mobile-booking .btn {
+    flex:1;
+    padding:14px 10px;
+    font-size:16px;
+  }
+
+  .mobile-call {
+    width:55px;
+    display:grid;
+    place-items:center;
+    border-radius:17px;
+    background:var(--mint);
+    border:2px solid var(--ink);
+    font-size:24px;
+    box-shadow:0 4px 0 var(--ink);
+  }
+}
+
+@media(prefers-reduced-motion:reduce) {
+  *,*::before,*::after {
+    animation:none!important;
+    transition:none!important;
+    scroll-behavior:auto!important;
+  }
+}
+</style>
+</head>
+
+<body id="top">
+
+<!-- HEADER -->
+
+<header>
+  <div class="container nav">
+    <a href="#top" class="logo" aria-label="Грейси Грум — главная">
+      <div class="logo-icon">
+        <svg viewBox="0 0 50 50" fill="#302742" aria-hidden="true">
+          <ellipse cx="10" cy="20" rx="5" ry="7"
+            transform="rotate(-25 10 20)"/>
+          <ellipse cx="20" cy="11" rx="5" ry="7"/>
+          <ellipse cx="32" cy="11" rx="5" ry="7"/>
+          <ellipse cx="41" cy="21" rx="5" ry="7"
+            transform="rotate(25 41 21)"/>
+          <path d="M25 21C17 21 9 33 12 40Q15 46 25 42Q35 46 39 40C42 33 31 21 25 21Z"/>
+        </svg>
+      </div>
+
+      <div>
+        <div class="logo-name">Грейси <span>Грум</span></div>
+        <div class="logo-caption">ГРУМИНГ-САЛОН</div>
+      </div>
+    </a>
+
+    <nav id="navigation">
+      <a href="#services">Услуги</a>
+      <a href="#about">О нас</a>
+      <a href="#prices">Цены</a>
+      <a href="#gallery">Наши работы</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+
+    <a class="btn header-btn" href="#booking">
+      Записаться ↗
+    </a>
+
+    <button class="menu-toggle"
+            id="menuToggle"
+            aria-label="Открыть меню"
+            aria-controls="navigation"
+            aria-expanded="false">☰</button>
+  </div>
+</header>
+
+<main>
+
+<!-- HERO -->
+
+<section class="hero">
+  <div class="container hero-grid">
+    <div class="hero-content">
+      <div class="eyebrow">
+        📍 Москва · м. Бабушкинская
+      </div>
+
+      <h1>
+        Красота<br>
+        начинается<br>
+        <span>с лапок!</span>
+      </h1>
+
+      <p class="hero-description">
+        Груминг для собак и кошек с заботой
+        о каждом хвостике. Чистая шёрстка,
+        аккуратные лапки и много любви.
+      </p>
+
+      <div class="hero-buttons">
+        <a class="btn" href="#booking">
+          Записать питомца 🐾
+        </a>
+        <a class="btn btn-light" href="#prices">
+          Узнать цены ↓
+        </a>
+      </div>
+
+      <div class="hero-info">
+        <span>
+          <i class="open-dot"></i>
+          Ежедневно 10:00–20:00
+        </span>
+        <span>♡ Для собак и кошек</span>
+      </div>
+    </div>
+
+    <div class="hero-art">
+
+      <!-- Оригинальная векторная иллюстрация -->
+
+      <svg viewBox="0 0 600 590"
+           role="img"
+           aria-label="Весёлый пёсик и котик в розовой ванне с пеной">
+
+        <defs>
+          <linearGradient id="bathGradient" x1="0" y1="0" x2="0" y2="1">
+            <stop stop-color="#FFD4E5"/>
+            <stop offset="1" stop-color="#F6A9C8"/>
+          </linearGradient>
+
+          <linearGradient id="bubbleGradient" x1="0" y1="0" x2="1" y2="1">
+            <stop stop-color="#FFFFFF" stop-opacity=".95"/>
+            <stop offset="1" stop-color="#D5EEFF" stop-opacity=".5"/>
+          </linearGradient>
+        </defs>
+
+        <!-- Backdrop -->
+        <path d="M90 145C133 34 289 5 411 58C540 113 595 245 552 384C519 501 395 563 246 530C104 499 17 407 39 272Q48 196 90 145Z"
+              fill="#E8DAFF"/>
+
+        <circle cx="278" cy="293" r="217"
+                fill="none" stroke="#FFFFFF" stroke-width="3"
+                stroke-dasharray="8 13"/>
+
+        <ellipse cx="303" cy="510" rx="204" ry="27"
+                 fill="#CDB9EF"/>
+
+        <!-- Bubbles -->
+        <g stroke="#685581" stroke-width="2.5" fill="url(#bubbleGradient)">
+          <g class="bubble">
+            <circle cx="90" cy="160" r="31"/>
+            <path d="M75 153Q78 141 91 140"
+                  fill="none" stroke="white" stroke-width="6"
+                  stroke-linecap="round"/>
+          </g>
+          <g class="bubble">
+            <circle cx="132" cy="90" r="14"/>
+          </g>
+          <g class="bubble">
+            <circle cx="475" cy="128" r="37"/>
+            <path d="M456 119Q461 105 478 105"
+                  fill="none" stroke="white" stroke-width="7"
+                  stroke-linecap="round"/>
+          </g>
+          <g class="bubble">
+            <circle cx="536" cy="208" r="17"/>
+          </g>
+          <g class="bubble">
+            <circle cx="70" cy="326" r="21"/>
+          </g>
+          <g class="bubble">
+            <circle cx="521" cy="338" r="32"/>
+            <path d="M505 331Q510 318 525 318"
+                  fill="none" stroke="white" stroke-width="6"
+                  stroke-linecap="round"/>
+          </g>
+        </g>
+
+        <!-- Stars -->
+        <g fill="#FFE594" stroke="#302742"
+           stroke-width="3.5" stroke-linejoin="round">
+          <path class="spark"
+                d="M177 40Q180 67 204 70Q180 75 177 99Q172 75 149 70Q172 66 177 40Z"/>
+          <path class="spark"
+                d="M533 251Q536 274 558 277Q536 282 533 303Q528 282 508 277Q529 273 533 251Z"/>
+          <path class="spark"
+                d="M79 398Q83 419 101 422Q82 426 79 445Q75 426 56 422Q75 418 79 398Z"/>
+        </g>
+
+        <!-- Dog -->
+        <g class="dog-head"
+           stroke="#302742" stroke-width="5"
+           stroke-linecap="round" stroke-linejoin="round">
+
+          <!-- Ears -->
+          <path d="M202 155C158 120 120 153 121 212C106 255 124 294 156 292C186 290 202 262 208 226Z"
+                fill="#B9784D"/>
+
+          <path d="M327 153C362 117 405 148 407 194C428 241 412 277 384 283C351 290 330 254 329 228Z"
+                fill="#B9784D"/>
+
+          <!-- Fluffy head -->
+          <path d="M174 228
+                   C147 210 158 175 183 169
+                   C166 138 193 115 221 123
+                   C222 91 259 85 278 108
+                   C297 85 334 96 334 125
+                   C365 116 390 144 375 173
+                   C404 187 398 219 381 231
+                   C399 260 382 292 355 293
+                   C349 322 317 333 294 316
+                   C272 341 236 333 225 313
+                   C191 325 166 300 174 276
+                   C148 269 147 240 174 228Z"
+                fill="#F5C994"/>
+
+          <!-- Face light patch -->
+          <path d="M237 172C256 150 285 154 300 177Q320 213 316 252Q274 292 222 253C217 223 220 193 237 172Z"
+                fill="#FFE6BD" stroke="none"/>
+
+          <!-- Eyes -->
+          <ellipse cx="221" cy="211" rx="12" ry="16"
+                   fill="#302742" stroke="none"/>
+          <ellipse cx="325" cy="211" rx="12" ry="16"
+                   fill="#302742" stroke="none"/>
+
+          <circle cx="225" cy="205" r="4.5"
+                  fill="white" stroke="none"/>
+          <circle cx="329" cy="205" r="4.5"
+                  fill="white" stroke="none"/>
+
+          <path d="M207 184Q219 174 232 183"
+                fill="none" stroke-width="4"/>
+          <path d="M312 183Q325 174 337 184"
+                fill="none" stroke-width="4"/>
+
+          <!-- Cheeks -->
+          <ellipse cx="203" cy="247" rx="18" ry="10"
+                   fill="#F29D9D" stroke="none" opacity=".8"/>
+          <ellipse cx="343" cy="247" rx="18" ry="10"
+                   fill="#F29D9D" stroke="none" opacity=".8"/>
+
+          <!-- Muzzle -->
+          <ellipse cx="272" cy="257" rx="54" ry="42"
+                   fill="#FFF5DE" stroke="none"/>
+
+          <path d="M253 237Q273 227 293 237Q298 245 273 258Q250 246 253 237Z"
+                fill="#302742" stroke-width="3"/>
+
+          <ellipse cx="267" cy="237" rx="7" ry="3"
+                   fill="white" opacity=".7" stroke="none"/>
+
+          <path d="M245 263Q271 287 300 263Q293 311 272 309Q251 307 245 263Z"
+                fill="#64384C" stroke-width="4"/>
+
+          <path d="M256 282Q272 272 288 282L286 303Q273 329 259 305Z"
+                fill="#F58CA5" stroke-width="3.5"/>
+
+          <path d="M272 288V303"
+                fill="none" stroke="#CE5F82" stroke-width="3"/>
+
+          <path d="M273 253Q270 272 251 267L244 262M273 253Q277 272 293 267L300 262"
+                fill="none" stroke-width="4"/>
+
+          <!-- Foam on head -->
+          <path d="M207 138C190 127 200 106 216 109C207 89 228 74 245 83C247 57 280 55 289 76C311 65 333 88 322 104C344 110 336 133 316 138Q266 125 207 138Z"
+                fill="#FFFFFF" stroke-width="4"/>
+
+          <circle cx="248" cy="101" r="8"
+                  fill="#E7F4FF" stroke="none"/>
+          <circle cx="292" cy="108" r="12"
+                  fill="#E7F4FF" stroke="none"/>
+        </g>
+
+        <!-- Cat -->
+        <g stroke="#302742" stroke-width="4.5"
+           stroke-linecap="round" stroke-linejoin="round">
+
+          <path d="M357 292L353 228Q351 213 366 221L404 245Q429 236 453 246L484 223Q497 214 495 239L492 289Q507 330 482 352Q441 379 392 357Q351 344 357 292Z"
+                fill="#FFFFFF"/>
+
+          <path d="M365 237L388 252L367 265Z"
+                fill="#FFB7CA" stroke="none"/>
+
+          <path d="M482 238L462 253L482 266Z"
+                fill="#FFB7CA" stroke="none"/>
+
+          <path d="M380 296Q392 282 404 296M447 296Q459 282 471 296"
+                fill="none"/>
+
+          <path d="M418 306L432 306L425 313Z"
+                fill="#F589A5" stroke-width="2"/>
+
+          <path d="M425 313Q417 326 408 316M425 313Q434 326 442 316"
+                fill="none" stroke-width="3"/>
+
+          <ellipse cx="387" cy="315" rx="11" ry="7"
+                   fill="#F8B7CA" stroke="none"/>
+          <ellipse cx="462" cy="315" rx="11" ry="7"
+                   fill="#F8B7CA" stroke="none"/>
+
+          <path d="M376 310L347 304M376 320L344 327M475 310L505 304M475 320L507 326"
+                fill="none" stroke-width="3"/>
+
+          <path d="M407 245L409 264M424 243L425 267M442 245L440 264"
+                fill="none" stroke="#C8B9DB" stroke-width="7"/>
+        </g>
+
+        <!-- Bathtub feet -->
+        <g fill="#FFE594" stroke="#302742" stroke-width="4">
+          <path d="M169 454L159 492Q159 510 182 508L211 486L208 462Z"/>
+          <path d="M392 454L389 486L418 508Q441 510 441 492L431 454Z"/>
+        </g>
+
+        <!-- Bath -->
+        <path d="M105 365L135 441Q150 486 207 486H394Q454 486 469 441L497 365Z"
+              fill="url(#bathGradient)"
+              stroke="#302742" stroke-width="5"/>
+
+        <path d="M147 403Q160 462 214 462H248"
+              fill="none" stroke="#FFF0F5"
+              stroke-width="12" stroke-linecap="round"/>
+
+        <!-- Foam -->
+        <path d="M105 367
+                 Q83 343 109 327
+                 Q113 297 145 307
+                 Q155 275 189 294
+                 Q210 275 231 301
+                 Q250 279 273 307
+                 Q297 286 319 308
+                 Q347 291 361 317
+                 Q384 303 402 326
+                 Q421 308 440 326
+                 Q478 305 489 336
+                 Q517 338 498 368Z"
+              fill="white" stroke="#302742"
+              stroke-width="4" stroke-linejoin="round"/>
+
+        <g fill="#E5F2FF">
+          <circle cx="143" cy="334" r="10"/>
+          <circle cx="172" cy="317" r="7"/>
+          <circle cx="299" cy="331" r="9"/>
+          <circle cx="410" cy="345" r="9"/>
+          <circle cx="465" cy="338" r="12"/>
+        </g>
+
+        <!-- Tub rim -->
+        <rect x="88" y="350" width="425" height="39" rx="19.5"
+              fill="#FFD5E4" stroke="#302742" stroke-width="5"/>
+
+        <path d="M111 362H190M382 362H477"
+              stroke="white" stroke-width="6"
+              stroke-linecap="round"/>
+
+        <!-- Dog paws -->
+        <g fill="#F8D1A1" stroke="#302742"
+           stroke-width="4" stroke-linecap="round">
+          <path d="M177 341Q196 319 220 338Q244 357 228 384Q213 405 193 389Q171 390 168 371Q165 354 177 341Z"/>
+          <path d="M188 366L188 382M207 368L207 386"
+                fill="none" stroke-width="3"/>
+
+          <path d="M300 340Q320 320 343 338Q366 357 350 384Q335 405 315 389Q292 390 289 371Q287 354 300 340Z"/>
+          <path d="M310 366L310 382M329 368L329 386"
+                fill="none" stroke-width="3"/>
+        </g>
+
+        <!-- Heart on bathtub -->
+        <path d="M302 456C282 441 266 428 276 415C285 402 299 411 302 418C309 405 323 404 331 417C339 431 321 446 302 456Z"
+              fill="#F078A1" stroke="#302742"
+              stroke-width="3.5"/>
+
+        <!-- Floating heart -->
+        <path class="spark"
+              d="M430 189C410 174 401 162 411 154C420 147 429 156 431 162C436 152 448 148 455 158C462 170 445 182 430 189Z"
+              fill="#FF91B4" stroke="#302742" stroke-width="3.5"/>
+      </svg>
+
+      <div class="art-sticker">
+        С любовью к хвостикам ♡
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- RIBBON -->
+
+<div class="ribbon" aria-hidden="true">
+  <div class="ribbon-track">
+    <div class="ribbon-group">
+      <span>Чистые лапки</span><b>✦</b>
+      <span>Счастливые хвостики</span><b>✦</b>
+      <span>Мягкая шёрстка</span><b>✦</b>
+      <span>Много любви</span><b>✦</b>
+      <span>Грейси Грум</span><b>✦</b>
+    </div>
+    <div class="ribbon-group">
+      <span>Чистые лапки</span><b>✦</b>
+      <span>Счастливые хвостики</span><b>✦</b>
+      <span>Мягкая шёрстка</span><b>✦</b>
+      <span>Много любви</span><b>✦</b>
+      <span>Грейси Грум</span><b>✦</b>
+    </div>
+  </div>
+</div>
+
+<!-- SERVICES -->
+
+<section id="services">
+  <div class="container">
+    <div class="section-heading">
+      <div class="eyebrow">✦ НАШИ УСЛУГИ</div>
+      <h2>Что будем <span class="purple">делать?</span></h2>
+      <p>
+        Выбирайте подходящий уход для вашего
+        пушистого друга.
+      </p>
+    </div>
+
+    <div class="services-grid">
+
+      <article class="service-card">
+        <div class="service-icon">🐶</div>
+        <h3>Груминг собак</h3>
+        <p>
+          Комплексный уход для маленьких, средних
+          и крупных пород. Мытьё профессиональной
+          косметикой в три этапа и сушка.
+        </p>
+        <div class="service-bottom">
+          <span class="service-price">от 2 200 ₽</span>
+          <a href="#prices" class="arrow-link"
+             data-category="small"
+             aria-label="Цены на груминг собак">↗</a>
+        </div>
+      </article>
+
+      <article class="service-card">
+        <div class="service-icon">🐱</div>
+        <h3>Груминг кошек</h3>
+        <p>
+          Уход за кошачьей шёрсткой и вычёсывание.
+          Подробности процедур для вашего котика
+          можно уточнить перед записью.
+        </p>
+        <div class="service-bottom">
+          <span class="service-price">от 2 800 ₽</span>
+          <a href="#prices" class="arrow-link"
+             data-category="cats"
+             aria-label="Цены на груминг кошек">↗</a>
+        </div>
+      </article>
+
+      <article class="service-card">
+        <div class="service-icon">✂️</div>
+        <h3>Стрижка когтей</h3>
+        <p>
+          Отдельная процедура для ухода за лапками.
+          Стоимость зависит от размера вашего
+          четвероногого друга.
+        </p>
+        <div class="service-bottom">
+          <span class="service-price">от 400 ₽</span>
+          <a href="#prices" class="arrow-link"
+             data-category="extra"
+             aria-label="Цены на стрижку когтей">↗</a>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+
+<section class="about" id="about">
+  <div class="container">
+    <div class="about-box">
+
+      <div class="about-art">
+        <svg viewBox="0 0 400 390"
+             role="img"
+             aria-label="Мультяшный котик с сердечком">
+          <circle cx="200" cy="195" r="169" fill="#FFF9ED"/>
+
+          <g stroke="#302742" stroke-width="5"
+             stroke-linejoin="round" stroke-linecap="round">
+
+            <path d="M66 210Q38 139 79 67L148 112Q200 92 252 112L321 67Q362 139 334 210Q341 301 200 326Q59 301 66 210Z"
+                  fill="#F8CE97"/>
+
+            <path d="M82 94L126 122L82 161Z"
+                  fill="#F79DB8" stroke="none"/>
+            <path d="M318 94L274 122L318 161Z"
+                  fill="#F79DB8" stroke="none"/>
+
+            <path d="M158 112L168 143M200 106V145M242 112L232 143"
+                  stroke="#CB8B53" stroke-width="12"/>
+
+            <path d="M105 197Q131 169 157 197M243 197Q269 169 295 197"
+                  fill="none" stroke-width="7"/>
+
+            <ellipse cx="200" cy="240" rx="78" ry="56"
+                     fill="#FFF0D5" stroke="none"/>
+
+            <path d="M188 215Q200 207 212 215L200 226Z"
+                  fill="#F383A0"/>
+
+            <path d="M200 226Q186 248 170 232M200 226Q214 248 230 232"
+                  fill="none" stroke-width="4"/>
+
+            <ellipse cx="112" cy="222" rx="20" ry="11"
+                     fill="#F7A4A9" stroke="none"/>
+            <ellipse cx="288" cy="222" rx="20" ry="11"
+                     fill="#F7A4A9" stroke="none"/>
+
+            <path d="M100 229L45 218M104 245L46 260M300 229L355 218M296 245L354 260"
+                  fill="none" stroke-width="4"/>
+
+            <path d="M200 355C144 318 102 280 130 258C154 239 186 254 200 275C216 254 246 239 270 258C299 281 256 318 200 355Z"
+                  fill="#F38FB1"/>
+
+            <ellipse cx="119" cy="300" rx="33" ry="27"
+                     fill="#F8CE97" transform="rotate(20 119 300)"/>
+            <ellipse cx="281" cy="300" rx="33" ry="27"
+                     fill="#F8CE97" transform="rotate(-20 281 300)"/>
+
+            <path d="M112 286L107 301M126 290L121 305M288 286L293 301M274 290L279 305"
+                  fill="none" stroke-width="3"/>
+
+            <path class="spark"
+                  d="M61 33L68 51L86 58L68 65L61 83L54 65L36 58L54 51Z"
+                  fill="#FFE594" stroke-width="3"/>
+
+            <path class="spark"
+                  d="M343 302L350 320L368 327L350 334L343 352L336 334L318 327L336 320Z"
+                  fill="#FFE594" stroke-width="3"/>
+          </g>
+        </svg>
+      </div>
+
+      <div class="about-content">
+        <div class="eyebrow" style="background:white">
+          ♡ НЕМНОГО О НАС
+        </div>
+        <h2>
+          Приятно<br>
+          <span class="purple">познакомиться!</span>
+        </h2>
+        <p>
+          «Грейси Грум» — груминг-салон в Москве
+          рядом с метро Бабушкинская. Здесь можно
+          подобрать уход для крошечного чихуахуа,
+          пушистого шпица, большого самоеда
+          или любимого котика.
+        </p>
+        <br>
+        <p>
+          Расскажите нам о своём питомце,
+          его характере и привычках — это поможет
+          подготовиться к знакомству.
+        </p>
+
+        <div class="benefits">
+          <div class="benefit">
+            <span class="benefit-icon">🫧</span>
+            Профессиональная косметика
+          </div>
+          <div class="benefit">
+            <span class="benefit-icon">🐾</span>
+            Разные породы
+          </div>
+          <div class="benefit">
+            <span class="benefit-icon">📅</span>
+            Без выходных
+          </div>
+          <div class="benefit">
+            <span class="benefit-icon">📱</span>
+            Онлайн-запись
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRICES -->
+
+<section class="prices" id="prices">
+  <div class="container">
+    <div class="section-heading">
+      <div class="eyebrow" style="background:white">₽ ПРАЙС-ЛИСТ</div>
+      <h2>
+        Сколько стоит<br>
+        <span class="purple">навести красоту?</span>
+      </h2>
+      <p>
+        Выберите категорию или начните вводить
+        название породы вашего питомца.
+      </p>
+    </div>
+
+    <div class="price-box">
+      <div class="price-tabs" role="group" aria-label="Категории услуг">
+        <button class="tab active" data-tab="small" aria-pressed="true">
+          Малые породы
+        </button>
+        <button class="tab" data-tab="medium" aria-pressed="false">
+          Средние
+        </button>
+        <button class="tab" data-tab="large" aria-pressed="false">
+          Крупные
+        </button>
+        <button class="tab" data-tab="cats" aria-pressed="false">
+          Кошки
+        </button>
+        <button class="tab" data-tab="extra" aria-pressed="false">
+          Доп. услуги
+        </button>
+      </div>
+
+      <div class="search-wrap">
+        <span aria-hidden="true">🔍</span>
+        <input type="search" id="search"
+               placeholder="Например, шпиц или корги..."
+               aria-label="Поиск по всем породам и услугам"
+               autocomplete="off">
+      </div>
+
+      <div id="priceList" aria-live="polite"></div>
+
+      <div class="price-footer">
+        <button id="showMore" class="more-btn">
+          Показать все цены ↓
+        </button>
+      </div>
+    </div>
+
+    <p class="price-note">
+      Цены указаны по опубликованному прайс-листу.
+      Актуальную стоимость и состав комплекса
+      уточняйте перед записью.
+      Не нашли свою породу?
+      <a href="tel:+79165458282" class="purple">
+        Позвоните нам!
+      </a>
+    </p>
+  </div>
+</section>
+
+<!-- STEPS -->
+
+<section>
+  <div class="container">
+    <div class="section-heading">
+      <div class="eyebrow">✦ ВСЁ ПРОСТО</div>
+      <h2>
+        Три шага до<br>
+        <span class="purple">пушистого счастья</span>
+      </h2>
+    </div>
+
+    <div class="steps">
+      <div class="step">
+        <div class="step-number">01</div>
+        <h3>Запишитесь</h3>
+        <p>
+          Выберите удобное время онлайн
+          или позвоните нам, чтобы обсудить
+          подходящую услугу.
+        </p>
+      </div>
+
+      <div class="step">
+        <div class="step-number">02</div>
+        <h3>Приходите в гости</h3>
+        <p>
+          Познакомим питомца с салоном.
+          Расскажите мастеру о своих пожеланиях
+          и особенностях любимца.
+        </p>
+      </div>
+
+      <div class="step">
+        <div class="step-number">03</div>
+        <h3>Обнимайте красавчика</h3>
+        <p>
+          Забирайте чистого и ухоженного
+          хвостика. И не забудьте сделать
+          фотографию на память!
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+
+<section class="gallery" id="gallery">
+  <div class="container">
+    <div class="gallery-box">
+      <div>
+        <h2>Посмотрите, какие <br>красавчики! 🐶</h2>
+        <p>
+          Фотографии наших пушистых гостей
+          и отзывы их хозяев собраны
+          в карточке салона на Яндекс Картах.
+        </p>
+      </div>
+
+      <div class="gallery-actions">
+        <a class="btn btn-light"
+           href="https://yandex.ru/maps/org/greysi_grum/233809207409/photos/"
+           target="_blank" rel="noopener">
+          Смотреть фотографии ↗
+        </a>
+
+        <a class="btn btn-yellow"
+           href="https://yandex.ru/maps/org/greysi_grum/233809207409/reviews/"
+           target="_blank" rel="noopener">
+          Читать отзывы ★
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+
+<section class="faq">
+  <div class="container">
+    <div class="section-heading">
+      <div class="eyebrow">💬 ВОПРОСЫ И ОТВЕТЫ</div>
+      <h2>
+        Остались <span class="purple">вопросики?</span>
+      </h2>
+      <p>Собрали полезную информацию перед первым визитом.</p>
+    </div>
+
+    <div class="faq-list">
+
+      <details>
+        <summary>Что входит в комплексный груминг?</summary>
+        <p>
+          В описании комплекса указаны мытьё
+          профессиональной косметикой в три этапа
+          и сушка. Полный состав ухода зависит от
+          выбранной услуги и породы. Уточните детали
+          у администратора перед записью.
+        </p>
+      </details>
+
+      <details>
+        <summary>Можно ли привести кошку?</summary>
+        <p>
+          Да! В прайс-листе салона есть услуги
+          для кошек, включая вычёсывание короткошёрстных
+          кошек и груминг мейн-кунов.
+        </p>
+      </details>
+
+      <details>
+        <summary>Сколько времени занимает процедура?</summary>
+        <p>
+          Продолжительность зависит от породы,
+          размера питомца, состояния шерсти и
+          выбранного комплекса. При записи сообщите
+          эти данные, чтобы узнать ориентировочное время.
+        </p>
+      </details>
+
+      <details>
+        <summary>Что делать, если питомец боится груминга?</summary>
+        <p>
+          Обязательно расскажите об этом заранее.
+          Сообщите, чего именно боится любимец
+          и как прошли предыдущие визиты к грумеру.
+          Обсудите с мастером подходящий формат визита.
+        </p>
+      </details>
+
+      <details>
+        <summary>Можно ли записаться только на стрижку когтей?</summary>
+        <p>
+          Да, стрижка когтей представлена
+          как отдельная услуга. Для малых пород —
+          400 ₽, для средних — 500 ₽,
+          для крупных — 600 ₽.
+        </p>
+      </details>
+
+      <details>
+        <summary>Как вас найти?</summary>
+        <p>
+          Салон находится по адресу: Москва,
+          Анадырский проезд, дом 21, цокольный этаж.
+          Ближайшее указанное метро — Бабушкинская.
+          Ниже можно построить маршрут до салона.
+        </p>
+      </details>
+
+    </div>
+  </div>
+</section>
+
+<!-- CTA / BOOKING -->
+
+<section class="cta" id="booking">
+  <div class="container">
+    <div class="cta-box">
+      <div class="cta-decoration" aria-hidden="true">🐾</div>
+      <div class="cta-decoration right" aria-hidden="true">♡</div>
+
+      <div class="cta-grid">
+        <div>
+          <h2>Пора наводить красоту!</h2>
+          <p>
+            Оставьте заявку прямо на сайте — мы соберём готовое сообщение
+            для WhatsApp, чтобы быстро подобрать удобное время.
+          </p>
+
+          <div class="cta-direct">
+            <a class="btn btn-mint"
+               href="https://wa.me/79165458282?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%20%D0%BF%D0%B8%D1%82%D0%BE%D0%BC%D1%86%D0%B0%20%D0%B2%20%D0%93%D1%80%D0%B5%D0%B9%D1%81%D0%B8%20%D0%93%D1%80%D1%83%D0%BC."
+               target="_blank" rel="noopener noreferrer">
+              WhatsApp ↗
+            </a>
+            <a class="btn btn-light" href="tel:+79165458282">
+              Позвонить
+            </a>
+          </div>
+        </div>
+
+        <div class="booking-card">
+          <h3>Запись в WhatsApp</h3>
+          <p class="booking-sub">Заполнение займёт минуту — ответим в чате</p>
+
+          <form class="booking-form" id="bookingForm">
+            <div class="field-group">
+              <label for="clientName">Ваше имя</label>
+              <input class="field" id="clientName" name="clientName" type="text"
+                     placeholder="Мария" autocomplete="name" maxlength="60" required>
+            </div>
+
+            <div class="field-group">
+              <label for="clientPhone">Телефон</label>
+              <input class="field" id="clientPhone" name="clientPhone" type="tel"
+                     placeholder="+7 (900) 000-00-00" autocomplete="tel" maxlength="24" required>
+            </div>
+
+            <div class="field-group">
+              <label for="petInfo">Порода и кличка</label>
+              <input class="field" id="petInfo" name="petInfo" type="text"
+                     placeholder="Например, шпиц, Грейси" maxlength="80">
+            </div>
+
+            <div class="field-group">
+              <label for="bookingDate">Желаемая дата</label>
+              <input class="field" id="bookingDate" name="bookingDate" type="date">
+            </div>
+
+            <div class="field-group full">
+              <label for="bookingService">Услуга</label>
+              <select class="field" id="bookingService" name="bookingService">
+                <option value="Комплексный груминг — малые породы">Комплексный груминг — малые породы</option>
+                <option value="Комплексный груминг — средние породы">Комплексный груминг — средние породы</option>
+                <option value="Комплексный груминг — крупные породы">Комплексный груминг — крупные породы</option>
+                <option value="Груминг кошки">Груминг кошки</option>
+                <option value="Стрижка когтей">Стрижка когтей</option>
+                <option value="Нужна консультация и подбор услуги">Нужна консультация и подбор услуги</option>
+              </select>
+            </div>
+
+            <div class="field-group full">
+              <label for="bookingComment">Комментарий</label>
+              <textarea class="field" id="bookingComment" name="bookingComment"
+                        placeholder="Удобное время, особенности питомца" maxlength="300"></textarea>
+            </div>
+
+            <div class="field-group full">
+              <button type="submit" class="btn btn-yellow">
+                Отправить заявку в WhatsApp ↗
+              </button>
+            </div>
+          </form>
+
+          <div class="booking-status" id="bookingStatus" hidden aria-live="polite"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACTS -->
+
+<section class="contacts" id="contacts">
+  <div class="container contacts-grid">
+
+    <div class="contact-content">
+      <div class="eyebrow">📍 КОНТАКТЫ</div>
+      <h2>
+        Ждём вас<br>
+        <span class="purple">в гости!</span>
+      </h2>
+
+      <div class="contact-line">
+        <div class="contact-icon">📍</div>
+        <div>
+          <small>Наш адрес</small>
+          <strong>Москва, Анадырский пр., 21</strong>
+          <p>м. Бабушкинская · цокольный этаж</p>
+        </div>
+      </div>
+
+      <div class="contact-line">
+        <div class="contact-icon">☎</div>
+        <div>
+          <small>Телефон для записи</small>
+          <strong>
+            <a href="tel:+79165458282">
+              +7 (916) 545-82-82
+            </a>
+          </strong>
+        </div>
+      </div>
+
+      <div class="contact-line">
+        <div class="contact-icon">🕘</div>
+        <div>
+          <small>Режим работы</small>
+          <strong>10:00–20:00</strong>
+          <p>Ежедневно, без выходных</p>
+        </div>
+      </div>
+
+      <div class="contact-actions">
+        <a class="btn"
+           href="https://yandex.ru/maps/?rtext=~55.864964%2C37.685115&rtt=auto"
+           target="_blank" rel="noopener">
+          Построить маршрут ↗
+        </a>
+        <a class="btn btn-mint"
+           href="https://wa.me/79165458282"
+           target="_blank" rel="noopener noreferrer">
+          WhatsApp ↗
+        </a>
+      </div>
+    </div>
+
+    <div class="map">
+      <iframe
+        title="Грейси Грум на Яндекс Картах"
+        src="https://yandex.ru/map-widget/v1/?ll=37.685115%2C55.864964&z=16&pt=37.685115%2C55.864964%2Cpm2vvm"
+        loading="lazy"
+        allowfullscreen>
+      </iframe>
+    </div>
+
+  </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+
+<footer>
+  <div class="container footer-inner">
+    <a href="#top" class="logo">
+      <div class="logo-icon">
+        <svg viewBox="0 0 50 50" fill="#302742" aria-hidden="true">
+          <ellipse cx="10" cy="20" rx="5" ry="7"/>
+          <ellipse cx="20" cy="11" rx="5" ry="7"/>
+          <ellipse cx="32" cy="11" rx="5" ry="7"/>
+          <ellipse cx="41" cy="20" rx="5" ry="7"/>
+          <path d="M25 21C17 21 9 33 12 40Q15 46 25 42Q35 46 39 40C42 33 31 21 25 21Z"/>
+        </svg>
+      </div>
+      <div>
+        <div class="logo-name">Грейси <span>Грум</span></div>
+        <div class="logo-caption">ГРУМИНГ-САЛОН</div>
+      </div>
+    </a>
+
+    <p>
+      © <span id="year"></span> Грейси Грум · Москва
+    </p>
+
+    <a href="#top" class="back-top">Наверх ↑</a>
+  </div>
+</footer>
+
+<!-- MOBILE FIXED BUTTONS -->
+
+<div class="mobile-booking">
+  <a class="mobile-call"
+     href="tel:+79165458282"
+     aria-label="Позвонить в салон">☎</a>
+
+  <a class="btn" href="#booking">
+    Записаться 🐾
+  </a>
+</div>
+
+<script>
+/* =========================================
+   ПРАЙС-ЛИСТ
+   Для изменения стоимости достаточно
+   поменять число напротив нужной породы.
+========================================= */
+
+const prices = {
+  small: [
+    ["Йоркширский терьер", 2800],
+    ["Бивер-йорк", 2800],
+    ["Мальтийская болонка", 3200],
+    ["Мальтипу до 3 кг", 3300],
+    ["Той-пудель до 28 см", 3300],
+    ["Карликовый пудель", 3600],
+    ["Бишон фризе", 3800],
+    ["Кавапу / кокапу", 4000],
+    ["Йоркипу", 3000],
+    ["Чихуахуа длинношёрстный", 2600],
+    ["Кавалер-кинг-чарльз-спаниель", 3500],
+    ["Пекинес", 3000],
+    ["Папильон", 3000],
+    ["Мопс", 2800],
+    ["Русская цветная болонка", 3000],
+    ["Шпиц 3–5 кг", 3300],
+    ["Мальтипу 3–6 кг", 3700],
+    ["Малый пудель 35–45 см в холке", 4500],
+    ["Чихуахуа короткошёрстный", 2200],
+    ["Шпиц до 3 кг", 3000],
+    ["Ши-тцу", 3500]
+  ],
+
+  medium: [
+    ["Бассет-хаунд", 4000],
+    ["Бигль", 3500],
+    ["Лабрадудль до 45 см", 4000],
+    ["Метис до 20 кг", "По договорённости"],
+    ["Питбуль / стафф", 3500],
+    ["Помски", 3800],
+    ["Русский спаниель", 4400],
+    ["Сиба-ину", 3500],
+    ["Шелти", 3700],
+    ["Эстонская гончая", 3400],
+    ["Французский бульдог", 3000],
+    ["Корги", 3500]
+  ],
+
+  large: [
+    ["Австралийская овчарка (аусси)", 4500],
+    ["Афганская борзая", 5300],
+    ["Белая швейцарская овчарка", 5500],
+    ["Бернский зенненхунд", 6000],
+    ["Бобтейл", 6500],
+    ["Бельгийская овчарка", 4100],
+    ["Бордер-колли", 4500],
+    ["Веймаранер", "Уточнить"],
+    ["Лабрадор", 4500],
+    ["Лабрадудль свыше 45 см", 5500],
+    ["Маламут", 6500],
+    ["Метис от 20 кг", "3 800–6 000 ₽"],
+    ["Голден-ретривер", 5500],
+    ["Ротвейлер", 4500],
+    ["Самоедская лайка", 5500],
+    ["Колли", 4600],
+    ["Хаски", 5500]
+  ],
+
+  cats: [
+    ["Вычёсывание короткошёрстной кошки", 2800],
+    ["Груминг мейн-куна", "Уточнить"]
+  ],
+
+  extra: [
+    ["Стрижка когтей — малые породы", 400],
+    ["Стрижка когтей — средние породы", 500],
+    ["Стрижка когтей — крупные породы", 600]
+  ]
+};
+
+const categories = {
+  small: "Малые породы · комплекс",
+  medium: "Средние породы · комплекс",
+  large: "Крупные породы · комплекс",
+  cats: "Кошки",
+  extra: "Дополнительная услуга"
+};
+
+let activeCategory = "small";
+let expanded = false;
+
+const search = document.getElementById("search");
+const list = document.getElementById("priceList");
+const moreButton = document.getElementById("showMore");
+const tabs = document.querySelectorAll(".tab");
+
+const normalize = value =>
+  value.toLowerCase()
+       .replaceAll("ё", "е")
+       .replace(/[\s\-–/]/g, "");
+
+function formatPrice(value) {
+  return typeof value === "number"
+    ? new Intl.NumberFormat("ru-RU").format(value) + " ₽"
+    : value;
+}
+
+function renderPrices() {
+  const query = normalize(search.value.trim());
+
+  let items = [];
+
+  if (query) {
+    Object.entries(prices).forEach(([category, rows]) => {
+      rows.forEach(([name, price]) => {
+        if (normalize(name).includes(query)) {
+          items.push({ name, price, category });
+        }
+      });
+    });
+  } else {
+    items = prices[activeCategory].map(([name, price]) => ({
+      name,
+      price,
+      category: activeCategory
+    }));
+  }
+
+  list.replaceChildren();
+
+  const visible = expanded || query
+    ? items
+    : items.slice(0, 7);
+
+  visible.forEach(item => {
+    const row = document.createElement("div");
+    row.className = "price-row";
+
+    const description = document.createElement("div");
+
+    const name = document.createElement("div");
+    name.className = "price-name";
+    name.textContent = item.name;
+
+    const category = document.createElement("div");
+    category.className = "price-category";
+    category.textContent = categories[item.category];
+
+    const value = document.createElement("div");
+    value.className = "price-value";
+    value.textContent = formatPrice(item.price);
+
+    const side = document.createElement("div");
+    side.className = "price-side";
+
+    const bookBtn = document.createElement("button");
+    bookBtn.type = "button";
+    bookBtn.className = "price-book-btn";
+    bookBtn.textContent = "Записаться";
+    bookBtn.addEventListener("click", () => {
+      const label = `${item.name} (${formatPrice(item.price)})`;
+      selectBookingService(label);
+      document.getElementById("booking").scrollIntoView({ behavior: "smooth" });
+      setTimeout(() => document.getElementById("clientName")?.focus({ preventScroll: true }), 450);
+    });
+
+    description.append(name, category);
+    side.append(value, bookBtn);
+    row.append(description, side);
+    list.append(row);
+  });
+
+  if (!items.length) {
+    const empty = document.createElement("div");
+    empty.className = "empty";
+    empty.append("Не нашли такую породу 🐾");
+
+    const lineBreak = document.createElement("br");
+    const call = document.createElement("a");
+
+    call.href = "tel:+79165458282";
+    call.className = "purple";
+    call.textContent = "Позвоните нам — уточним стоимость";
+
+    empty.append(lineBreak, call);
+    list.append(empty);
+  }
+
+  moreButton.hidden = items.length <= 7 || Boolean(query);
+
+  moreButton.textContent = expanded
+    ? "Свернуть список ↑"
+    : `Показать все цены (${items.length}) ↓`;
+}
+
+function setCategory(category) {
+  if (!prices[category]) return;
+
+  activeCategory = category;
+  expanded = false;
+  search.value = "";
+
+  tabs.forEach(tab => {
+    const selected = tab.dataset.tab === category;
+    tab.classList.toggle("active", selected);
+    tab.setAttribute("aria-pressed", selected);
+  });
+
+  renderPrices();
+}
+
+tabs.forEach(tab => {
+  tab.addEventListener("click", () => {
+    setCategory(tab.dataset.tab);
+  });
+});
+
+document.querySelectorAll("[data-category]").forEach(link => {
+  link.addEventListener("click", () => {
+    setCategory(link.dataset.category);
+  });
+});
+
+search.addEventListener("input", () => {
+  expanded = false;
+
+  tabs.forEach(tab => {
+    const selected =
+      !search.value.trim() && tab.dataset.tab === activeCategory;
+
+    tab.classList.toggle("active", selected);
+    tab.setAttribute("aria-pressed", selected);
+  });
+
+  renderPrices();
+});
+
+moreButton.addEventListener("click", () => {
+  expanded = !expanded;
+  renderPrices();
+
+  if (!expanded) {
+    document.querySelector(".price-box")
+      .scrollIntoView({ block: "start" });
+  }
+});
+
+/* Мобильное меню */
+
+const menuButton = document.getElementById("menuToggle");
+const navigation = document.getElementById("navigation");
+
+function closeMenu() {
+  navigation.classList.remove("show");
+  menuButton.textContent = "☰";
+  menuButton.setAttribute("aria-expanded", "false");
+  menuButton.setAttribute("aria-label", "Открыть меню");
+}
+
+menuButton.addEventListener("click", () => {
+  const isOpen = navigation.classList.toggle("show");
+
+  menuButton.textContent = isOpen ? "×" : "☰";
+  menuButton.setAttribute("aria-expanded", String(isOpen));
+  menuButton.setAttribute(
+    "aria-label",
+    isOpen ? "Закрыть меню" : "Открыть меню"
+  );
+});
+
+navigation.querySelectorAll("a").forEach(link => {
+  link.addEventListener("click", closeMenu);
+});
+
+document.addEventListener("keydown", event => {
+  if (event.key === "Escape") closeMenu();
+});
+
+/* Запись через WhatsApp */
+
+const WHATSAPP_PHONE = "79165458282";
+const bookingForm = document.getElementById("bookingForm");
+const bookingService = document.getElementById("bookingService");
+const bookingDate = document.getElementById("bookingDate");
+const bookingStatus = document.getElementById("bookingStatus");
+
+function getMoscowDate() {
+  const parts = new Intl.DateTimeFormat("en-CA", {
+    timeZone: "Europe/Moscow",
+    year: "numeric",
+    month: "2-digit",
+    day: "2-digit"
+  }).formatToParts(new Date());
+  const map = Object.fromEntries(parts.map(p => [p.type, p.value]));
+  return `${map.year}-${map.month}-${map.day}`;
+}
+
+function updateMinDate() {
+  if (bookingDate) bookingDate.min = getMoscowDate();
+}
+
+updateMinDate();
+setInterval(updateMinDate, 60000);
+
+function selectBookingService(serviceName) {
+  if (!bookingService) return;
+  let option = [...bookingService.options].find(o => o.value === serviceName);
+  if (!option) {
+    option = new Option(serviceName, serviceName);
+    bookingService.add(option);
+  }
+  bookingService.value = serviceName;
+}
+
+if (bookingForm) {
+  bookingForm.addEventListener("submit", event => {
+    event.preventDefault();
+    const name = document.getElementById("clientName").value.trim();
+    const phone = document.getElementById("clientPhone").value.trim();
+    const pet = document.getElementById("petInfo").value.trim();
+    const date = bookingDate.value;
+    const service = bookingService.value;
+    const comment = document.getElementById("bookingComment").value.trim();
+
+    const lines = [
+      "Здравствуйте! Хочу записаться в груминг-салон «Грейси Грум».",
+      `Имя: ${name}`,
+      `Телефон: ${phone}`,
+      `Услуга: ${service}`
+    ];
+    if (pet) lines.push(`Питомец: ${pet}`);
+    if (date) lines.push(`Желаемая дата: ${date}`);
+    if (comment) lines.push(`Комментарий: ${comment}`);
+
+    const url = `https://wa.me/${WHATSAPP_PHONE}?text=${encodeURIComponent(lines.join("\n"))}`;
+    window.open(url, "_blank", "noopener,noreferrer");
+
+    if (bookingStatus) {
+      bookingStatus.replaceChildren();
+      bookingStatus.append("Заявка готова! Если WhatsApp не открылся сам, ");
+      const fallback = document.createElement("a");
+      fallback.href = url;
+      fallback.target = "_blank";
+      fallback.rel = "noopener noreferrer";
+      fallback.textContent = "нажмите здесь";
+      bookingStatus.append(fallback, ".");
+      bookingStatus.hidden = false;
+    }
+  });
+}
+
+/* Автоматический год */
+
+document.getElementById("year").textContent =
+  new Date().getFullYear();
+
+renderPrices();
+</script>
+
+</body>
+</html>

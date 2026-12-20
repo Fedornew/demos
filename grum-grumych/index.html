@@ -1,0 +1,3094 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Грум Грумыч — груминг собак и кошек в Москве | Текстильщики</title>
+
+    <meta name="description" content="Груминг собак и кошек в Москве. Стрижка, тримминг, SPA и бережный уход за питомцами. Грум Грумыч, Волгоградский проспект, 32/5к2. Ежедневно с 10:00 до 22:00.">
+
+    <meta name="theme-color" content="#f8f7f2">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js"></script>
+
+    <style>
+        :root {
+            --bg: #f8f7f2;
+            --white: #ffffff;
+            --ink: #222039;
+            --muted: #777487;
+            --purple: #ad97ed;
+            --lavender: #e6ddff;
+            --lavender-light: #f1ecff;
+            --lime: #d0f56e;
+            --lime-dark: #bce64f;
+            --peach: #ffdfcc;
+            --line: #e7e4eb;
+            --radius: 32px;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 100px;
+        }
+
+        body {
+            font-family: 'Manrope', sans-serif;
+            background: var(--bg);
+            color: var(--ink);
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        button, input, select {
+            font: inherit;
+        }
+
+        button {
+            cursor: pointer;
+            border: none;
+            color: inherit;
+        }
+
+        img {
+            display: block;
+            width: 100%;
+            object-fit: cover;
+        }
+
+        svg {
+            flex-shrink: 0;
+        }
+
+        h1, h2, h3 {
+            font-family: 'Unbounded', sans-serif;
+        }
+
+        .container {
+            width: min(1280px, 90%);
+            margin-inline: auto;
+        }
+
+        .section {
+            padding: 100px 0;
+        }
+
+        .section-title {
+            font-size: clamp(30px, 4vw, 54px);
+            line-height: 1.17;
+            letter-spacing: -2px;
+            font-weight: 700;
+        }
+
+        .section-description {
+            color: var(--muted);
+            font-size: 18px;
+            line-height: 1.7;
+            max-width: 540px;
+            margin-top: 18px;
+        }
+
+        .eyebrow {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 12px;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            margin-bottom: 20px;
+        }
+
+        .eyebrow::before {
+            content: "";
+            width: 9px;
+            height: 9px;
+            background: var(--purple);
+            border-radius: 50%;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            padding: 19px 30px;
+            border-radius: 100px;
+            font-weight: 800;
+            font-size: 16px;
+            transition: .25s ease;
+            white-space: nowrap;
+        }
+
+        .btn:hover {
+            transform: translateY(-3px);
+        }
+
+        .btn-lime {
+            background: var(--lime);
+            color: var(--ink);
+        }
+
+        .btn-lime:hover {
+            background: var(--lime-dark);
+            box-shadow: 0 10px 26px #a6c94b40;
+        }
+
+        .btn-dark {
+            background: var(--ink);
+            color: white;
+        }
+
+        .btn-dark:hover {
+            background: #443d62;
+        }
+
+        .btn-white {
+            background: white;
+            color: var(--ink);
+        }
+
+        .btn-outline {
+            background: transparent;
+            border: 1.5px solid #28233d40;
+        }
+
+        .btn-outline:hover {
+            background: white;
+        }
+
+        /* HEADER */
+
+        header {
+            position: sticky;
+            top: 0;
+            background: #f8f7f2ed;
+            backdrop-filter: blur(16px);
+            z-index: 50;
+        }
+
+        .header-inner {
+            height: 92px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 24px;
+        }
+
+        .logo {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            font-family: 'Unbounded', sans-serif;
+            font-size: 19px;
+            line-height: 1.1;
+            font-weight: 800;
+            letter-spacing: -.8px;
+        }
+
+        .logo-icon {
+            width: 48px;
+            height: 48px;
+            border-radius: 17px;
+            display: grid;
+            place-items: center;
+            background: var(--purple);
+            transform: rotate(-9deg);
+        }
+
+        .logo-icon svg {
+            width: 29px;
+            height: 29px;
+        }
+
+        .nav {
+            display: flex;
+            align-items: center;
+            gap: 30px;
+        }
+
+        .nav a {
+            font-size: 14px;
+            font-weight: 700;
+            transition: .2s;
+        }
+
+        .nav a:hover {
+            color: #8965d9;
+        }
+
+        .header-actions {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .header-phone {
+            font-size: 15px;
+            font-weight: 800;
+            white-space: nowrap;
+        }
+
+        .header-actions .btn {
+            padding: 15px 23px;
+            font-size: 14px;
+        }
+
+        .menu-toggle {
+            background: transparent;
+            display: none;
+            padding: 8px;
+        }
+
+        /* HERO */
+
+        .hero {
+            position: relative;
+            background: var(--lavender);
+            border-radius: 44px;
+            min-height: 650px;
+            display: grid;
+            grid-template-columns: 1.08fr .92fr;
+            overflow: hidden;
+            isolation: isolate;
+        }
+
+        .hero-content {
+            padding: 80px 0 78px 65px;
+            position: relative;
+            z-index: 3;
+            align-self: center;
+        }
+
+        .location-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 10px 17px;
+            background: #ffffffa8;
+            border-radius: 50px;
+            font-size: 13px;
+            font-weight: 800;
+        }
+
+        .location-pill svg {
+            color: #8059c8;
+        }
+
+        .hero h1 {
+            font-size: clamp(42px, 5.15vw, 75px);
+            font-weight: 800;
+            line-height: 1.13;
+            letter-spacing: -3.8px;
+            margin: 28px 0 24px;
+        }
+
+        .hero h1 span {
+            color: #8057cf;
+            display: inline-block;
+            position: relative;
+        }
+
+        .hero h1 span::after {
+            content: "";
+            position: absolute;
+            width: 98%;
+            bottom: -4px;
+            left: 2%;
+            height: 10px;
+            border-top: 4px solid #956ee6;
+            border-radius: 50%;
+            transform: rotate(-2deg);
+        }
+
+        .hero-description {
+            max-width: 460px;
+            font-size: 19px;
+            line-height: 1.7;
+            color: #514c69;
+            font-weight: 500;
+        }
+
+        .hero-buttons {
+            margin-top: 34px;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .hero-schedule {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-top: 32px;
+            font-size: 14px;
+            font-weight: 700;
+        }
+
+        .status-dot {
+            width: 9px;
+            height: 9px;
+            border-radius: 50%;
+            background: #62a438;
+            box-shadow: 0 0 0 5px #62a43820;
+            margin-left: 5px;
+        }
+
+        .hero-visual {
+            position: relative;
+            min-height: 570px;
+        }
+
+        .hero-image {
+            position: absolute;
+            width: 92%;
+            height: 86%;
+            right: 6%;
+            bottom: 0;
+            border-radius: 48% 48% 0 0 / 40% 40% 0 0;
+            overflow: hidden;
+            background: #bea9f0;
+        }
+
+        .hero-image img {
+            height: 100%;
+            object-position: center 43%;
+            transition: transform .7s;
+        }
+
+        .hero-image:hover img {
+            transform: scale(1.04);
+        }
+
+        .hero-visual::before {
+            content: "";
+            position: absolute;
+            width: 500px;
+            height: 500px;
+            border: 2px dashed #a78bde;
+            border-radius: 50%;
+            top: 8%;
+            right: 3%;
+            opacity: .5;
+        }
+
+        .discount {
+            position: absolute;
+            z-index: 4;
+            width: 158px;
+            height: 158px;
+            background: var(--lime);
+            top: 45px;
+            right: 25px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            transform: rotate(10deg);
+            border-radius: 50%;
+            box-shadow: 0 12px 30px #302b4c15;
+        }
+
+        .discount strong {
+            font-family: 'Unbounded', sans-serif;
+            font-size: 36px;
+            letter-spacing: -2px;
+            font-weight: 800;
+        }
+
+        .discount span {
+            font-size: 13px;
+            font-weight: 800;
+            line-height: 1.35;
+        }
+
+        .hero-sticker {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            background: white;
+            border-radius: 22px;
+            padding: 17px 21px;
+            position: absolute;
+            bottom: 45px;
+            left: -15px;
+            z-index: 4;
+            box-shadow: 0 14px 40px #28233d20;
+            transform: rotate(-5deg);
+        }
+
+        .sticker-icon {
+            background: var(--peach);
+            width: 46px;
+            height: 46px;
+            display: grid;
+            place-items: center;
+            border-radius: 15px;
+        }
+
+        .hero-sticker strong {
+            display: block;
+            font-size: 15px;
+            font-weight: 800;
+        }
+
+        .hero-sticker small {
+            font-size: 12px;
+            color: var(--muted);
+        }
+
+        .hero-star {
+            position: absolute;
+            left: 6%;
+            top: 9%;
+            color: #9068de;
+            font-size: 76px;
+            line-height: 1;
+            transform: rotate(15deg);
+            z-index: 3;
+        }
+
+        /* BENEFITS */
+
+        .benefits {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 16px;
+            margin-top: 20px;
+        }
+
+        .benefit {
+            background: white;
+            padding: 29px 26px;
+            border-radius: 26px;
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            transition: .3s;
+        }
+
+        .benefit:hover {
+            transform: translateY(-5px);
+        }
+
+        .benefit-icon {
+            width: 49px;
+            height: 49px;
+            display: grid;
+            place-items: center;
+            border-radius: 17px;
+            margin-bottom: 21px;
+        }
+
+        .benefit:nth-child(1) .benefit-icon {
+            background: var(--lavender);
+        }
+
+        .benefit:nth-child(2) .benefit-icon {
+            background: #e2f8b1;
+        }
+
+        .benefit:nth-child(3) .benefit-icon {
+            background: var(--peach);
+        }
+
+        .benefit:nth-child(4) .benefit-icon {
+            background: #dceeff;
+        }
+
+        .benefit h3 {
+            font-size: 16px;
+            font-weight: 600;
+            line-height: 1.5;
+            letter-spacing: -.5px;
+            margin-bottom: 9px;
+        }
+
+        .benefit p {
+            font-size: 14px;
+            line-height: 1.65;
+            color: var(--muted);
+        }
+
+        /* SERVICES */
+
+        .services-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-end;
+            gap: 25px;
+            margin-bottom: 40px;
+        }
+
+        .price-note {
+            max-width: 285px;
+            font-size: 14px;
+            line-height: 1.7;
+            color: var(--muted);
+        }
+
+        .tabs {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+            margin-bottom: 26px;
+        }
+
+        .tab {
+            border-radius: 50px;
+            background: white;
+            padding: 15px 24px;
+            font-size: 15px;
+            font-weight: 800;
+            display: inline-flex;
+            align-items: center;
+            gap: 9px;
+            transition: .25s;
+        }
+
+        .tab:hover {
+            background: var(--lavender);
+        }
+
+        .tab.active {
+            background: var(--ink);
+            color: white;
+        }
+
+        .price-panel {
+            display: grid;
+            grid-template-columns: 1.5fr .7fr;
+            background: white;
+            border-radius: var(--radius);
+            padding: 42px;
+            gap: 50px;
+        }
+
+        .price-content h3 {
+            font-size: 23px;
+            margin-bottom: 17px;
+            font-weight: 600;
+            letter-spacing: -.8px;
+        }
+
+        .price-item {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 20px 0;
+            border-bottom: 1px solid var(--line);
+            gap: 20px;
+        }
+
+        .price-item:last-child {
+            border-bottom: none;
+        }
+
+        .price-name {
+            font-size: 17px;
+            font-weight: 800;
+            line-height: 1.45;
+        }
+
+        .price-desc {
+            color: var(--muted);
+            font-size: 13px;
+            line-height: 1.5;
+            margin-top: 5px;
+        }
+
+        .price-right {
+            display: flex;
+            align-items: center;
+            gap: 17px;
+            flex-shrink: 0;
+        }
+
+        .price-value {
+            font-weight: 800;
+            white-space: nowrap;
+            font-size: 19px;
+        }
+
+        .service-book {
+            display: grid;
+            place-items: center;
+            background: var(--lavender-light);
+            width: 39px;
+            height: 39px;
+            border-radius: 50%;
+            transition: .25s;
+        }
+
+        .service-book:hover {
+            background: var(--lime);
+            transform: rotate(-10deg);
+        }
+
+        .price-promo {
+            align-self: start;
+            position: sticky;
+            top: 115px;
+            background: var(--lavender);
+            border-radius: 25px;
+            padding: 29px;
+            overflow: hidden;
+        }
+
+        .price-promo h3 {
+            font-size: 24px;
+            line-height: 1.35;
+            margin-bottom: 14px;
+            letter-spacing: -.8px;
+        }
+
+        .price-promo p {
+            font-size: 15px;
+            line-height: 1.6;
+            margin-bottom: 24px;
+            color: #5b5276;
+        }
+
+        .price-promo .btn {
+            width: 100%;
+            font-size: 14px;
+            padding-inline: 15px;
+        }
+
+        .promo-photo {
+            height: 225px;
+            border-radius: 19px;
+            margin-bottom: 25px;
+            object-position: center;
+        }
+
+        /* ABOUT */
+
+        .about {
+            background: #e4dcfa;
+            border-radius: 40px;
+            padding: 55px;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            align-items: center;
+            gap: 65px;
+        }
+
+        .about-image {
+            height: 510px;
+            border-radius: 28px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .about-image img {
+            height: 100%;
+            object-position: center;
+        }
+
+        .about-text p {
+            margin: 22px 0;
+            font-size: 17px;
+            line-height: 1.8;
+            color: #514b65;
+        }
+
+        .check-list {
+            display: grid;
+            gap: 16px;
+            margin: 28px 0 32px;
+            list-style: none;
+        }
+
+        .check-list li {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            font-size: 16px;
+            font-weight: 700;
+        }
+
+        .check {
+            display: grid;
+            place-items: center;
+            width: 26px;
+            height: 26px;
+            background: var(--lime);
+            border-radius: 50%;
+            flex-shrink: 0;
+        }
+
+        /* GALLERY */
+
+        .gallery-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-end;
+            gap: 25px;
+            margin-bottom: 40px;
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 16px;
+        }
+
+        .gallery-card {
+            height: 350px;
+            border-radius: 28px;
+            position: relative;
+            overflow: hidden;
+            background: var(--lavender);
+        }
+
+        .gallery-card:nth-child(even) {
+            margin-top: 35px;
+        }
+
+        .gallery-card img {
+            height: 100%;
+            transition: .5s;
+        }
+
+        .gallery-card:hover img {
+            transform: scale(1.08);
+        }
+
+        .gallery-label {
+            position: absolute;
+            bottom: 16px;
+            left: 16px;
+            padding: 10px 16px;
+            border-radius: 50px;
+            background: #ffffffef;
+            font-size: 13px;
+            font-weight: 800;
+        }
+
+        /* CTA */
+
+        .cta {
+            background: var(--lime);
+            border-radius: 36px;
+            padding: 58px 65px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            position: relative;
+            overflow: hidden;
+            gap: 35px;
+        }
+
+        .cta h2 {
+            font-size: clamp(29px, 3.5vw, 46px);
+            letter-spacing: -1.8px;
+            line-height: 1.25;
+            position: relative;
+            z-index: 1;
+        }
+
+        .cta p {
+            margin-top: 12px;
+            font-size: 17px;
+            font-weight: 600;
+            line-height: 1.6;
+            position: relative;
+            z-index: 1;
+        }
+
+        .cta .btn {
+            position: relative;
+            z-index: 2;
+        }
+
+        .cta-paw {
+            position: absolute;
+            right: 22%;
+            top: -30px;
+            width: 240px;
+            height: 240px;
+            opacity: .07;
+            transform: rotate(20deg);
+        }
+
+        /* FAQ */
+
+        .faq {
+            display: grid;
+            grid-template-columns: .9fr 1.1fr;
+            gap: 80px;
+        }
+
+        .faq-contact {
+            margin-top: 30px;
+        }
+
+        details {
+            border-bottom: 1px solid #dad7e1;
+        }
+
+        summary {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            list-style: none;
+            cursor: pointer;
+            padding: 24px 0;
+            font-size: 18px;
+            font-weight: 800;
+            gap: 16px;
+        }
+
+        summary::-webkit-details-marker {
+            display: none;
+        }
+
+        summary::after {
+            content: "+";
+            width: 38px;
+            height: 38px;
+            flex-shrink: 0;
+            display: grid;
+            place-items: center;
+            background: var(--lavender);
+            border-radius: 50%;
+            font-size: 24px;
+            font-weight: 500;
+            transition: .25s;
+        }
+
+        details[open] summary::after {
+            transform: rotate(45deg);
+            background: var(--lime);
+        }
+
+        details p {
+            font-size: 16px;
+            line-height: 1.75;
+            color: var(--muted);
+            padding-bottom: 25px;
+            max-width: 95%;
+        }
+
+        /* CONTACTS */
+
+        .contacts {
+            display: grid;
+            grid-template-columns: .8fr 1.2fr;
+            background: white;
+            border-radius: 38px;
+            padding: 16px;
+            gap: 16px;
+        }
+
+        .contact-content {
+            padding: 38px;
+        }
+
+        .contact-content .section-title {
+            margin-bottom: 35px;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 16px;
+            margin-bottom: 26px;
+        }
+
+        .contact-icon {
+            width: 46px;
+            height: 46px;
+            display: grid;
+            place-items: center;
+            flex-shrink: 0;
+            border-radius: 15px;
+            background: var(--lavender-light);
+        }
+
+        .contact-item small {
+            color: var(--muted);
+            font-size: 13px;
+            display: block;
+            margin: 0 0 5px;
+        }
+
+        .contact-item p,
+        .contact-item a {
+            font-size: 17px;
+            font-weight: 800;
+            line-height: 1.55;
+        }
+
+        .contact-item a:hover {
+            color: #8057cf;
+        }
+
+        .contact-buttons {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 32px;
+        }
+
+        .contact-buttons .btn {
+            padding: 16px 22px;
+            font-size: 14px;
+        }
+
+        .map {
+            min-height: 480px;
+            background: var(--lavender);
+            border-radius: 27px;
+            overflow: hidden;
+        }
+
+        .map iframe {
+            width: 100%;
+            height: 100%;
+            min-height: 480px;
+            display: block;
+            border: none;
+        }
+
+        /* FOOTER */
+
+        footer {
+            padding: 55px 0 35px;
+        }
+
+        .footer-top {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 25px;
+            flex-wrap: wrap;
+        }
+
+        .footer-links {
+            display: flex;
+            gap: 25px;
+            flex-wrap: wrap;
+            font-size: 14px;
+            font-weight: 700;
+        }
+
+        .footer-bottom {
+            margin-top: 35px;
+            padding-top: 25px;
+            border-top: 1px solid var(--line);
+            display: flex;
+            justify-content: space-between;
+            gap: 15px;
+            font-size: 13px;
+            color: var(--muted);
+        }
+
+        .socials {
+            display: flex;
+            gap: 10px;
+        }
+
+        .social {
+            width: 45px;
+            height: 45px;
+            display: grid;
+            place-items: center;
+            background: var(--lavender);
+            border-radius: 50%;
+            transition: .25s;
+        }
+
+        .social:hover {
+            background: var(--lime);
+        }
+
+        /* MODAL */
+
+        dialog {
+            margin: auto;
+            width: min(490px, 92%);
+            max-height: 90dvh;
+            border: none;
+            border-radius: 30px;
+            background: white;
+            color: var(--ink);
+            padding: 35px;
+            overflow-y: auto;
+        }
+
+        dialog::backdrop {
+            background: #1c183b80;
+            backdrop-filter: blur(6px);
+        }
+
+        .modal-close {
+            position: absolute;
+            right: 20px;
+            top: 20px;
+            background: var(--lavender-light);
+            width: 38px;
+            height: 38px;
+            border-radius: 50%;
+            display: grid;
+            place-items: center;
+        }
+
+        .modal-icon {
+            width: 54px;
+            height: 54px;
+            border-radius: 18px;
+            background: var(--lime);
+            display: grid;
+            place-items: center;
+            margin-bottom: 22px;
+        }
+
+        dialog h2 {
+            font-size: 26px;
+            line-height: 1.3;
+            letter-spacing: -1px;
+        }
+
+        dialog > p {
+            color: var(--muted);
+            line-height: 1.6;
+            margin: 12px 0 23px;
+            font-size: 14px;
+        }
+
+        .form-group {
+            margin-bottom: 16px;
+        }
+
+        .form-group label {
+            display: block;
+            font-size: 14px;
+            font-weight: 800;
+            margin-bottom: 7px;
+        }
+
+        .form-group input,
+        .form-group select {
+            width: 100%;
+            height: 52px;
+            border: 1px solid #dedbe9;
+            background: #faf9fc;
+            border-radius: 14px;
+            padding: 0 15px;
+            font-size: 16px;
+            color: var(--ink);
+            outline: none;
+        }
+
+        .form-group input:focus,
+        .form-group select:focus {
+            border-color: var(--purple);
+        }
+
+        dialog .btn {
+            width: 100%;
+            margin-top: 6px;
+        }
+
+        .form-note {
+            font-size: 12px;
+            color: var(--muted);
+            text-align: center;
+            margin-top: 15px;
+            line-height: 1.55;
+        }
+
+        .mobile-bar {
+            display: none;
+        }
+
+        /* ANIMATIONS */
+
+        @keyframes fadeUp {
+            from {
+                opacity: 0;
+                transform: translateY(24px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .hero-content {
+            animation: fadeUp .7s ease both;
+        }
+
+        .price-content {
+            animation: fadeUp .35s ease both;
+        }
+
+        /* TABLETS */
+
+        @media (max-width: 1100px) {
+            .nav {
+                gap: 17px;
+            }
+
+            .header-phone {
+                display: none;
+            }
+
+            .hero-content {
+                padding-left: 40px;
+            }
+
+            .hero h1 {
+                letter-spacing: -2.5px;
+            }
+
+            .hero {
+                min-height: 570px;
+            }
+
+            .hero-buttons .btn {
+                padding: 17px 21px;
+                font-size: 14px;
+            }
+
+            .price-panel {
+                gap: 30px;
+                padding: 30px;
+            }
+
+            .about {
+                gap: 35px;
+                padding: 35px;
+            }
+
+            .gallery-card {
+                height: 290px;
+            }
+
+            .contact-content {
+                padding: 25px;
+            }
+
+            .faq {
+                gap: 45px;
+            }
+        }
+
+        @media (max-width: 900px) {
+            .nav {
+                display: none;
+                position: absolute;
+                left: 0;
+                right: 0;
+                top: 75px;
+                background: var(--bg);
+                flex-direction: column;
+                align-items: stretch;
+                padding: 20px 5% 30px;
+                gap: 0;
+                box-shadow: 0 15px 25px #22203910;
+                border-radius: 0 0 25px 25px;
+            }
+
+            .nav.open {
+                display: flex;
+            }
+
+            .nav a {
+                padding: 16px 0;
+                font-size: 17px;
+                border-bottom: 1px solid var(--line);
+            }
+
+            .menu-toggle {
+                display: grid;
+                place-items: center;
+            }
+
+            .header-inner {
+                height: 75px;
+            }
+
+            .header-actions {
+                margin-left: auto;
+            }
+
+            .hero {
+                grid-template-columns: 1fr;
+            }
+
+            .hero-content {
+                padding: 50px 40px 20px;
+            }
+
+            .hero h1 {
+                font-size: clamp(45px, 7vw, 65px);
+            }
+
+            .hero-description {
+                max-width: 550px;
+            }
+
+            .hero-visual {
+                min-height: 500px;
+            }
+
+            .hero-image {
+                height: 95%;
+                max-width: 550px;
+                left: 50%;
+                transform: translateX(-50%);
+            }
+
+            .hero-visual::before {
+                left: 50%;
+                transform: translateX(-50%);
+            }
+
+            .hero-sticker {
+                left: 25px;
+            }
+
+            .discount {
+                right: 10%;
+                top: 20px;
+            }
+
+            .hero-star {
+                left: 14%;
+            }
+
+            .benefits {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .section {
+                padding: 75px 0;
+            }
+
+            .price-panel {
+                grid-template-columns: 1fr;
+            }
+
+            .price-promo {
+                position: static;
+            }
+
+            .promo-photo {
+                height: 270px;
+            }
+
+            .about {
+                grid-template-columns: 1fr;
+            }
+
+            .about-image {
+                height: 400px;
+            }
+
+            .gallery-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .gallery-card {
+                height: 380px;
+            }
+
+            .gallery-card:nth-child(even) {
+                margin-top: 0;
+            }
+
+            .cta {
+                flex-direction: column;
+                align-items: flex-start;
+                padding: 45px;
+            }
+
+            .faq,
+            .contacts {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        /* MOBILE */
+
+        @media (max-width: 600px) {
+            body {
+                padding-bottom: 75px;
+            }
+
+            .container {
+                width: 92%;
+            }
+
+            .header-inner {
+                gap: 10px;
+                height: 70px;
+            }
+
+            .logo {
+                font-size: 16px;
+                gap: 8px;
+            }
+
+            .logo-icon {
+                width: 40px;
+                height: 40px;
+                border-radius: 14px;
+            }
+
+            .logo-icon svg {
+                width: 24px;
+            }
+
+            .header-actions {
+                gap: 8px;
+            }
+
+            .header-actions .btn {
+                padding: 12px 16px;
+                font-size: 12px;
+            }
+
+            .menu-toggle {
+                padding: 4px;
+            }
+
+            .nav {
+                top: 70px;
+            }
+
+            .hero {
+                border-radius: 28px;
+            }
+
+            .hero-content {
+                padding: 30px 21px 0;
+            }
+
+            .location-pill {
+                font-size: 11px;
+                padding: 8px 12px;
+            }
+
+            .hero h1 {
+                font-size: clamp(32px, 8.8vw, 47px);
+                letter-spacing: -1.8px;
+                margin: 22px 0;
+            }
+
+            .hero-description {
+                font-size: 15px;
+            }
+
+            .hero-buttons {
+                margin-top: 24px;
+                gap: 9px;
+            }
+
+            .hero-buttons .btn {
+                padding: 15px 17px;
+                font-size: 13px;
+                gap: 6px;
+            }
+
+            .hero-buttons .btn svg {
+                width: 17px;
+            }
+
+            .hero-schedule {
+                margin-top: 23px;
+                font-size: 12px;
+            }
+
+            .hero-visual {
+                min-height: 350px;
+                margin-top: 10px;
+            }
+
+            .hero-image {
+                height: 88%;
+                width: 90%;
+            }
+
+            .hero-visual::before {
+                width: 310px;
+                height: 310px;
+            }
+
+            .discount {
+                width: 108px;
+                height: 108px;
+                right: 10px;
+            }
+
+            .discount strong {
+                font-size: 25px;
+                letter-spacing: -1px;
+            }
+
+            .discount span {
+                font-size: 10px;
+            }
+
+            .hero-star {
+                font-size: 50px;
+                top: 15px;
+            }
+
+            .hero-sticker {
+                padding: 12px;
+                bottom: 22px;
+                left: 12px;
+                gap: 8px;
+                border-radius: 16px;
+            }
+
+            .hero-sticker strong {
+                font-size: 12px;
+            }
+
+            .hero-sticker small {
+                font-size: 10px;
+            }
+
+            .sticker-icon {
+                width: 34px;
+                height: 34px;
+                border-radius: 10px;
+            }
+
+            .sticker-icon svg {
+                width: 18px;
+            }
+
+            .benefits {
+                margin-top: 12px;
+                gap: 10px;
+            }
+
+            .benefit {
+                padding: 17px 13px;
+                border-radius: 20px;
+            }
+
+            .benefit-icon {
+                width: 40px;
+                height: 40px;
+                border-radius: 13px;
+                margin-bottom: 13px;
+            }
+
+            .benefit-icon svg {
+                width: 21px;
+            }
+
+            .benefit h3 {
+                font-size: 12px;
+                line-height: 1.5;
+            }
+
+            .benefit p {
+                font-size: 12px;
+            }
+
+            .section {
+                padding: 62px 0;
+            }
+
+            .section-title {
+                font-size: 29px;
+                letter-spacing: -1px;
+            }
+
+            .section-description {
+                font-size: 15px;
+            }
+
+            .services-header,
+            .gallery-header {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 15px;
+                margin-bottom: 25px;
+            }
+
+            .price-note {
+                max-width: 100%;
+                font-size: 13px;
+            }
+
+            .tabs {
+                gap: 7px;
+                flex-wrap: nowrap;
+                overflow-x: auto;
+                padding-bottom: 8px;
+                scrollbar-width: none;
+                margin-bottom: 15px;
+            }
+
+            .tabs::-webkit-scrollbar {
+                display: none;
+            }
+
+            .tab {
+                flex-shrink: 0;
+                font-size: 13px;
+                padding: 13px 17px;
+            }
+
+            .price-panel {
+                padding: 19px;
+                border-radius: 24px;
+                gap: 20px;
+            }
+
+            .price-content h3 {
+                font-size: 18px;
+                margin-bottom: 7px;
+            }
+
+            .price-item {
+                gap: 10px;
+                padding: 17px 0;
+            }
+
+            .price-name {
+                font-size: 14px;
+            }
+
+            .price-desc {
+                font-size: 12px;
+            }
+
+            .price-value {
+                font-size: 15px;
+            }
+
+            .price-right {
+                gap: 7px;
+            }
+
+            .service-book {
+                width: 29px;
+                height: 29px;
+            }
+
+            .service-book svg {
+                width: 15px;
+            }
+
+            .price-promo {
+                padding: 20px;
+                border-radius: 20px;
+            }
+
+            .price-promo h3 {
+                font-size: 21px;
+            }
+
+            .promo-photo {
+                height: 190px;
+            }
+
+            .about {
+                border-radius: 26px;
+                padding: 20px;
+                gap: 27px;
+            }
+
+            .about-image {
+                height: 300px;
+                border-radius: 19px;
+            }
+
+            .about-text p,
+            .check-list li {
+                font-size: 14px;
+            }
+
+            .gallery-grid {
+                gap: 10px;
+            }
+
+            .gallery-card {
+                height: 225px;
+                border-radius: 19px;
+            }
+
+            .gallery-label {
+                font-size: 10px;
+                padding: 8px 10px;
+                left: 8px;
+                bottom: 8px;
+            }
+
+            .gallery-header .btn {
+                padding: 14px 19px;
+                font-size: 14px;
+            }
+
+            .cta {
+                padding: 29px 22px;
+                border-radius: 25px;
+                gap: 25px;
+            }
+
+            .cta h2 {
+                font-size: 26px;
+                letter-spacing: -1px;
+            }
+
+            .cta p {
+                font-size: 14px;
+            }
+
+            .cta .btn {
+                width: 100%;
+            }
+
+            .cta-paw {
+                right: -30px;
+            }
+
+            .faq {
+                gap: 25px;
+            }
+
+            summary {
+                font-size: 15px;
+                padding: 20px 0;
+            }
+
+            summary::after {
+                width: 33px;
+                height: 33px;
+            }
+
+            details p {
+                font-size: 14px;
+            }
+
+            .contacts {
+                padding: 10px;
+                border-radius: 26px;
+            }
+
+            .contact-content {
+                padding: 17px;
+            }
+
+            .contact-item p,
+            .contact-item a {
+                font-size: 15px;
+            }
+
+            .map,
+            .map iframe {
+                min-height: 340px;
+                border-radius: 20px;
+            }
+
+            .contact-buttons .btn {
+                width: 100%;
+            }
+
+            .footer-top {
+                align-items: flex-start;
+            }
+
+            .footer-links {
+                width: 100%;
+                gap: 15px;
+                order: 3;
+            }
+
+            .footer-bottom {
+                flex-direction: column;
+                font-size: 12px;
+            }
+
+            .mobile-bar {
+                position: fixed;
+                bottom: 0;
+                left: 0;
+                right: 0;
+                z-index: 45;
+                display: flex;
+                gap: 10px;
+                padding: 10px 4%;
+                padding-bottom: max(10px, env(safe-area-inset-bottom));
+                background: #fffffff2;
+                backdrop-filter: blur(12px);
+                box-shadow: 0 -5px 25px #24203b0e;
+            }
+
+            .mobile-bar .btn {
+                flex: 1;
+                padding: 15px;
+                font-size: 15px;
+            }
+
+            .mobile-phone {
+                width: 53px;
+                height: 53px;
+                border-radius: 50%;
+                background: var(--lavender);
+                display: grid;
+                place-items: center;
+            }
+
+            dialog {
+                padding: 25px 20px;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            * {
+                animation: none !important;
+                transition: none !important;
+                scroll-behavior: auto !important;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- ШАПКА -->
+
+    <header>
+        <div class="container header-inner">
+            <a href="#home" class="logo">
+                <span class="logo-icon">
+                    <i data-lucide="paw-print"></i>
+                </span>
+                <span>Грум<br>Грумыч</span>
+            </a>
+
+            <nav class="nav" id="navigation">
+                <a href="#services">Услуги и цены</a>
+                <a href="#about">О салоне</a>
+                <a href="#gallery">Фото</a>
+                <a href="#faq">Вопросы</a>
+                <a href="#contacts">Контакты</a>
+            </nav>
+
+            <div class="header-actions">
+                <a class="header-phone" href="tel:+79957829982">
+                    +7 (995) 782-99-82
+                </a>
+
+                <button class="btn btn-dark" onclick="openBooking()">
+                    Записаться
+                </button>
+
+                <button
+                    class="menu-toggle"
+                    id="menuToggle"
+                    aria-label="Открыть меню"
+                    aria-expanded="false"
+                    aria-controls="navigation">
+                    <i data-lucide="menu"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main id="home">
+
+        <!-- ПЕРВЫЙ ЭКРАН -->
+
+        <div class="container">
+            <section class="hero">
+
+                <div class="hero-content">
+
+                    <div class="location-pill">
+                        <i data-lucide="map-pin" size="16"></i>
+                        Москва · м. Текстильщики
+                    </div>
+
+                    <h1>
+                        Красивые<br>
+                        лапки —<br>
+                        <span>счастливые</span><br>
+                        хвостики!
+                    </h1>
+
+                    <p class="hero-description">
+                        Бережный груминг для собак и кошек.
+                        Стрижём, купаем и заботимся о вашем
+                        питомце с любовью.
+                    </p>
+
+                    <div class="hero-buttons">
+                        <button
+                            class="btn btn-lime"
+                            onclick="openBooking()">
+                            Записать питомца
+                            <i data-lucide="arrow-up-right" size="21"></i>
+                        </button>
+
+                        <a href="#services" class="btn btn-outline">
+                            Услуги и цены
+                        </a>
+                    </div>
+
+                    <div class="hero-schedule">
+                        <span class="status-dot"></span>
+                        Ежедневно с 10:00 до 22:00
+                    </div>
+
+                </div>
+
+                <div class="hero-visual">
+                    <div class="hero-star">✦</div>
+
+                    <div class="hero-image">
+                        <img
+                            src="https://images.unsplash.com/photo-1587300003388-59208cc962cb?auto=format&fit=crop&w=1100&q=85"
+                            alt="Счастливая собака с ухоженной шерстью"
+                            fetchpriority="high">
+                    </div>
+
+                    <div class="discount">
+                        <strong>−15%</strong>
+                        <span>на первый<br>визит</span>
+                    </div>
+
+                    <div class="hero-sticker">
+                        <div class="sticker-icon">
+                            <i data-lucide="heart"></i>
+                        </div>
+                        <div>
+                            <strong>С заботой о каждом</strong>
+                            <small>Даже о самых робких</small>
+                        </div>
+                    </div>
+                </div>
+
+            </section>
+
+            <!-- ПРЕИМУЩЕСТВА -->
+
+            <div class="benefits">
+
+                <article class="benefit">
+                    <div class="benefit-icon">
+                        <i data-lucide="heart"></i>
+                    </div>
+                    <h3>Бережный подход</h3>
+                    <p>
+                        Учитываем характер питомца и даём время привыкнуть
+                        к новой обстановке.
+                    </p>
+                </article>
+
+                <article class="benefit">
+                    <div class="benefit-icon">
+                        <i data-lucide="scissors"></i>
+                    </div>
+                    <h3>Всё в одном месте</h3>
+                    <p>
+                        От стрижки когтей до полного комплекса ухода
+                        и SPA-процедур.
+                    </p>
+                </article>
+
+                <article class="benefit">
+                    <div class="benefit-icon">
+                        <i data-lucide="calendar-heart"></i>
+                    </div>
+                    <h3>Запись день в день</h3>
+                    <p>
+                        Подберём удобное время на сегодня при наличии
+                        свободных окошек.
+                    </p>
+                </article>
+
+                <article class="benefit">
+                    <div class="benefit-icon">
+                        <i data-lucide="clock-3"></i>
+                    </div>
+                    <h3>Работаем до 22:00</h3>
+                    <p>
+                        Без выходных. Удобно заглянуть после работы
+                        или в выходной день.
+                    </p>
+                </article>
+
+            </div>
+        </div>
+
+        <!-- УСЛУГИ -->
+
+        <section class="section" id="services">
+            <div class="container">
+
+                <div class="services-header">
+
+                    <div>
+                        <div class="eyebrow">Прайс-лист</div>
+
+                        <h2 class="section-title">
+                            Что будем делать?
+                        </h2>
+
+                        <p class="section-description">
+                            Выберите услугу для своего любимца.
+                            А если сомневаетесь — мы поможем подобрать уход.
+                        </p>
+                    </div>
+
+                    <p class="price-note">
+                        Итоговая стоимость зависит от породы,
+                        размера питомца и состояния шерсти.
+                        Уточняйте актуальную цену при записи.
+                    </p>
+
+                </div>
+
+                <div class="tabs" id="tabs">
+
+                    <button class="tab active" data-category="dogs">
+                        <i data-lucide="dog" size="20"></i>
+                        Собаки
+                    </button>
+
+                    <button class="tab" data-category="cats">
+                        <i data-lucide="cat" size="20"></i>
+                        Кошки
+                    </button>
+
+                    <button class="tab" data-category="extra">
+                        <i data-lucide="scissors" size="19"></i>
+                        Доп. уход
+                    </button>
+
+                    <button class="tab" data-category="spa">
+                        <i data-lucide="sparkles" size="19"></i>
+                        SPA
+                    </button>
+
+                    <button class="tab" data-category="puppies">
+                        <i data-lucide="paw-print" size="19"></i>
+                        Щенки
+                    </button>
+
+                    <button class="tab" data-category="other">
+                        <i data-lucide="plus" size="19"></i>
+                        Другие услуги
+                    </button>
+
+                </div>
+
+                <div class="price-panel">
+
+                    <div id="priceContent" aria-live="polite"></div>
+
+                    <aside class="price-promo">
+
+                        <img
+                            class="promo-photo"
+                            id="promoImage"
+                            src="https://images.unsplash.com/photo-1552053831-71594a27632d?auto=format&fit=crop&w=700&q=80"
+                            alt="Пушистый питомец"
+                            loading="lazy">
+
+                        <h3>
+                            Знакомимся<br>
+                            со скидкой 15%
+                        </h3>
+
+                        <p>
+                            Впервые у нас? Расскажите о своём питомце
+                            при записи и уточните условия скидки
+                            на первый визит.
+                        </p>
+
+                        <button class="btn btn-lime" onclick="openBooking()">
+                            Хочу знакомиться
+                            <i data-lucide="arrow-up-right" size="19"></i>
+                        </button>
+
+                    </aside>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- О САЛОНЕ -->
+
+        <section class="container about" id="about">
+
+            <div class="about-image">
+                <img
+                    src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?auto=format&fit=crop&w=1000&q=85"
+                    alt="Собаки на прогулке"
+                    loading="lazy">
+            </div>
+
+            <div class="about-text">
+
+                <div class="eyebrow">О нас</div>
+
+                <h2 class="section-title">
+                    Здесь любят<br>
+                    мокрые носы
+                </h2>
+
+                <p>
+                    «Грум Грумыч» — место, где забота о питомце
+                    начинается со знакомства. Нам важно, чтобы ваш
+                    хвостик чувствовал себя спокойно и комфортно.
+                </p>
+
+                <p>
+                    Подберём подходящий уход, обсудим пожелания
+                    к стрижке и поможем поддерживать красоту
+                    питомца между визитами.
+                </p>
+
+                <ul class="check-list">
+                    <li>
+                        <span class="check">
+                            <i data-lucide="check" size="16"></i>
+                        </span>
+                        Уход за собаками и кошками
+                    </li>
+
+                    <li>
+                        <span class="check">
+                            <i data-lucide="check" size="16"></i>
+                        </span>
+                        Мягкое знакомство щенков с грумингом
+                    </li>
+
+                    <li>
+                        <span class="check">
+                            <i data-lucide="check" size="16"></i>
+                        </span>
+                        Стрижки с учётом особенностей породы
+                    </li>
+                </ul>
+
+                <a href="#contacts" class="btn btn-dark">
+                    Как нас найти
+                    <i data-lucide="map-pin" size="20"></i>
+                </a>
+
+            </div>
+
+        </section>
+
+        <!-- ГАЛЕРЕЯ -->
+
+        <section class="section" id="gallery">
+            <div class="container">
+
+                <div class="gallery-header">
+                    <div>
+                        <div class="eyebrow">Для вдохновения</div>
+
+                        <h2 class="section-title">
+                            Сплошное умиление
+                        </h2>
+
+                        <p class="section-description">
+                            Пушистые, кудрявые, короткошёрстные —
+                            каждому нужен свой особенный уход.
+                        </p>
+                    </div>
+
+                    <a
+                        class="btn btn-outline"
+                        href="https://yandex.ru/maps/org/grum_grumych/115502392451/gallery/"
+                        target="_blank"
+                        rel="noopener">
+                        Фото салона на Яндексе
+                        <i data-lucide="arrow-up-right" size="19"></i>
+                    </a>
+                </div>
+
+                <div class="gallery-grid">
+
+                    <article class="gallery-card">
+                        <img
+                            src="https://images.unsplash.com/photo-1558788353-f76d92427f16?auto=format&fit=crop&w=650&q=80"
+                            loading="lazy"
+                            alt="Собака с ухоженной шерстью">
+
+                        <span class="gallery-label">
+                            Уход за шерстью
+                        </span>
+                    </article>
+
+                    <article class="gallery-card">
+                        <img
+                            src="https://images.unsplash.com/photo-1573865526739-10659fec78a5?auto=format&fit=crop&w=650&q=80"
+                            loading="lazy"
+                            alt="Рыжий кот">
+
+                        <span class="gallery-label">
+                            Груминг кошек
+                        </span>
+                    </article>
+
+                    <article class="gallery-card">
+                        <img
+                            src="https://images.unsplash.com/photo-1583511655857-d19b40a7a54e?auto=format&fit=crop&w=650&q=80"
+                            loading="lazy"
+                            alt="Собака крупным планом">
+
+                        <span class="gallery-label">
+                            Гигиенический уход
+                        </span>
+                    </article>
+
+                    <article class="gallery-card">
+                        <img
+                            src="https://images.unsplash.com/photo-1537151625747-768eb6cf92b2?auto=format&fit=crop&w=650&q=80"
+                            loading="lazy"
+                            alt="Маленькая собака">
+
+                        <span class="gallery-label">
+                            Первый груминг
+                        </span>
+                    </article>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ПРИЗЫВ К ЗАПИСИ -->
+
+        <section class="container cta">
+
+            <i data-lucide="paw-print" class="cta-paw"></i>
+
+            <div>
+                <h2>
+                    Пора наводить<br>
+                    красоту?
+                </h2>
+
+                <p>
+                    Дарим скидку 15% на первое знакомство.
+                </p>
+            </div>
+
+            <button class="btn btn-dark" onclick="openBooking()">
+                Записать хвостика
+                <i data-lucide="arrow-up-right"></i>
+            </button>
+
+        </section>
+
+        <!-- ВОПРОСЫ -->
+
+        <section class="section" id="faq">
+            <div class="container faq">
+
+                <div>
+                    <div class="eyebrow">FAQ</div>
+
+                    <h2 class="section-title">
+                        Хвостатые<br>
+                        вопросы
+                    </h2>
+
+                    <p class="section-description">
+                        Собрали ответы на вопросы, которые могут
+                        возникнуть перед первым визитом.
+                    </p>
+
+                    <div class="faq-contact">
+                        <a
+                            href="https://wa.me/79957829982"
+                            target="_blank"
+                            rel="noopener"
+                            class="btn btn-outline">
+
+                            Задать свой вопрос
+                            <i data-lucide="message-circle" size="20"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div>
+
+                    <details open>
+                        <summary>
+                            Сколько времени занимает груминг?
+                        </summary>
+
+                        <p>
+                            Продолжительность зависит от размера питомца,
+                            состояния шерсти и выбранных процедур.
+                            Расскажите нам о своём любимце при записи,
+                            и мы сориентируем вас по времени.
+                        </p>
+                    </details>
+
+                    <details>
+                        <summary>
+                            Как подготовить собаку к визиту?
+                        </summary>
+
+                        <p>
+                            Перед посещением желательно хорошо выгулять
+                            питомца. Если у собаки есть особенности
+                            здоровья, аллергии или страх перед определёнными
+                            процедурами, заранее сообщите об этом мастеру.
+                        </p>
+                    </details>
+
+                    <details>
+                        <summary>
+                            А если питомец боится стрижки?
+                        </summary>
+
+                        <p>
+                            Предупредите нас об этом при записи.
+                            Для щенков предусмотрена специальная услуга
+                            мягкого приучения к грумингу. Для взрослых
+                            питомцев обсудим подходящий формат знакомства.
+                        </p>
+                    </details>
+
+                    <details>
+                        <summary>
+                            Можно записаться на сегодня?
+                        </summary>
+
+                        <p>
+                            Да, при наличии свободного времени.
+                            Мы работаем ежедневно с 10:00 до 22:00.
+                            Позвоните или напишите нам, чтобы узнать
+                            о ближайших свободных окошках.
+                        </p>
+                    </details>
+
+                    <details>
+                        <summary>
+                            Вы принимаете кошек?
+                        </summary>
+
+                        <p>
+                            Да! Для кошек есть комплексный груминг,
+                            удаление колтунов, стрижка когтей,
+                            чистка зубов и экспресс-уход за глазами
+                            и ушами.
+                        </p>
+                    </details>
+
+                    <details>
+                        <summary>
+                            От чего зависит стоимость?
+                        </summary>
+
+                        <p>
+                            На стоимость могут влиять размер и порода
+                            питомца, длина и состояние шерсти,
+                            наличие колтунов и дополнительные процедуры.
+                            Уточните итоговую стоимость перед визитом.
+                        </p>
+                    </details>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- КОНТАКТЫ -->
+
+        <section class="container contacts" id="contacts">
+
+            <div class="contact-content">
+
+                <div class="eyebrow">Контакты</div>
+
+                <h2 class="section-title">
+                    Ждём в гости!
+                </h2>
+
+                <div class="contact-item">
+                    <div class="contact-icon">
+                        <i data-lucide="map-pin"></i>
+                    </div>
+
+                    <div>
+                        <small>Наш адрес</small>
+
+                        <p>
+                            Москва, Волгоградский<br>
+                            проспект, 32/5к2
+                        </p>
+
+                        <small style="margin-top: 5px">
+                            1 этаж, помещение 10Н
+                        </small>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <div class="contact-icon">
+                        <i data-lucide="clock-3"></i>
+                    </div>
+
+                    <div>
+                        <small>Режим работы</small>
+                        <p>Ежедневно, 10:00–22:00</p>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <div class="contact-icon">
+                        <i data-lucide="phone"></i>
+                    </div>
+
+                    <div>
+                        <small>Телефон для записи</small>
+
+                        <a href="tel:+79957829982">
+                            +7 (995) 782-99-82
+                        </a>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <div class="contact-icon">
+                        <i data-lucide="message-square-heart"></i>
+                    </div>
+
+                    <div>
+                        <small>Что говорят о нас</small>
+
+                        <a
+                            href="https://yandex.ru/maps/org/grum_grumych/115502392451/reviews/"
+                            target="_blank"
+                            rel="noopener">
+                            Отзывы на Яндекс Картах ↗
+                        </a>
+                    </div>
+                </div>
+
+                <div class="contact-buttons">
+
+                    <a
+                        href="https://yandex.ru/maps/?rtext=~55.719477%2C37.689945&rtt=auto"
+                        class="btn btn-dark"
+                        target="_blank"
+                        rel="noopener">
+
+                        <i data-lucide="navigation" size="18"></i>
+                        Маршрут
+                    </a>
+
+                    <a
+                        href="https://wa.me/79957829982"
+                        target="_blank"
+                        rel="noopener"
+                        class="btn btn-lime">
+
+                        <i data-lucide="message-circle" size="18"></i>
+                        WhatsApp
+                    </a>
+
+                </div>
+            </div>
+
+            <div class="map">
+
+                <iframe
+                    src="https://yandex.ru/map-widget/v1/?ll=37.689945%2C55.719477&amp;z=17&amp;pt=37.689945%2C55.719477%2Cpm2vvm"
+                    title="Грум Грумыч на Яндекс Картах"
+                    loading="lazy"
+                    allowfullscreen>
+                </iframe>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- ПОДВАЛ -->
+
+    <footer>
+        <div class="container">
+
+            <div class="footer-top">
+
+                <a class="logo" href="#home">
+                    <span class="logo-icon">
+                        <i data-lucide="paw-print"></i>
+                    </span>
+                    <span>Грум<br>Грумыч</span>
+                </a>
+
+                <div class="footer-links">
+                    <a href="#services">Услуги</a>
+                    <a href="#about">О салоне</a>
+                    <a href="#gallery">Фото</a>
+                    <a href="#faq">Вопросы</a>
+                    <a href="#contacts">Контакты</a>
+                </div>
+
+                <div class="socials">
+
+                    <a
+                        class="social"
+                        href="https://wa.me/79957829982"
+                        target="_blank"
+                        rel="noopener"
+                        aria-label="WhatsApp">
+                        <i data-lucide="message-circle" size="21"></i>
+                    </a>
+
+                    <a
+                        class="social"
+                        href="https://t.me/+79957829982"
+                        target="_blank"
+                        rel="noopener"
+                        aria-label="Telegram">
+                        <i data-lucide="send" size="20"></i>
+                    </a>
+
+                    <a
+                        class="social"
+                        href="tel:+79957829982"
+                        aria-label="Позвонить">
+                        <i data-lucide="phone" size="20"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+
+                <span>
+                    © <span id="year"></span> Грум Грумыч
+                </span>
+
+                <span>
+                    С любовью к четвероногим друзьям ♡
+                </span>
+
+                <span>
+                    Информация не является публичной офертой.
+                </span>
+
+            </div>
+
+        </div>
+    </footer>
+
+    <!-- МОБИЛЬНАЯ ПАНЕЛЬ -->
+
+    <div class="mobile-bar">
+
+        <a
+            class="mobile-phone"
+            href="tel:+79957829982"
+            aria-label="Позвонить">
+            <i data-lucide="phone"></i>
+        </a>
+
+        <button class="btn btn-lime" onclick="openBooking()">
+            Записать питомца
+            <i data-lucide="arrow-up-right" size="20"></i>
+        </button>
+
+    </div>
+
+    <!-- ФОРМА ЗАПИСИ -->
+
+    <dialog id="bookingDialog" aria-labelledby="bookingTitle">
+
+        <button
+            class="modal-close"
+            onclick="closeBooking()"
+            aria-label="Закрыть">
+            <i data-lucide="x" size="20"></i>
+        </button>
+
+        <div class="modal-icon">
+            <i data-lucide="paw-print" size="30"></i>
+        </div>
+
+        <h2 id="bookingTitle">
+            Давайте знакомиться!
+        </h2>
+
+        <p>
+            Заполните несколько полей — мы подготовим
+            сообщение для записи в WhatsApp.
+        </p>
+
+        <form id="bookingForm">
+
+            <div class="form-group">
+                <label for="clientName">Ваше имя</label>
+
+                <input
+                    id="clientName"
+                    name="name"
+                    placeholder="Например, Анна"
+                    autocomplete="given-name"
+                    maxlength="70"
+                    required>
+            </div>
+
+            <div class="form-group">
+                <label for="petType">Кого приводите?</label>
+
+                <select id="petType" required>
+                    <option value="Собака">Собаку</option>
+                    <option value="Кошка">Кошку</option>
+                    <option value="Щенок">Щенка</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="petBreed">Порода и кличка</label>
+
+                <input
+                    id="petBreed"
+                    placeholder="Например, шпиц Боня"
+                    maxlength="100">
+            </div>
+
+            <div class="form-group">
+                <label for="serviceSelect">Услуга</label>
+
+                <select id="serviceSelect">
+                    <option value="Помогите подобрать уход">
+                        Помогите подобрать уход
+                    </option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="bookingDate">Желаемая дата</label>
+
+                <input
+                    type="date"
+                    id="bookingDate">
+            </div>
+
+            <button class="btn btn-lime" type="submit">
+                Перейти в WhatsApp
+                <i data-lucide="message-circle" size="21"></i>
+            </button>
+
+            <div class="form-note">
+                Отправьте подготовленное сообщение в WhatsApp.
+                Запись считается подтверждённой после ответа салона.
+            </div>
+
+        </form>
+
+    </dialog>
+
+    <script>
+        // ------------------------------------
+        // ДАННЫЕ САЛОНА
+        // ------------------------------------
+
+        const PHONE = '79957829982';
+
+        const services = {
+
+            dogs: {
+                title: 'Груминг для собак',
+
+                image: 'https://images.unsplash.com/photo-1552053831-71594a27632d?auto=format&fit=crop&w=700&q=80',
+
+                items: [
+                    {
+                        name: 'Гигиенический груминг',
+                        desc: 'Регулярный уход за вашим питомцем',
+                        price: 3000
+                    },
+                    {
+                        name: 'Тримминг',
+                        desc: 'Уход за шерстью жесткошёрстных пород',
+                        price: 5000
+                    },
+                    {
+                        name: 'Стрижка собаки',
+                        desc: 'Подберём форму с учётом породы и пожеланий',
+                        price: 4500
+                    },
+                    {
+                        name: 'Груминг собаки',
+                        desc: 'Комплексный уход за питомцем',
+                        price: 4500
+                    },
+                    {
+                        name: 'Экспресс-груминг',
+                        desc: 'Быстрый уход для вашего хвостика',
+                        price: 2500
+                    }
+                ]
+            },
+
+            cats: {
+                title: 'Груминг и уход для кошек',
+
+                image: 'https://images.unsplash.com/photo-1573865526739-10659fec78a5?auto=format&fit=crop&w=700&q=80',
+
+                items: [
+                    {
+                        name: 'Комплексный груминг кошки',
+                        desc: 'Комплекс процедур по уходу',
+                        price: 3000
+                    },
+                    {
+                        name: 'Груминг кошки',
+                        desc: 'Индивидуальный уход за питомцем',
+                        price: 4000
+                    },
+                    {
+                        name: 'Удаление колтунов у кошки',
+                        desc: 'Аккуратная работа со спутанной шерстью',
+                        price: 700
+                    },
+                    {
+                        name: 'Чистка зубов кошки',
+                        desc: 'Гигиенический уход',
+                        price: 300
+                    },
+                    {
+                        name: 'Стрижка когтей кошки',
+                        desc: 'Бережная обработка коготков',
+                        price: 300
+                    },
+                    {
+                        name: 'Экспресс-уход для кошки',
+                        desc: 'Уход за глазами и ушами',
+                        price: 300
+                    }
+                ]
+            },
+
+            extra: {
+                title: 'Дополнительный уход для собак',
+
+                image: 'https://images.unsplash.com/photo-1583511655857-d19b40a7a54e?auto=format&fit=crop&w=700&q=80',
+
+                items: [
+                    {
+                        name: 'Стрижка корпуса',
+                        desc: 'Аккуратная коррекция длины шерсти',
+                        price: 1000
+                    },
+                    {
+                        name: 'Уход за глазами и ушами',
+                        desc: 'Бережный гигиенический уход',
+                        price: 500
+                    },
+                    {
+                        name: 'Маникюр и педикюр',
+                        desc: 'Обработка когтей и лапок',
+                        price: 600
+                    },
+                    {
+                        name: 'Удаление колтунов у собаки',
+                        desc: 'Уход за спутанной шерстью',
+                        price: 700
+                    },
+                    {
+                        name: 'Модельная стрижка головы',
+                        desc: 'Оформление мордочки с учётом породы',
+                        price: 1000
+                    },
+                    {
+                        name: 'Стрижка лап',
+                        desc: 'Аккуратное оформление лапок',
+                        price: 500
+                    },
+                    {
+                        name: 'Оформление лап пуделя',
+                        desc: 'С учётом особенностей породы',
+                        price: 1000
+                    },
+                    {
+                        name: 'Окантовка ушей',
+                        desc: 'Коррекция формы и длины шерсти',
+                        price: 500
+                    },
+                    {
+                        name: 'Чистка зубов собаки',
+                        desc: 'Гигиенический уход',
+                        price: 500
+                    },
+                    {
+                        name: 'Роллинг шерсти',
+                        desc: 'Поддержание структуры шерсти',
+                        price: 2000
+                    }
+                ]
+            },
+
+            spa: {
+                title: 'SPA-уход для собак',
+
+                image: 'https://images.unsplash.com/photo-1558788353-f76d92427f16?auto=format&fit=crop&w=700&q=80',
+
+                items: [
+                    {
+                        name: 'Озоновая ванна',
+                        desc: 'Дополнительный уход за кожей и шерстью',
+                        price: 1000
+                    },
+                    {
+                        name: 'SPA-уход',
+                        desc: 'Комплексный уход за шерстью и кожей',
+                        price: 1500
+                    }
+                ]
+            },
+
+            puppies: {
+                title: 'Первое знакомство с грумингом',
+
+                image: 'https://images.unsplash.com/photo-1537151625747-768eb6cf92b2?auto=format&fit=crop&w=700&q=80',
+
+                items: [
+                    {
+                        name: 'Приучение щенка к грумингу',
+                        desc: 'Мягкое знакомство с процедурами и инструментами',
+                        price: 3500
+                    }
+                ]
+            },
+
+            other: {
+                title: 'Дополнительные услуги',
+
+                image: 'https://images.unsplash.com/photo-1548199973-03cce0bbc87b?auto=format&fit=crop&w=700&q=80',
+
+                items: [
+                    {
+                        name: 'Детский сад для собак',
+                        desc: '30 минут под присмотром',
+                        price: 500
+                    },
+                    {
+                        name: 'Удаление клеща у собаки',
+                        desc: 'Уточните возможность процедуры при записи',
+                        price: 500
+                    }
+                ]
+            }
+        };
+
+        // ------------------------------------
+        // ИКОНКИ
+        // ------------------------------------
+
+        function renderIcons() {
+            if (window.lucide) {
+                lucide.createIcons();
+            }
+        }
+
+        // ------------------------------------
+        // ПРАЙС-ЛИСТ
+        // ------------------------------------
+
+        const priceContent = document.getElementById('priceContent');
+        const promoImage = document.getElementById('promoImage');
+        const tabs = document.querySelectorAll('.tab');
+
+        function formatPrice(value) {
+            return new Intl.NumberFormat('ru-RU').format(value) + ' ₽';
+        }
+
+        function renderServices(category) {
+
+            const data = services[category];
+
+            priceContent.innerHTML = '';
+
+            const content = document.createElement('div');
+            content.className = 'price-content';
+
+            const title = document.createElement('h3');
+            title.textContent = data.title;
+
+            content.appendChild(title);
+
+            data.items.forEach(item => {
+
+                const row = document.createElement('div');
+                row.className = 'price-item';
+
+                row.innerHTML = `
+                    <div>
+                        <div class="price-name">${item.name}</div>
+                        <div class="price-desc">${item.desc}</div>
+                    </div>
+
+                    <div class="price-right">
+                        <div class="price-value">
+                            ${formatPrice(item.price)}
+                        </div>
+
+                        <button
+                            class="service-book"
+                            aria-label="Записаться: ${item.name}">
+                            <i data-lucide="arrow-up-right" size="19"></i>
+                        </button>
+                    </div>
+                `;
+
+                row.querySelector('button').addEventListener(
+                    'click',
+                    () => openBooking(item.name, category)
+                );
+
+                content.appendChild(row);
+            });
+
+            priceContent.appendChild(content);
+
+            promoImage.src = data.image;
+
+            tabs.forEach(tab => {
+                const active = tab.dataset.category === category;
+
+                tab.classList.toggle('active', active);
+                tab.setAttribute('aria-pressed', String(active));
+            });
+
+            renderIcons();
+        }
+
+        tabs.forEach(tab => {
+            tab.addEventListener('click', () => {
+                renderServices(tab.dataset.category);
+            });
+        });
+
+        renderServices('dogs');
+
+        // ------------------------------------
+        // ФОРМА ЗАПИСИ
+        // ------------------------------------
+
+        const dialog = document.getElementById('bookingDialog');
+        const serviceSelect = document.getElementById('serviceSelect');
+        const petType = document.getElementById('petType');
+        const dateInput = document.getElementById('bookingDate');
+
+        Object.values(services).forEach(group => {
+
+            const optgroup = document.createElement('optgroup');
+            optgroup.label = group.title;
+
+            group.items.forEach(item => {
+                const option = document.createElement('option');
+
+                option.value = item.name;
+                option.textContent =
+                    item.name + ' — ' + formatPrice(item.price);
+
+                optgroup.appendChild(option);
+            });
+
+            serviceSelect.appendChild(optgroup);
+        });
+
+        function getMoscowDate() {
+
+            const parts = new Intl.DateTimeFormat('en-CA', {
+                timeZone: 'Europe/Moscow',
+                year: 'numeric',
+                month: '2-digit',
+                day: '2-digit'
+            }).formatToParts(new Date());
+
+            const values = {};
+
+            parts.forEach(part => {
+                values[part.type] = part.value;
+            });
+
+            return `${values.year}-${values.month}-${values.day}`;
+        }
+
+        dateInput.min = getMoscowDate();
+
+        function openBooking(service = '', category = '') {
+
+            serviceSelect.selectedIndex = 0;
+
+            if (service) {
+                serviceSelect.value = service;
+            }
+
+            if (category === 'cats') {
+                petType.value = 'Кошка';
+            } else if (category === 'puppies') {
+                petType.value = 'Щенок';
+            } else if (category) {
+                petType.value = 'Собака';
+            }
+
+            dateInput.min = getMoscowDate();
+
+            dialog.showModal();
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeBooking() {
+            dialog.close();
+        }
+
+        dialog.addEventListener('close', () => {
+            document.body.style.overflow = '';
+        });
+
+        dialog.addEventListener('click', event => {
+
+            const rect = dialog.getBoundingClientRect();
+
+            const outside =
+                event.clientX < rect.left ||
+                event.clientX > rect.right ||
+                event.clientY < rect.top ||
+                event.clientY > rect.bottom;
+
+            if (outside) {
+                closeBooking();
+            }
+        });
+
+        document.getElementById('bookingForm')
+            .addEventListener('submit', event => {
+
+                event.preventDefault();
+
+                const name = document
+                    .getElementById('clientName')
+                    .value.trim();
+
+                const pet = petType.value;
+
+                const breed = document
+                    .getElementById('petBreed')
+                    .value.trim();
+
+                const service = serviceSelect.value;
+
+                const date = dateInput.value
+                    ? dateInput.value.split('-').reverse().join('.')
+                    : 'Хотелось бы подобрать удобную дату';
+
+                if (!name) {
+                    document.getElementById('clientName').focus();
+                    return;
+                }
+
+                let message =
+                    `Здравствуйте, Грум Грумыч! 🐾\n\n` +
+                    `Хочу записать питомца на груминг.\n\n` +
+                    `Моё имя: ${name}\n` +
+                    `Питомец: ${pet}\n`;
+
+                if (breed) {
+                    message += `Порода и кличка: ${breed}\n`;
+                }
+
+                message +=
+                    `Услуга: ${service}\n` +
+                    `Желаемая дата: ${date}\n\n` +
+                    `Подскажите, пожалуйста, ближайшее свободное ` +
+                    `время и стоимость процедуры.`;
+
+                const link =
+                    `https://wa.me/${PHONE}?text=${encodeURIComponent(message)}`;
+
+                window.open(link, '_blank', 'noopener,noreferrer');
+            });
+
+        // ------------------------------------
+        // МОБИЛЬНОЕ МЕНЮ
+        // ------------------------------------
+
+        const menuToggle = document.getElementById('menuToggle');
+        const navigation = document.getElementById('navigation');
+
+        menuToggle.addEventListener('click', () => {
+
+            const open = navigation.classList.toggle('open');
+
+            menuToggle.setAttribute('aria-expanded', String(open));
+
+            menuToggle.setAttribute(
+                'aria-label',
+                open ? 'Закрыть меню' : 'Открыть меню'
+            );
+
+            menuToggle.innerHTML = open
+                ? '<i data-lucide="x"></i>'
+                : '<i data-lucide="menu"></i>';
+
+            renderIcons();
+        });
+
+        navigation.querySelectorAll('a').forEach(link => {
+
+            link.addEventListener('click', () => {
+
+                navigation.classList.remove('open');
+
+                menuToggle.setAttribute('aria-expanded', 'false');
+                menuToggle.setAttribute('aria-label', 'Открыть меню');
+
+                menuToggle.innerHTML = '<i data-lucide="menu"></i>';
+
+                renderIcons();
+            });
+        });
+
+        // ------------------------------------
+        // ИНИЦИАЛИЗАЦИЯ
+        // ------------------------------------
+
+        document.getElementById('year').textContent =
+            new Date().getFullYear();
+
+        renderIcons();
+
+    </script>
+
+</body>
+</html>

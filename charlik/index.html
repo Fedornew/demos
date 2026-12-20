@@ -1,0 +1,2072 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Чарлик — груминг-салон в центре Москвы</title>
+<meta name="description" content="Чарлик — груминг-салон в центре Москвы. Бережный уход за питомцами. 4-я Тверская-Ямская ул., 9. Ежедневно с 10:00 до 20:00.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --bg:#f8f6f1;
+  --paper:#fdfcf9;
+  --green:#303d32;
+  --olive:#65705a;
+  --light:#e9e8df;
+  --ink:#292d28;
+  --muted:#777b70;
+  --line:#dcded4;
+  --serif:"Cormorant Garamond",Georgia,serif;
+  --sans:"Manrope",Arial,sans-serif;
+}
+
+* {
+  box-sizing:border-box;
+  margin:0;
+  padding:0;
+}
+
+html {
+  scroll-behavior:smooth;
+  scroll-padding-top:100px;
+}
+
+body {
+  background:var(--bg);
+  color:var(--ink);
+  font-family:var(--sans);
+  -webkit-font-smoothing:antialiased;
+}
+
+a {
+  text-decoration:none;
+  color:inherit;
+}
+
+button {
+  font:inherit;
+  cursor:pointer;
+  color:inherit;
+  background:none;
+  border:none;
+}
+
+img {
+  display:block;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+}
+
+::selection {
+  background:#cbd1c0;
+}
+
+.wrap {
+  width:min(90%,1380px);
+  margin:auto;
+}
+
+.eyebrow {
+  display:flex;
+  align-items:center;
+  gap:12px;
+  font-size:10px;
+  font-weight:600;
+  letter-spacing:2.5px;
+  text-transform:uppercase;
+  color:var(--olive);
+}
+
+.eyebrow::before {
+  content:"";
+  width:24px;
+  height:1px;
+  background:currentColor;
+}
+
+h1,h2,h3 {
+  font-family:var(--serif);
+  font-weight:500;
+  line-height:1;
+  letter-spacing:-.045em;
+}
+
+h2 {
+  font-size:clamp(52px,6vw,94px);
+}
+
+em {
+  font-weight:400;
+  color:var(--olive);
+}
+
+.btn {
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:28px;
+  padding:20px 30px;
+  border:1px solid var(--green);
+  border-radius:100px;
+  color:white;
+  background:var(--green);
+  font-size:13px;
+  font-weight:500;
+  transition:.35s;
+  white-space:nowrap;
+}
+
+.btn:hover {
+  background:#50604b;
+  border-color:#50604b;
+  transform:translateY(-3px);
+}
+
+.btn svg {
+  transition:transform .3s;
+}
+
+.btn:hover svg {
+  transform:translate(3px,-3px);
+}
+
+.btn-outline {
+  background:transparent;
+  color:var(--green);
+}
+
+.btn-outline:hover {
+  color:white;
+  background:var(--green);
+}
+
+.arrow {
+  width:17px;
+  height:17px;
+  fill:none;
+  stroke:currentColor;
+  stroke-width:1.5;
+}
+
+/* HEADER */
+
+header {
+  position:sticky;
+  top:0;
+  z-index:100;
+  background:rgba(248,246,241,.93);
+  backdrop-filter:blur(18px);
+}
+
+.header-inner {
+  min-height:98px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  border-bottom:1px solid var(--line);
+}
+
+.logo {
+  display:flex;
+  align-items:center;
+  gap:10px;
+  color:var(--green);
+}
+
+.logo-mark {
+  width:45px;
+  height:48px;
+  fill:none;
+  stroke:currentColor;
+  stroke-width:1.5;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+}
+
+.logo-name {
+  font-family:var(--serif);
+  font-size:40px;
+  font-weight:600;
+  letter-spacing:-2px;
+  line-height:.9;
+}
+
+.logo small {
+  display:block;
+  margin-top:7px;
+  font-size:8px;
+  letter-spacing:2.1px;
+  text-transform:uppercase;
+}
+
+nav {
+  display:flex;
+  gap:37px;
+  font-size:13px;
+}
+
+nav a {
+  transition:color .3s;
+}
+
+nav a:hover {
+  color:var(--olive);
+}
+
+.header-right {
+  display:flex;
+  align-items:center;
+  gap:26px;
+}
+
+.phone {
+  font-size:13px;
+  font-weight:600;
+}
+
+.header-right .btn {
+  padding:15px 23px;
+  gap:18px;
+}
+
+.menu-toggle {
+  display:none;
+}
+
+/* HERO */
+
+.hero {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:5%;
+  align-items:center;
+  padding-top:42px;
+  padding-bottom:60px;
+}
+
+.hero-copy {
+  padding:40px 0;
+}
+
+.hero h1 {
+  font-size:clamp(73px,7.9vw,128px);
+  line-height:.91;
+  margin:38px 0 32px;
+  color:var(--green);
+}
+
+.hero h1 em {
+  display:block;
+}
+
+.hero-text {
+  max-width:380px;
+  font-size:16px;
+  line-height:1.85;
+  color:var(--muted);
+}
+
+.hero-actions {
+  display:flex;
+  align-items:center;
+  gap:31px;
+  margin-top:39px;
+}
+
+.text-link {
+  display:inline-flex;
+  align-items:center;
+  gap:12px;
+  padding:5px 0;
+  font-size:13px;
+  border-bottom:1px solid #afb4a6;
+  transition:color .3s;
+}
+
+.text-link:hover {
+  color:var(--olive);
+}
+
+.hero-photo {
+  position:relative;
+  height:clamp(530px,49vw,755px);
+  border-radius:220px 220px 12px 12px;
+  overflow:hidden;
+  background:#d2d4c5;
+}
+
+.hero-photo img {
+  position:absolute;
+  inset:0;
+  opacity:0;
+  transition:opacity 1s ease,transform 7s ease;
+  transform:scale(1.035);
+  filter:saturate(.77);
+}
+
+.hero-photo img.active {
+  opacity:1;
+  transform:scale(1);
+}
+
+.hero-photo::after {
+  content:"";
+  pointer-events:none;
+  position:absolute;
+  inset:0;
+  background:linear-gradient(0deg,rgba(22,34,21,.33),transparent 30%);
+}
+
+.photo-controls {
+  position:absolute;
+  z-index:2;
+  bottom:27px;
+  left:30px;
+  right:30px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  color:white;
+}
+
+.slide-count {
+  font-size:12px;
+  letter-spacing:2px;
+}
+
+.slide-buttons {
+  display:flex;
+  gap:8px;
+}
+
+.slide-button {
+  display:grid;
+  place-items:center;
+  width:44px;
+  height:44px;
+  border:1px solid #ffffff90;
+  border-radius:50%;
+  color:white;
+  font-size:22px;
+  transition:.3s;
+}
+
+.slide-button:hover {
+  background:white;
+  color:var(--green);
+}
+
+.hero-note {
+  display:flex;
+  align-items:center;
+  gap:12px;
+  margin-top:55px;
+  color:var(--muted);
+  font-size:12px;
+}
+
+.dot {
+  width:7px;
+  height:7px;
+  border-radius:50%;
+  background:#899779;
+  box-shadow:0 0 0 4px #89977920;
+}
+
+/* INFO BAR */
+
+.info-bar {
+  display:grid;
+  grid-template-columns:1.4fr 1fr 1fr;
+  border-top:1px solid var(--line);
+  border-bottom:1px solid var(--line);
+  padding:32px 0;
+}
+
+.info-item {
+  padding:0 36px;
+  display:flex;
+  align-items:center;
+  gap:19px;
+  border-right:1px solid var(--line);
+}
+
+.info-item:first-child {
+  padding-left:0;
+}
+
+.info-item:last-child {
+  border:0;
+}
+
+.info-icon {
+  width:27px;
+  height:27px;
+  flex-shrink:0;
+  fill:none;
+  stroke:var(--olive);
+  stroke-width:1.3;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+}
+
+.info-item small {
+  display:block;
+  color:var(--muted);
+  font-size:11px;
+  margin-bottom:6px;
+}
+
+.info-item strong {
+  font-size:14px;
+  font-weight:500;
+}
+
+/* ABOUT */
+
+.about {
+  padding:150px 0;
+  display:grid;
+  grid-template-columns:.95fr 1.05fr;
+  align-items:center;
+  gap:10%;
+}
+
+.about-image {
+  height:630px;
+  position:relative;
+}
+
+.about-image img {
+  border-radius:8px;
+  filter:saturate(.7);
+}
+
+.about-image::before {
+  content:"";
+  position:absolute;
+  inset:18px -18px -18px 18px;
+  border:1px solid #c9cebe;
+  border-radius:8px;
+  z-index:-1;
+}
+
+.about h2 {
+  margin:25px 0 30px;
+}
+
+.about p {
+  font-size:15px;
+  line-height:1.9;
+  color:var(--muted);
+  max-width:430px;
+  margin-bottom:18px;
+}
+
+.about .text-link {
+  margin-top:20px;
+}
+
+.signature {
+  margin-top:35px;
+  font-family:var(--serif);
+  font-style:italic;
+  font-size:30px;
+  color:var(--olive);
+}
+
+/* SERVICES */
+
+.services {
+  background:var(--light);
+  padding:120px 0;
+}
+
+.section-top {
+  display:flex;
+  justify-content:space-between;
+  align-items:end;
+  gap:40px;
+  margin-bottom:65px;
+}
+
+.section-top h2 {
+  margin-top:24px;
+}
+
+.section-top p {
+  font-size:14px;
+  line-height:1.8;
+  color:var(--muted);
+  max-width:320px;
+}
+
+.service {
+  border-top:1px solid #c9cdbf;
+}
+
+.service:last-child {
+  border-bottom:1px solid #c9cdbf;
+}
+
+.service summary {
+  padding:31px 0;
+  display:grid;
+  grid-template-columns:80px 1fr 45px;
+  align-items:center;
+  list-style:none;
+  cursor:pointer;
+}
+
+.service summary::-webkit-details-marker {
+  display:none;
+}
+
+.service-number {
+  font-size:12px;
+  color:var(--olive);
+}
+
+.service-title {
+  font-family:var(--serif);
+  font-size:clamp(31px,3.8vw,56px);
+  letter-spacing:-1px;
+  transition:transform .35s;
+}
+
+.service summary:hover .service-title {
+  transform:translateX(10px);
+}
+
+.plus {
+  width:45px;
+  height:45px;
+  border:1px solid #a6ad9d;
+  border-radius:50%;
+  position:relative;
+  transition:.35s;
+}
+
+.plus::before,
+.plus::after {
+  content:"";
+  position:absolute;
+  width:15px;
+  height:1px;
+  left:50%;
+  top:50%;
+  background:var(--green);
+  transform:translate(-50%,-50%);
+}
+
+.plus::after {
+  transform:translate(-50%,-50%) rotate(90deg);
+}
+
+.service[open] .plus {
+  transform:rotate(45deg);
+  background:#d7ddcf;
+}
+
+.service-content {
+  padding:0 60px 35px 80px;
+  max-width:700px;
+  color:#666d60;
+  line-height:1.9;
+  font-size:15px;
+}
+
+.services-bottom {
+  margin-top:40px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:30px;
+}
+
+.services-bottom p {
+  color:var(--muted);
+  font-size:13px;
+  max-width:460px;
+  line-height:1.8;
+}
+
+/* GALLERY */
+
+.gallery {
+  padding:140px 0;
+}
+
+.gallery-grid {
+  display:grid;
+  grid-template-columns:1fr 1.12fr 1fr;
+  gap:20px;
+  align-items:center;
+}
+
+.gallery-card {
+  position:relative;
+  overflow:hidden;
+  height:430px;
+  border-radius:7px;
+  background:#e5e4dd;
+}
+
+.gallery-card:nth-child(2) {
+  height:530px;
+}
+
+.gallery-card img {
+  transition:transform .8s;
+  filter:saturate(.72);
+}
+
+.gallery-card:hover img {
+  transform:scale(1.06);
+}
+
+/* CTA */
+
+.booking {
+  background:var(--green);
+  color:var(--bg);
+  padding:110px 0;
+  position:relative;
+  overflow:hidden;
+}
+
+.booking-grid {
+  display:grid;
+  grid-template-columns:.92fr 1.08fr;
+  gap:7%;
+  align-items:center;
+}
+
+.booking-copy {
+  text-align:left;
+}
+
+.booking .eyebrow {
+  justify-content:flex-start;
+  color:#c3cbb9;
+}
+
+.booking h2 {
+  margin:28px 0 24px;
+  font-size:clamp(50px,6vw,90px);
+}
+
+.booking h2 em {
+  color:#c4cdb5;
+}
+
+.booking-copy p {
+  color:#c5cbbf;
+  font-size:15px;
+  line-height:1.8;
+  margin-bottom:32px;
+  max-width:460px;
+}
+
+.booking-direct {
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  gap:24px;
+}
+
+.booking .text-link {
+  border-color:#a8b2a1;
+  color:var(--bg);
+}
+
+.booking .text-link:hover {
+  color:white;
+  border-color:white;
+}
+
+.booking-card {
+  background:var(--paper);
+  color:var(--ink);
+  border-radius:30px;
+  padding:42px 38px;
+  border:1px solid rgba(255,255,255,.16);
+  box-shadow:0 24px 60px rgba(17,24,18,.26);
+}
+
+.booking-card-title {
+  font-family:var(--serif);
+  font-size:36px;
+  font-weight:500;
+  letter-spacing:-.03em;
+  color:var(--green);
+  margin-bottom:8px;
+}
+
+.booking-card-sub {
+  font-size:13px;
+  line-height:1.6;
+  color:var(--muted);
+  margin-bottom:26px;
+}
+
+.booking-form {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:16px;
+}
+
+.field-group {
+  display:flex;
+  flex-direction:column;
+  gap:7px;
+}
+
+.field-group.full {
+  grid-column:1 / -1;
+}
+
+.field-group label {
+  font-size:11px;
+  font-weight:600;
+  letter-spacing:1.4px;
+  text-transform:uppercase;
+  color:var(--olive);
+}
+
+.field {
+  width:100%;
+  font:inherit;
+  font-size:14px;
+  color:var(--ink);
+  background:var(--bg);
+  border:1px solid var(--line);
+  border-radius:14px;
+  padding:14px 16px;
+  transition:border-color .25s, box-shadow .25s, background .25s;
+}
+
+.field:focus {
+  outline:none;
+  border-color:var(--green);
+  background:#fff;
+  box-shadow:0 0 0 3px rgba(48,61,50,.12);
+}
+
+select.field {
+  appearance:none;
+  padding-right:42px;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23303d32' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+  background-repeat:no-repeat;
+  background-position:right 15px center;
+  background-size:16px;
+}
+
+textarea.field {
+  min-height:86px;
+  resize:vertical;
+}
+
+.booking-submit {
+  width:100%;
+  margin-top:6px;
+  background:var(--green);
+  color:var(--bg);
+  border-color:var(--green);
+}
+
+.booking-submit:hover {
+  background:#465845;
+  border-color:#465845;
+  color:white;
+}
+
+.booking-card-note {
+  margin-top:14px;
+  font-size:12px;
+  line-height:1.55;
+  color:var(--muted);
+  text-align:center;
+}
+
+.booking-status {
+  margin-top:14px;
+  padding:12px 15px;
+  border-radius:14px;
+  background:#eef2e8;
+  border:1px solid #cad3bf;
+  color:var(--green);
+  font-size:13px;
+  line-height:1.5;
+  text-align:center;
+}
+
+.booking-status a {
+  text-decoration:underline;
+  font-weight:600;
+}
+
+.service-book-link {
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+  margin-top:14px;
+  font-size:12px;
+  font-weight:600;
+  letter-spacing:.4px;
+  color:var(--green);
+  border-bottom:1px solid #9aa490;
+  padding-bottom:4px;
+  transition:color .25s, border-color .25s;
+}
+
+.service-book-link:hover {
+  color:var(--olive);
+  border-color:var(--olive);
+}
+
+/* CONTACTS */
+
+.contacts {
+  display:grid;
+  grid-template-columns:.85fr 1.15fr;
+  gap:8%;
+  align-items:center;
+  padding:130px 0;
+}
+
+.contacts h2 {
+  margin:26px 0 40px;
+}
+
+.contact-block {
+  margin-bottom:27px;
+}
+
+.contact-block small {
+  display:block;
+  color:var(--muted);
+  font-size:11px;
+  letter-spacing:1.4px;
+  text-transform:uppercase;
+  margin-bottom:10px;
+}
+
+.contact-block p,
+.contact-block a {
+  font-size:17px;
+  line-height:1.7;
+}
+
+.contact-block a:hover {
+  color:var(--olive);
+}
+
+.contact-actions {
+  display:flex;
+  gap:12px;
+  flex-wrap:wrap;
+  margin-top:35px;
+}
+
+.map {
+  height:520px;
+  border-radius:8px;
+  overflow:hidden;
+  background:var(--light);
+}
+
+.map iframe {
+  width:100%;
+  height:100%;
+  border:0;
+  filter:saturate(.6);
+}
+
+/* FOOTER */
+
+footer {
+  padding:40px 0;
+  border-top:1px solid var(--line);
+}
+
+.footer-inner {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:30px;
+}
+
+.footer-inner p {
+  color:var(--muted);
+  font-size:12px;
+}
+
+.footer-links {
+  display:flex;
+  gap:25px;
+  font-size:13px;
+}
+
+.mobile-booking {
+  display:none;
+}
+
+/* ANIMATION */
+
+.js .reveal {
+  opacity:0;
+  transform:translateY(30px);
+  transition:opacity .9s ease,transform .9s ease;
+}
+
+.js .reveal.visible {
+  opacity:1;
+  transform:translateY(0);
+}
+
+/* TABLET */
+
+@media(max-width:1100px) {
+  nav {
+    gap:20px;
+  }
+
+  .header-right .phone {
+    display:none;
+  }
+
+  .hero-actions {
+    gap:18px;
+  }
+
+  .hero h1 {
+    font-size:8.4vw;
+  }
+
+  .info-item {
+    padding:0 20px;
+  }
+
+  .about-image {
+    height:520px;
+  }
+
+  .gallery-card {
+    height:340px;
+  }
+
+  .gallery-card:nth-child(2) {
+    height:420px;
+  }
+}
+
+/* MOBILE */
+
+@media(max-width:800px) {
+  .wrap {
+    width:89%;
+  }
+
+  .header-inner {
+    min-height:76px;
+  }
+
+  .logo-mark {
+    width:36px;
+    height:40px;
+  }
+
+  .logo-name {
+    font-size:34px;
+  }
+
+  .logo small {
+    font-size:7px;
+  }
+
+  .header-right {
+    gap:18px;
+  }
+
+  .header-right .btn {
+    padding:12px 17px;
+    font-size:11px;
+  }
+
+  .header-right .btn svg {
+    display:none;
+  }
+
+  .menu-toggle {
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    gap:6px;
+    width:27px;
+    height:34px;
+  }
+
+  .menu-toggle span {
+    width:25px;
+    height:1px;
+    background:var(--ink);
+    transition:.3s;
+  }
+
+  .menu-toggle.open span:first-child {
+    transform:translateY(3.5px) rotate(45deg);
+  }
+
+  .menu-toggle.open span:last-child {
+    transform:translateY(-3.5px) rotate(-45deg);
+  }
+
+  nav {
+    display:none;
+    position:absolute;
+    top:76px;
+    left:0;
+    width:100%;
+    background:var(--bg);
+    padding:30px 5.5% 40px;
+    flex-direction:column;
+    gap:0;
+    box-shadow:0 18px 22px #00000008;
+  }
+
+  nav.open {
+    display:flex;
+  }
+
+  nav a {
+    font-family:var(--serif);
+    font-size:34px;
+    padding:13px 0;
+    border-bottom:1px solid var(--line);
+  }
+
+  .hero {
+    grid-template-columns:1fr;
+    gap:35px;
+    padding:45px 0;
+  }
+
+  .hero-copy {
+    padding:0;
+  }
+
+  .hero h1 {
+    font-size:clamp(67px,13vw,105px);
+    margin:27px 0;
+  }
+
+  .hero-text {
+    font-size:14px;
+  }
+
+  .hero-actions {
+    margin-top:28px;
+    flex-wrap:wrap;
+  }
+
+  .btn {
+    padding:17px 23px;
+    gap:20px;
+  }
+
+  .hero-note {
+    margin-top:28px;
+  }
+
+  .hero-photo {
+    height:115vw;
+    max-height:610px;
+    border-radius:160px 160px 8px 8px;
+  }
+
+  .info-bar {
+    grid-template-columns:1fr;
+    padding:8px 0;
+  }
+
+  .info-item,
+  .info-item:first-child {
+    border-right:none;
+    border-bottom:1px solid var(--line);
+    padding:20px 0;
+  }
+
+  .info-item:last-child {
+    border-bottom:none;
+  }
+
+  .about {
+    padding:85px 0;
+    grid-template-columns:1fr;
+    gap:50px;
+  }
+
+  .about-image {
+    height:110vw;
+    max-height:560px;
+    width:95%;
+  }
+
+  .about-copy {
+    order:-1;
+  }
+
+  .services {
+    padding:80px 0;
+  }
+
+  .section-top {
+    flex-direction:column;
+    align-items:start;
+    gap:22px;
+    margin-bottom:40px;
+  }
+
+  .service summary {
+    padding:26px 0;
+    grid-template-columns:35px 1fr 35px;
+    gap:8px;
+  }
+
+  .service-title {
+    font-size:30px;
+    line-height:1;
+  }
+
+  .plus {
+    width:35px;
+    height:35px;
+  }
+
+  .service-content {
+    padding:0 15px 28px 43px;
+    font-size:14px;
+  }
+
+  .services-bottom {
+    align-items:start;
+    flex-direction:column;
+  }
+
+  .gallery {
+    padding:85px 0;
+  }
+
+  .gallery-grid {
+    grid-template-columns:1fr 1fr;
+    gap:12px;
+  }
+
+  .gallery-card {
+    height:54vw;
+  }
+
+  .gallery-card:nth-child(2) {
+    grid-column:1/-1;
+    grid-row:1;
+    height:90vw;
+  }
+
+  .booking {
+    padding:85px 0;
+  }
+
+  .booking-grid {
+    grid-template-columns:1fr;
+    gap:42px;
+  }
+
+  .booking-copy {
+    text-align:center;
+  }
+
+  .booking .eyebrow {
+    justify-content:center;
+  }
+
+  .booking-copy p {
+    margin-inline:auto;
+  }
+
+  .booking-direct {
+    justify-content:center;
+  }
+
+  .booking h2 {
+    font-size:clamp(46px,10.5vw,76px);
+  }
+
+  .booking-card {
+    padding:28px 20px;
+    border-radius:24px;
+  }
+
+  .booking-form {
+    grid-template-columns:1fr;
+  }
+
+  .field {
+    font-size:16px;
+  }
+
+  .contacts {
+    grid-template-columns:1fr;
+    padding:85px 0;
+    gap:45px;
+  }
+
+  .map {
+    height:380px;
+  }
+
+  .footer-inner {
+    flex-direction:column;
+    align-items:start;
+  }
+
+  footer {
+    padding-bottom:110px;
+  }
+
+  .mobile-booking {
+    display:flex;
+    position:fixed;
+    z-index:90;
+    bottom:16px;
+    left:5%;
+    width:90%;
+    box-shadow:0 8px 30px #182c2330;
+    transform:translateY(150%);
+    transition:transform .4s;
+  }
+
+  .mobile-booking.show {
+    transform:translateY(0);
+  }
+}
+
+@media(max-width:390px) {
+  .header-right .btn {
+    display:none;
+  }
+
+  .hero h1 {
+    font-size:63px;
+  }
+
+  .hero-actions {
+    gap:15px;
+  }
+
+  .hero-actions .text-link {
+    font-size:12px;
+  }
+}
+
+@media(prefers-reduced-motion:reduce) {
+  *,*::before,*::after {
+    scroll-behavior:auto!important;
+    animation:none!important;
+    transition:none!important;
+  }
+
+  .js .reveal {
+    opacity:1;
+    transform:none;
+  }
+}
+</style>
+</head>
+
+<body id="top">
+
+<!-- SVG ELEMENTS -->
+<svg xmlns="http://www.w3.org/2000/svg"
+     style="position:absolute;width:0;height:0">
+  <symbol id="arrow" viewBox="0 0 24 24">
+    <path d="M5 19 19 5M5 5h14v14"/>
+  </symbol>
+
+  <symbol id="dog" viewBox="0 0 48 48">
+    <path d="M13 37C8 32 8 24 11 17
+             C14 10 20 7 26 9
+             L33 5 34 15
+             C37 17 38 20 39 23
+             L45 26
+             C45 31 42 34 36 34
+             L30 34
+             C29 37 30 41 32 44"/>
+    <path d="M13 37C14 40 13 42 11 44"/>
+    <path d="M22 10C16 10 11 16 10 23
+             C9 29 13 32 17 29
+             C22 25 21 17 24 13"/>
+    <path d="M29 22h.3" stroke-width="3"/>
+    <path d="M41 25l3 1-2 2z" fill="currentColor"/>
+    <path d="M15 37c5 3 10 3 15 0"/>
+  </symbol>
+</svg>
+
+<!-- HEADER -->
+<header>
+  <div class="wrap header-inner">
+
+    <a href="#top" class="logo" aria-label="Чарлик — главная">
+      <svg class="logo-mark"><use href="#dog"/></svg>
+      <div>
+        <div class="logo-name">Чарлик</div>
+        <small>Груминг-салон</small>
+      </div>
+    </a>
+
+    <nav id="navigation">
+      <a href="#about">О салоне</a>
+      <a href="#services">Услуги</a>
+      <a href="#gallery">Галерея</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+
+    <div class="header-right">
+      <a class="phone" href="tel:+79037955513">
+        +7 903 795-55-13
+      </a>
+
+      <a class="btn" href="#booking">
+        Записаться
+        <svg class="arrow"><use href="#arrow"/></svg>
+      </a>
+
+      <button class="menu-toggle"
+              aria-label="Открыть меню"
+              aria-controls="navigation"
+              aria-expanded="false">
+        <span></span><span></span>
+      </button>
+    </div>
+
+  </div>
+</header>
+
+<main>
+
+<!-- HERO -->
+<section class="wrap hero">
+
+  <div class="hero-copy reveal">
+    <div class="eyebrow">Груминг в центре Москвы</div>
+
+    <h1>
+      Красота<br>
+      начинается
+      <em>с заботы.</em>
+    </h1>
+
+    <p class="hero-text">
+      Бережный уход за теми, кого вы любите.
+      В спокойной атмосфере и с вниманием
+      к характеру каждого питомца.
+    </p>
+
+    <div class="hero-actions">
+      <a class="btn" href="#booking">
+        Записаться онлайн
+        <svg class="arrow"><use href="#arrow"/></svg>
+      </a>
+
+      <a class="text-link" href="#services">
+        Наши услуги
+        <span>↓</span>
+      </a>
+    </div>
+
+    <div class="hero-note">
+      <span class="dot"></span>
+      Ежедневно с 10:00 до 20:00
+    </div>
+  </div>
+
+  <div class="hero-photo reveal" id="slider">
+
+    <img class="active"
+         src="https://images.unsplash.com/photo-1552053831-71594a27632d?auto=format&fit=crop&w=1300&q=85"
+         alt="Золотистый ретривер"
+         fetchpriority="high">
+
+    <img src="https://images.unsplash.com/photo-1587300003388-59208cc962cb?auto=format&fit=crop&w=1300&q=85"
+         alt="Ухоженная собака"
+         loading="lazy">
+
+    <img src="https://images.unsplash.com/photo-1543466835-00a7907e9de1?auto=format&fit=crop&w=1300&q=85"
+         alt="Портрет собаки"
+         loading="lazy">
+
+    <div class="photo-controls">
+      <div class="slide-count">
+        <span id="slide-number">01</span> — 03
+      </div>
+
+      <div class="slide-buttons">
+        <button class="slide-button" id="prev"
+                aria-label="Предыдущее фото">←</button>
+        <button class="slide-button" id="next"
+                aria-label="Следующее фото">→</button>
+      </div>
+    </div>
+  </div>
+
+</section>
+
+<!-- QUICK INFO -->
+<div class="wrap info-bar reveal">
+
+  <a class="info-item" href="#contacts">
+    <svg class="info-icon" viewBox="0 0 24 24">
+      <path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/>
+      <circle cx="12" cy="10" r="2.6"/>
+    </svg>
+    <div>
+      <small>Ждём вас по адресу</small>
+      <strong>4-я Тверская-Ямская ул., 9</strong>
+    </div>
+  </a>
+
+  <div class="info-item">
+    <svg class="info-icon" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="9"/>
+      <path d="M12 6v6l4 2"/>
+    </svg>
+    <div>
+      <small>Без выходных</small>
+      <strong>10:00 — 20:00</strong>
+    </div>
+  </div>
+
+  <a class="info-item" href="tel:+79037955513">
+    <svg class="info-icon" viewBox="0 0 24 24">
+      <path d="M5 4h4l2 5-3 2c2 3 3 4 6 6l2-3 5 2v4c-10 3-20-7-16-16Z"/>
+    </svg>
+    <div>
+      <small>Связаться с нами</small>
+      <strong>+7 903 795-55-13</strong>
+    </div>
+  </a>
+
+</div>
+
+<!-- ABOUT -->
+<section class="wrap about" id="about">
+
+  <div class="about-image reveal">
+    <img
+      src="https://images.unsplash.com/photo-1450778869180-41d0601e046e?auto=format&fit=crop&w=1100&q=85"
+      alt="Собака и кошка"
+      loading="lazy">
+  </div>
+
+  <div class="about-copy reveal">
+    <div class="eyebrow">Философия Чарлика</div>
+
+    <h2>
+      Не просто<br>
+      груминг.<br>
+      <em>Отношение.</em>
+    </h2>
+
+    <p>
+      Мы верим, что красота питомца начинается
+      с его комфорта. Поэтому для нас важен не только
+      результат, но и то, как проходит сама процедура.
+    </p>
+
+    <p>
+      Немного терпения, много внимания и любовь к деталям.
+      Чтобы каждый визит был приятным и для вашего
+      любимца, и для вас.
+    </p>
+
+    <div class="signature">С любовью, Чарлик</div>
+
+    <a class="text-link"
+       href="https://yandex.ru/maps/org/charlik/1127702222/reviews/"
+       target="_blank" rel="noopener">
+      Отзывы наших гостей
+      <svg class="arrow"><use href="#arrow"/></svg>
+    </a>
+  </div>
+
+</section>
+
+<!-- SERVICES -->
+<section class="services" id="services">
+  <div class="wrap">
+
+    <div class="section-top reveal">
+      <div>
+        <div class="eyebrow">Услуги</div>
+        <h2>Всё для <em>заботы.</em></h2>
+      </div>
+
+      <p>
+        Поможем подобрать уход с учётом особенностей
+        шерсти, породы и пожеланий владельца.
+      </p>
+    </div>
+
+    <div class="service-list reveal">
+
+      <details class="service">
+        <summary>
+          <span class="service-number">01</span>
+          <span class="service-title">Комплексный груминг</span>
+          <span class="plus"></span>
+        </summary>
+        <div class="service-content">
+          Уход за шерстью и гигиенические процедуры
+          в рамках одного визита. Состав комплекса
+          можно уточнить при записи.<br>
+          <a class="service-book-link" href="#booking" data-book-service="Комплексный груминг">Записаться на услугу →</a>
+        </div>
+      </details>
+
+      <details class="service">
+        <summary>
+          <span class="service-number">02</span>
+          <span class="service-title">Стрижка и укладка</span>
+          <span class="plus"></span>
+        </summary>
+        <div class="service-content">
+          Подбор формы и длины шерсти с учётом
+          особенностей питомца, вашего образа жизни
+          и пожеланий к результату.<br>
+          <a class="service-book-link" href="#booking" data-book-service="Стрижка и укладка">Записаться на услугу →</a>
+        </div>
+      </details>
+
+      <details class="service">
+        <summary>
+          <span class="service-number">03</span>
+          <span class="service-title">Мытьё и уход за шерстью</span>
+          <span class="plus"></span>
+        </summary>
+        <div class="service-content">
+          Очищение шерсти, сушка и расчёсывание.
+          Подходящий вариант ухода подбирается
+          индивидуально.<br>
+          <a class="service-book-link" href="#booking" data-book-service="Мытьё и уход за шерстью">Записаться на услугу →</a>
+        </div>
+      </details>
+
+      <details class="service">
+        <summary>
+          <span class="service-number">04</span>
+          <span class="service-title">Экспресс-линька</span>
+          <span class="plus"></span>
+        </summary>
+        <div class="service-content">
+          Уход, направленный на удаление выпавшей шерсти
+          и подшёрстка. Уточните у администратора,
+          подойдёт ли процедура вашему питомцу.<br>
+          <a class="service-book-link" href="#booking" data-book-service="Экспресс-линька">Записаться на услугу →</a>
+        </div>
+      </details>
+
+      <details class="service">
+        <summary>
+          <span class="service-number">05</span>
+          <span class="service-title">Гигиенический уход</span>
+          <span class="plus"></span>
+        </summary>
+        <div class="service-content">
+          Уход за лапками, когтями и гигиеническими зонами.
+          Доступные процедуры можно уточнить при записи.<br>
+          <a class="service-book-link" href="#booking" data-book-service="Гигиенический уход">Записаться на услугу →</a>
+        </div>
+      </details>
+
+    </div>
+
+    <div class="services-bottom reveal">
+      <p>
+        Стоимость зависит от породы, размера питомца
+        и состояния шерсти. Свяжитесь с нами,
+        чтобы уточнить актуальную стоимость и доступность услуг.
+      </p>
+
+      <a class="btn"
+         href="https://wa.me/79037955513?text=Здравствуйте!%20Хочу%20уточнить%20стоимость%20груминга."
+         target="_blank" rel="noopener">
+        Узнать стоимость
+        <svg class="arrow"><use href="#arrow"/></svg>
+      </a>
+    </div>
+
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="wrap gallery" id="gallery">
+
+  <div class="section-top reveal">
+    <div>
+      <div class="eyebrow">Вдохновение</div>
+      <h2>Такие <em>разные.</em><br>Такие любимые.</h2>
+    </div>
+
+    <a class="text-link"
+       href="https://yandex.ru/maps/org/charlik/1127702222/gallery/"
+       target="_blank" rel="noopener">
+      Фотографии салона
+      <svg class="arrow"><use href="#arrow"/></svg>
+    </a>
+  </div>
+
+  <div class="gallery-grid reveal">
+
+    <div class="gallery-card">
+      <img
+        src="https://images.unsplash.com/photo-1517849845537-4d257902454a?auto=format&fit=crop&w=850&q=85"
+        alt="Портрет собаки"
+        loading="lazy">
+    </div>
+
+    <div class="gallery-card">
+      <img
+        src="https://images.unsplash.com/photo-1537151608828-ea2b11777ee8?auto=format&fit=crop&w=950&q=85"
+        alt="Маленькая пушистая собака"
+        loading="lazy">
+    </div>
+
+    <div class="gallery-card">
+      <img
+        src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?auto=format&fit=crop&w=850&q=85"
+        alt="Портрет кошки"
+        loading="lazy">
+    </div>
+
+  </div>
+
+</section>
+
+<!-- BOOKING -->
+<section class="booking" id="booking">
+  <div class="wrap booking-grid reveal">
+
+    <div class="booking-copy">
+      <div class="eyebrow">Запись в WhatsApp</div>
+
+      <h2>
+        Время уделить<br>
+        <em>время любимым.</em>
+      </h2>
+
+      <p>
+        Оставьте заявку прямо здесь — мы подготовим
+        готовое сообщение и откроем чат в WhatsApp,
+        чтобы быстро подтвердить удобное окно и стоимость.
+      </p>
+
+      <div class="booking-direct">
+        <a class="text-link" href="tel:+79037955513">
+          +7 (903) 795-55-13
+        </a>
+        <a class="text-link"
+           href="https://wa.me/79037955513?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%20%D0%BF%D0%B8%D1%82%D0%BE%D0%BC%D1%86%D0%B0%20%D0%BD%D0%B0%20%D0%B3%D1%80%D1%83%D0%BC%D0%B8%D0%BD%D0%B3."
+           target="_blank" rel="noopener noreferrer">
+          Открыть WhatsApp
+          <svg class="arrow"><use href="#arrow"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <div class="booking-card">
+      <h3 class="booking-card-title">Запись на визит</h3>
+      <p class="booking-card-sub">
+        Заполнение займёт минуту. Переход в WhatsApp произойдёт только после нажатия кнопки.
+      </p>
+
+      <form class="booking-form" id="bookingForm">
+        <div class="field-group">
+          <label for="clientName">Ваше имя</label>
+          <input class="field" id="clientName" name="clientName" type="text"
+                 placeholder="Анна" autocomplete="name" maxlength="60" required>
+        </div>
+
+        <div class="field-group">
+          <label for="clientPhone">Телефон</label>
+          <input class="field" id="clientPhone" name="clientPhone" type="tel"
+                 placeholder="+7 (900) 000-00-00" autocomplete="tel" maxlength="24" required>
+        </div>
+
+        <div class="field-group">
+          <label for="petInfo">Питомец и порода</label>
+          <input class="field" id="petInfo" name="petInfo" type="text"
+                 placeholder="Например, йорк, Чарли" maxlength="80">
+        </div>
+
+        <div class="field-group">
+          <label for="bookingDate">Желаемая дата</label>
+          <input class="field" id="bookingDate" name="bookingDate" type="date">
+        </div>
+
+        <div class="field-group full">
+          <label for="bookingService">Услуга</label>
+          <select class="field" id="bookingService" name="bookingService">
+            <option value="Комплексный груминг">Комплексный груминг</option>
+            <option value="Стрижка и укладка">Стрижка и укладка</option>
+            <option value="Мытьё и уход за шерстью">Мытьё и уход за шерстью</option>
+            <option value="Экспресс-линька">Экспресс-линька</option>
+            <option value="Гигиенический уход">Гигиенический уход</option>
+            <option value="Нужна консультация по услуге и стоимости">Нужна консультация по услуге и стоимости</option>
+          </select>
+        </div>
+
+        <div class="field-group full">
+          <label for="bookingComment">Комментарий</label>
+          <textarea class="field" id="bookingComment" name="bookingComment"
+                    placeholder="Особенности шерсти, характера или удобное время" maxlength="300"></textarea>
+        </div>
+
+        <div class="field-group full">
+          <button type="submit" class="btn booking-submit">
+            Отправить заявку в WhatsApp
+            <svg class="arrow"><use href="#arrow"/></svg>
+          </button>
+        </div>
+      </form>
+
+      <div class="booking-status" id="bookingStatus" hidden aria-live="polite"></div>
+
+      <p class="booking-card-note">
+        Ежедневно с 10:00 до 20:00 · 4-я Тверская-Ямская ул., 9
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<!-- CONTACTS -->
+<section class="wrap contacts" id="contacts">
+
+  <div class="reveal">
+    <div class="eyebrow">Контакты</div>
+
+    <h2>Ждём <em>вас.</em></h2>
+
+    <div class="contact-block">
+      <small>Адрес</small>
+      <p>
+        Москва, 4-я Тверская-Ямская ул., 9<br>
+        1 этаж
+      </p>
+    </div>
+
+    <div class="contact-block">
+      <small>Время работы</small>
+      <p>Ежедневно с 10:00 до 20:00</p>
+    </div>
+
+    <div class="contact-block">
+      <small>Телефон</small>
+      <a href="tel:+79037955513">
+        +7 (903) 795-55-13
+      </a>
+    </div>
+
+    <div class="contact-actions">
+
+      <a class="btn"
+         href="https://yandex.ru/maps/?rtext=~55.772135,37.597392&rtt=auto"
+         target="_blank" rel="noopener">
+        Построить маршрут
+        <svg class="arrow"><use href="#arrow"/></svg>
+      </a>
+
+      <a class="btn btn-outline"
+         href="https://wa.me/79037955513"
+         target="_blank" rel="noopener">
+        WhatsApp
+      </a>
+
+    </div>
+  </div>
+
+  <div class="map reveal">
+    <iframe
+      title="Чарлик на Яндекс Картах"
+      src="https://yandex.ru/map-widget/v1/?ll=37.597392%2C55.772135&z=17&pt=37.597392%2C55.772135%2Cpm2gnm"
+      loading="lazy"
+      allowfullscreen>
+    </iframe>
+  </div>
+
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer>
+  <div class="wrap footer-inner">
+
+    <a class="logo" href="#top">
+      <svg class="logo-mark"><use href="#dog"/></svg>
+      <div>
+        <div class="logo-name">Чарлик</div>
+        <small>Груминг-салон</small>
+      </div>
+    </a>
+
+    <p>
+      © <span id="year"></span> Чарлик. Москва.
+    </p>
+
+    <div class="footer-links">
+      <a href="https://yandex.ru/maps/org/charlik/1127702222/"
+         target="_blank" rel="noopener">
+        Яндекс Карты
+      </a>
+
+      <a href="#top">Наверх ↑</a>
+    </div>
+
+  </div>
+</footer>
+
+<a class="btn mobile-booking" href="#booking">
+  Записаться
+  <svg class="arrow"><use href="#arrow"/></svg>
+</a>
+
+<script>
+const reducedMotion =
+  window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+// Плавное появление блоков
+if ('IntersectionObserver' in window && !reducedMotion) {
+  document.documentElement.classList.add('js');
+
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.08 });
+
+  document.querySelectorAll('.reveal')
+    .forEach(el => observer.observe(el));
+}
+
+// Слайдер
+const slides = [...document.querySelectorAll('#slider img')];
+const slideNumber = document.getElementById('slide-number');
+let current = 0;
+let timer;
+
+function changeSlide(direction) {
+  slides[current].classList.remove('active');
+  current = (current + direction + slides.length) % slides.length;
+  slides[current].classList.add('active');
+  slideNumber.textContent = String(current + 1).padStart(2,'0');
+}
+
+function resetTimer() {
+  clearInterval(timer);
+
+  if (!reducedMotion) {
+    timer = setInterval(() => changeSlide(1), 6000);
+  }
+}
+
+document.getElementById('next').onclick = () => {
+  changeSlide(1);
+  resetTimer();
+};
+
+document.getElementById('prev').onclick = () => {
+  changeSlide(-1);
+  resetTimer();
+};
+
+resetTimer();
+
+const slider = document.getElementById('slider');
+
+slider.addEventListener('mouseenter', () => clearInterval(timer));
+slider.addEventListener('mouseleave', resetTimer);
+
+// Свайп фотографий
+let startX = 0;
+
+slider.addEventListener('touchstart', event => {
+  startX = event.changedTouches[0].screenX;
+}, { passive:true });
+
+slider.addEventListener('touchend', event => {
+  const distance = startX - event.changedTouches[0].screenX;
+
+  if (Math.abs(distance) > 50) {
+    changeSlide(distance > 0 ? 1 : -1);
+    resetTimer();
+  }
+}, { passive:true });
+
+// Мобильное меню
+const menuButton = document.querySelector('.menu-toggle');
+const navigation = document.getElementById('navigation');
+
+function closeMenu() {
+  navigation.classList.remove('open');
+  menuButton.classList.remove('open');
+  menuButton.setAttribute('aria-expanded','false');
+  menuButton.setAttribute('aria-label','Открыть меню');
+}
+
+menuButton.addEventListener('click', () => {
+  const opened = navigation.classList.toggle('open');
+  menuButton.classList.toggle('open', opened);
+  menuButton.setAttribute('aria-expanded', String(opened));
+  menuButton.setAttribute(
+    'aria-label',
+    opened ? 'Закрыть меню' : 'Открыть меню'
+  );
+});
+
+navigation.querySelectorAll('a').forEach(link => {
+  link.addEventListener('click', closeMenu);
+});
+
+document.addEventListener('keydown', event => {
+  if (event.key === 'Escape') closeMenu();
+});
+
+// Аккордеон услуг
+const services = document.querySelectorAll('.service');
+
+services.forEach(service => {
+  service.addEventListener('toggle', () => {
+    if (service.open) {
+      services.forEach(other => {
+        if (other !== service) other.open = false;
+      });
+    }
+  });
+});
+
+// Плавающая кнопка на мобильных
+const mobileBooking = document.querySelector('.mobile-booking');
+
+function updateBookingButton() {
+  const nearBottom =
+    window.scrollY + window.innerHeight >
+    document.documentElement.scrollHeight - 250;
+
+  mobileBooking.classList.toggle(
+    'show',
+    window.scrollY > 650 && !nearBottom
+  );
+}
+
+window.addEventListener('scroll', updateBookingButton, {
+  passive:true
+});
+
+updateBookingButton();
+
+const WHATSAPP_PHONE = '79037955513';
+const bookingForm = document.getElementById('bookingForm');
+const bookingService = document.getElementById('bookingService');
+const bookingDate = document.getElementById('bookingDate');
+const bookingStatus = document.getElementById('bookingStatus');
+
+function getMoscowDate() {
+  const parts = new Intl.DateTimeFormat('en-CA', {
+    timeZone: 'Europe/Moscow',
+    year: 'numeric',
+    month: '2-digit',
+    day: '2-digit'
+  }).formatToParts(new Date());
+  const map = Object.fromEntries(parts.map(p => [p.type, p.value]));
+  return `${map.year}-${map.month}-${map.day}`;
+}
+
+function updateMinDate() {
+  if (bookingDate) bookingDate.min = getMoscowDate();
+}
+
+updateMinDate();
+setInterval(updateMinDate, 60000);
+
+function selectBookingService(serviceName) {
+  if (!bookingService) return;
+  let option = [...bookingService.options].find(o => o.value === serviceName);
+  if (!option) {
+    option = new Option(serviceName, serviceName);
+    bookingService.add(option);
+  }
+  bookingService.value = serviceName;
+}
+
+document.querySelectorAll('[data-book-service]').forEach(link => {
+  link.addEventListener('click', event => {
+    event.preventDefault();
+    selectBookingService(link.dataset.bookService);
+    document.getElementById('booking').scrollIntoView({ behavior: reducedMotion ? 'auto' : 'smooth' });
+    setTimeout(() => document.getElementById('clientName')?.focus({ preventScroll: true }), 450);
+  });
+});
+
+if (bookingForm) {
+  bookingForm.addEventListener('submit', event => {
+    event.preventDefault();
+    const name = document.getElementById('clientName').value.trim();
+    const phone = document.getElementById('clientPhone').value.trim();
+    const pet = document.getElementById('petInfo').value.trim();
+    const date = bookingDate.value;
+    const service = bookingService.value;
+    const comment = document.getElementById('bookingComment').value.trim();
+
+    const lines = [
+      'Здравствуйте! Хочу записаться в груминг-салон «Чарлик».',
+      `Имя: ${name}`,
+      `Телефон: ${phone}`,
+      `Услуга: ${service}`
+    ];
+    if (pet) lines.push(`Питомец: ${pet}`);
+    if (date) lines.push(`Желаемая дата: ${date}`);
+    if (comment) lines.push(`Комментарий: ${comment}`);
+
+    const url = `https://wa.me/${WHATSAPP_PHONE}?text=${encodeURIComponent(lines.join('\n'))}`;
+    window.open(url, '_blank', 'noopener,noreferrer');
+
+    if (bookingStatus) {
+      bookingStatus.replaceChildren();
+      bookingStatus.append('Заявка сформирована. Если WhatsApp не открылся автоматически, ');
+      const fallback = document.createElement('a');
+      fallback.href = url;
+      fallback.target = '_blank';
+      fallback.rel = 'noopener noreferrer';
+      fallback.textContent = 'нажмите здесь';
+      bookingStatus.append(fallback, '.');
+      bookingStatus.hidden = false;
+    }
+  });
+}
+
+document.getElementById('year').textContent =
+  new Date().getFullYear();
+</script>
+
+</body>
+</html>
